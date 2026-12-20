@@ -292,7 +292,7 @@ referenz/
   stimme.md                 eigene Stimme aus eigenen Texten
 skripte/messung.py          Satzlängen, Wiener Sachtextformel, Flesch-Amstad, LIX (nur Hinweise)
 pruefung/                   Aufgaben, Texte, Blindbewertungen, Auswertung
-assets/                     Grafiken der README
+assets/                     Grafiken der README; grafiken.py erzeugt sie aus den Bewertungsdaten
 docs/                       Entwurf (entwurf.md) und Forschungsdossiers
 QUELLEN.md                  Quellenverzeichnis mit Status
 ```
