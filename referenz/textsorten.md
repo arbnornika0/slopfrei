@@ -38,9 +38,10 @@ Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forsch
 | über 600 Wörter | ja, etwa alle 150 bis 300 Wörter | wie oben | wie oben |
 
 - **Verlangt der Auftrag eine Form** (etwa «drei Abschnitte mit Titeln»), gilt der Auftrag vor dieser Tabelle.
-- **Verlangt das Material Handlungen**, steht jede sichtbar: als Liste, als eigener Satz am Absatzanfang oder
-  unter einem Stichwort («Was Sie tun: …»). Eine Handlung, die nur in einem Nebensatz steckt, ist versteckt.
-  Nennt das Material zu einem Thema keine Handlung, ist es eine Information; du erfindest keine.
+- **Verlangt das Material Handlungen**, steht jede sichtbar. Bei mehreren Themen schliesst jedes Thema, zu dem
+  das Material eine Handlung nennt, mit einer eigenen Zeile: `**Was Sie tun:** …` (bei Du: `**Was du tust:** …`).
+  Ein einzelnes Thema: die Handlung als eigener Satz am Anfang oder Ende des Absatzes. Nennt das Material zu einem
+  Thema keine Handlung, ist es eine Information; du erfindest keine.
 - **Mehrere gleichrangige Themen** (vier Neuerungen, drei Rechte, zwei Varianten): je Thema ein Absatz, der mit
   einem fetten Stichwort oder einem kurzen Titel beginnt. Das gilt auch in Briefen und Mitteilungen.
 - Web- und Produkttexte: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel, weil Besucher einer
@@ -88,8 +89,9 @@ Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forsch
 - **Angebot und Handlungsaufforderung:** Preis und Testangebot stehen einmal, am Schluss bei der
   Handlungsaufforderung, wo die Leser entscheiden. Die Aufforderung ist
   Verb plus Gegenstand: «30 Tage gratis testen», «Demo buchen». Sie ist kein eigener Abschnitt mit Titel, sondern
-  ein kurzer Schluss: ein Satz, der sagt, was die Leser beim Klick bekommen (aus dem Material), dann die
-  Schaltfläche `[30 Tage gratis testen]`, dann, was danach gilt (z. B. Preis nach dem Test).
+  ein kurzer Schluss in dieser Reihenfolge: ein Satz, was die Leser beim Klick bekommen (aus dem Material); der
+  Preis und was nach dem Test gilt; zuletzt die Schaltfläche `[30 Tage gratis testen]`. Nach der Schaltfläche
+  steht nichts mehr.
 - **Für Fachleser** (Anwälte, Ärzte, Ingenieure): deren Fachsprache benutzen, nichts aus ihrem Fach erklären;
   Werbesprache wirkt bei ihnen besonders schlecht. Genauigkeit überzeugt mehr als Begeisterung.
 - **Keine** Superlative, «revolutionär», «nahtlos», «Schluss mit …», keine Ausrufezeichen-Häufung.
@@ -128,9 +130,9 @@ Zum Beispiel Behörden, Vermieter, Vereine, Versicherungen an alle Kunden.
 - Leser fragen: Was ändert sich? Ab wann? Was muss ich tun? Bis wann? Wen frage ich? Genau diese Fragen
   beantworten, in dieser Reihenfolge, wenn das Material sie hergibt.
 - Begründungen kurz und ehrlich; keine Werbesprache gegenüber Kollegen («Kleine Schritte, grosse Wirkung»).
-- Mehrere Neuerungen: je Neuerung ein Absatz, der mit einem fetten Stichwort beginnt, oder eine nummerierte
-  Liste. In jedem steht, was sich ändert und, wenn das Material eine Handlung nennt, was die Leser tun. Termine mit Datum und
-  Uhrzeit.
+- Mehrere Neuerungen: je Neuerung ein Absatz, der mit einem fetten Stichwort beginnt: was sich ändert, kurz
+  warum, und, wenn das Material eine Handlung nennt, zuletzt die Zeile `**Was Sie tun:** …` (Abschnitt 1).
+  Termine mit Datum und Uhrzeit.
 
 ## 7. Anleitung
 

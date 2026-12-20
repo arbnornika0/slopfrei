@@ -1,0 +1,122 @@
+{
+  "T01": {
+    "bedingung": "opus-ohne",
+    "aufgabe": "H4",
+    "pfad": "pruefung/texte/pruefsatz-opus-ohne/H4.md"
+  },
+  "T02": {
+    "bedingung": "opus-mit",
+    "aufgabe": "H3",
+    "pfad": "pruefung/texte/runde9-opus-mit/H3.md"
+  },
+  "T03": {
+    "bedingung": "opus-ohne",
+    "aufgabe": "H6",
+    "pfad": "pruefung/texte/pruefsatz-opus-ohne/H6.md"
+  },
+  "T04": {
+    "bedingung": "opus-ohne",
+    "aufgabe": "H5",
+    "pfad": "pruefung/texte/pruefsatz-opus-ohne/H5.md"
+  },
+  "T05": {
+    "bedingung": "opus-ohne",
+    "aufgabe": "H3",
+    "pfad": "pruefung/texte/pruefsatz-opus-ohne/H3.md"
+  },
+  "T06": {
+    "bedingung": "opus-mit",
+    "aufgabe": "H5",
+    "pfad": "pruefung/texte/runde9-opus-mit/H5.md"
+  },
+  "T07": {
+    "bedingung": "opus-mit",
+    "aufgabe": "H6",
+    "pfad": "pruefung/texte/runde9-opus-mit/H6.md"
+  },
+  "T08": {
+    "bedingung": "opus-mit",
+    "aufgabe": "H2",
+    "pfad": "pruefung/texte/runde9-opus-mit/H2.md"
+  },
+  "T09": {
+    "bedingung": "opus-ohne",
+    "aufgabe": "H2",
+    "pfad": "pruefung/texte/pruefsatz-opus-ohne/H2.md"
+  },
+  "T10": {
+    "bedingung": "haiku-mit",
+    "aufgabe": "H6",
+    "pfad": "pruefung/texte/runde9-haiku-mit/H6.md"
+  },
+  "T11": {
+    "bedingung": "opus-mit",
+    "aufgabe": "H4",
+    "pfad": "pruefung/texte/runde9-opus-mit/H4.md"
+  },
+  "T12": {
+    "bedingung": "haiku-ohne",
+    "aufgabe": "H1",
+    "pfad": "pruefung/texte/pruefsatz-haiku-ohne/H1.md"
+  },
+  "T13": {
+    "bedingung": "haiku-mit",
+    "aufgabe": "H3",
+    "pfad": "pruefung/texte/runde9-haiku-mit/H3.md"
+  },
+  "T14": {
+    "bedingung": "haiku-ohne",
+    "aufgabe": "H2",
+    "pfad": "pruefung/texte/pruefsatz-haiku-ohne/H2.md"
+  },
+  "T15": {
+    "bedingung": "haiku-mit",
+    "aufgabe": "H5",
+    "pfad": "pruefung/texte/runde9-haiku-mit/H5.md"
+  },
+  "T16": {
+    "bedingung": "haiku-ohne",
+    "aufgabe": "H5",
+    "pfad": "pruefung/texte/pruefsatz-haiku-ohne/H5.md"
+  },
+  "T17": {
+    "bedingung": "haiku-mit",
+    "aufgabe": "H4",
+    "pfad": "pruefung/texte/runde9-haiku-mit/H4.md"
+  },
+  "T18": {
+    "bedingung": "opus-mit",
+    "aufgabe": "H1",
+    "pfad": "pruefung/texte/runde9-opus-mit/H1.md"
+  },
+  "T19": {
+    "bedingung": "haiku-mit",
+    "aufgabe": "H2",
+    "pfad": "pruefung/texte/runde9-haiku-mit/H2.md"
+  },
+  "T20": {
+    "bedingung": "haiku-ohne",
+    "aufgabe": "H6",
+    "pfad": "pruefung/texte/pruefsatz-haiku-ohne/H6.md"
+  },
+  "T21": {
+    "bedingung": "haiku-ohne",
+    "aufgabe": "H3",
+    "pfad": "pruefung/texte/pruefsatz-haiku-ohne/H3.md"
+  },
+  "T22": {
+    "bedingung": "opus-ohne",
+    "aufgabe": "H1",
+    "pfad": "pruefung/texte/pruefsatz-opus-ohne/H1.md"
+  },
+  "T23": {
+    "bedingung": "haiku-ohne",
+    "aufgabe": "H4",
+    "pfad": "pruefung/texte/pruefsatz-haiku-ohne/H4.md"
+  },
+  "T24": {
+    "bedingung": "haiku-mit",
+    "aufgabe": "H1",
+    "pfad": "pruefung/texte/runde9-haiku-mit/H1.md"
+  }
+}

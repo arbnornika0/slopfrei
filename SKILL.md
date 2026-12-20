@@ -147,9 +147,9 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
    es plausibel klingt. Ausgenommen sind Erklärungen und erkennbare Beispiele nach Regel 2. Titel und Werbezeilen
    versprechen nicht mehr, als das Material hergibt. Verlangt der Text eine Handlung, die ohne eine fehlende Angabe
    nicht möglich ist (etwa eine Frist oder ein Betrag), schreibe `[offen: …]` an die Stelle, statt sie zu
-   erfinden. Was nur nützlich wäre, nennst du nach dem Text, nicht im Text. Nennt das
-   Material eine Stelle, aber keine Nummer oder Adresse, genügt die Stelle; was nur schön wäre, lässt du weg oder
-   nennst es nach dem Text.
+   erfinden. Was nur nützlich wäre, nennst du nach dem Text, nicht im Text. Kontaktangaben (Telefon,
+   Adresse, Link) sind nie ein Grund für `[offen: …]`: Der Absender fügt sie ein; du schreibst die Handlung ohne
+   sie («Vereinbaren Sie eine Erstberatung»); nennt das Material eine Stelle, genügt die Stelle.
 2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch. Ersetze jeden Fund der Punkte 1 bis 5
    (Einstieg, Teaser, Zwischentitel-Flut, «Fazit», Pathos); bei den übrigen Punkten jedes gehäufte Vorkommen.
 3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
