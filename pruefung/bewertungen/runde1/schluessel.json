@@ -1,0 +1,62 @@
+{
+  "T01": {
+    "bedingung": "mit",
+    "aufgabe": "D5",
+    "pfad": "pruefung/texte/runde1-mit/D5.md"
+  },
+  "T02": {
+    "bedingung": "mit",
+    "aufgabe": "D1",
+    "pfad": "pruefung/texte/runde1-mit/D1.md"
+  },
+  "T03": {
+    "bedingung": "ohne",
+    "aufgabe": "D3",
+    "pfad": "pruefung/texte/runde0-ohne/D3.md"
+  },
+  "T04": {
+    "bedingung": "ohne",
+    "aufgabe": "D2",
+    "pfad": "pruefung/texte/runde0-ohne/D2.md"
+  },
+  "T05": {
+    "bedingung": "ohne",
+    "aufgabe": "D5",
+    "pfad": "pruefung/texte/runde0-ohne/D5.md"
+  },
+  "T06": {
+    "bedingung": "mit",
+    "aufgabe": "D6",
+    "pfad": "pruefung/texte/runde1-mit/D6.md"
+  },
+  "T07": {
+    "bedingung": "ohne",
+    "aufgabe": "D1",
+    "pfad": "pruefung/texte/runde0-ohne/D1.md"
+  },
+  "T08": {
+    "bedingung": "mit",
+    "aufgabe": "D2",
+    "pfad": "pruefung/texte/runde1-mit/D2.md"
+  },
+  "T09": {
+    "bedingung": "ohne",
+    "aufgabe": "D6",
+    "pfad": "pruefung/texte/runde0-ohne/D6.md"
+  },
+  "T10": {
+    "bedingung": "mit",
+    "aufgabe": "D3",
+    "pfad": "pruefung/texte/runde1-mit/D3.md"
+  },
+  "T11": {
+    "bedingung": "ohne",
+    "aufgabe": "D4",
+    "pfad": "pruefung/texte/runde0-ohne/D4.md"
+  },
+  "T12": {
+    "bedingung": "mit",
+    "aufgabe": "D4",
+    "pfad": "pruefung/texte/runde1-mit/D4.md"
+  }
+}

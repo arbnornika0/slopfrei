@@ -21,7 +21,7 @@ import sys
 
 VOKALE = set("aeiouäöüyAEIOUÄÖÜY")
 # Vokalverbindungen, die als ein Silbenkern zählen
-DIPHTHONGE = ("ai", "au", "äu", "eu", "ei", "ie", "aa", "ee", "oo")
+DIPHTHONGE = ("ai", "au", "äu", "eu", "ei", "ey", "ay", "ie", "aa", "ee", "oo")
 
 # Abkürzungen, nach deren Punkt kein Satz endet (kleingeschrieben, ohne Punkt)
 ABKUERZUNGEN = {
@@ -42,7 +42,7 @@ WORT = re.compile(r"[A-Za-zÄÖÜäöüßÀ-ÿ]+(?:[-'’][A-Za-zÄÖÜäöüß�
 
 def silben(wort):
     """Zählt die Silben eines deutschen Wortes näherungsweise über Silbenkerne."""
-    w = wort.lower()
+    w = wort.lower().replace("qu", "qv")  # «qu»: das u ist kein Silbenkern
     anzahl = 0
     i = 0
     while i < len(w):
@@ -139,9 +139,11 @@ def messen(text):
         "satzlaenge_sd": None,
         "satzlaenge_max": max(laengen) if laengen else 0,
         "anteil_saetze_ueber_20": None,
+        "anteil_saetze_ueber_25": None,
         "anteil_saetze_ueber_30": None,
         "anteil_lange_woerter": None,
         "wstf1": None,
+        "wstf4": None,
         "flesch_amstad": None,
         "lix": None,
         "nominalstil_je_100": None,
@@ -164,10 +166,13 @@ def messen(text):
         "satzlaenge_median": statistics.median(laengen),
         "satzlaenge_sd": statistics.pstdev(laengen),
         "anteil_saetze_ueber_20": 100 * sum(1 for l in laengen if l > 20) / n_saetze,
+        "anteil_saetze_ueber_25": 100 * sum(1 for l in laengen if l > 25) / n_saetze,
         "anteil_saetze_ueber_30": 100 * sum(1 for l in laengen if l > 30) / n_saetze,
         "anteil_lange_woerter": iw,
         # 1. Wiener Sachtextformel (Bamberger & Vanecek 1984), für Sachtexte
         "wstf1": 0.1935 * ms + 0.1672 * sl + 0.1297 * iw - 0.0327 * es - 0.875,
+        # 4. Wiener Sachtextformel als Gegenprobe (nur MS und SL)
+        "wstf4": 0.2744 * ms + 0.2656 * sl - 1.693,
         # Flesch-Reading-Ease, deutsche Anpassung nach Amstad (1978)
         "flesch_amstad": 180 - sl - 58.5 * asw,
         # Lesbarkeitsindex LIX (Björnsson 1968)
@@ -193,12 +198,14 @@ def bericht(m):
         f"  Satzlänge: Mittel {_zahl(m['satzlaenge_mittel'])}, Median {_zahl(m['satzlaenge_median'])}, "
         f"längster Satz {m['satzlaenge_max']} Wörter",
         f"  Sätze über 20 Wörter: {_zahl(m['anteil_saetze_ueber_20'], 0)} %, "
-        f"über 30 Wörter: {_zahl(m['anteil_saetze_ueber_30'], 0)} %",
+        f"über 25: {_zahl(m['anteil_saetze_ueber_25'], 0)} %, über 30: {_zahl(m['anteil_saetze_ueber_30'], 0)} %",
         f"  Wörter mit mehr als 6 Buchstaben: {_zahl(m['anteil_lange_woerter'], 0)} %",
         f"  Nominalstil (-ung, -heit, -keit, -ion, -ität je 100 Wörter): {_zahl(m['nominalstil_je_100'])}",
-        f"  1. Wiener Sachtextformel: {_zahl(m['wstf1'])}  (etwa Schulstufe; 4 = sehr leicht, 15 = sehr schwer)",
-        f"  Flesch nach Amstad: {_zahl(m['flesch_amstad'], 0)}  (0 = sehr schwer, 100 = sehr leicht)",
-        f"  LIX: {_zahl(m['lix'], 0)}  (unter 40 leicht, über 60 sehr schwer)",
+        f"  Wiener Sachtextformel 1: {_zahl(m['wstf1'])}, Gegenprobe Formel 4: {_zahl(m['wstf4'])}"
+        "  (Schulstufe; 4 = sehr leicht, 15 = sehr schwer)",
+        f"  Flesch nach Amstad: {_zahl(m['flesch_amstad'], 0)}  (höher = leichter; Zeitungen etwa 50 bis 60)",
+        f"  LIX: {_zahl(m['lix'], 0)}  (höher = schwerer; Skalen uneinheitlich, über 60 gilt als schwer)",
+        "  Die Silbenzählung ist eine Näherung (Fremdwörter, Fugen wie «Museum»).",
         "",
         "Rhythmus",
         f"  Streuung der Satzlänge (Standardabweichung): {_zahl(m['satzlaenge_sd'])} Wörter",

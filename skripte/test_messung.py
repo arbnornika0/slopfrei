@@ -21,6 +21,11 @@ class Silben(unittest.TestCase):
             with self.subTest(wort=wort):
                 self.assertEqual(messung.silben(wort), erwartet)
 
+    def test_qu_zaehlt_als_konsonant(self):
+        for wort, erwartet in [("Quittung", 2), ("Quelle", 2), ("bequem", 2)]:
+            with self.subTest(wort=wort):
+                self.assertEqual(messung.silben(wort), erwartet)
+
     def test_mindestens_eine_silbe(self):
         self.assertEqual(messung.silben("Pst"), 1)
 
@@ -77,6 +82,10 @@ class Formeln(unittest.TestCase):
     def test_flesch_amstad(self):
         erwartet = 180 - 3.5 - 58.5 * (8 / 7)
         self.assertAlmostEqual(messung.messen(self.TEXT)["flesch_amstad"], erwartet, places=4)
+
+    def test_wiener_sachtextformel_4(self):
+        # 0.2744*MS + 0.2656*SL - 1.693
+        self.assertAlmostEqual(messung.messen(self.TEXT)["wstf4"], 0.2656 * 3.5 - 1.693, places=4)
 
     def test_lix(self):
         erwartet = 3.5 + 100 / 7

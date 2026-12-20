@@ -1,0 +1,176 @@
+---
+name: verstaendlich-schreiben
+description: Verwenden, wenn ein deutscher Text geschrieben, überarbeitet, gekürzt, vereinfacht oder auf Verständlichkeit geprüft werden soll, etwa ein Blogartikel, Web- oder Produkttext, eine E-Mail, ein Brief, Newsletter, eine Anleitung oder ein Hinweis; auch wenn ein Text nach KI, Floskeln, Werbung oder Amtsdeutsch klingt. Use when writing, revising or reviewing German-language prose for clarity and readability.
+---
+
+# Verständlich schreiben
+
+Dieser Skill setzt das **Hamburger Verständlichkeitsmodell** (Langer, Schulz von Thun, Tausch) für deutsche Texte
+um. Ein Text ist verständlich, wenn er **für seine Leser** einfach, geordnet, angemessen knapp und mit Mass
+anregend ist. Diese vier Eigenschaften heissen **Verständlichmacher**.
+
+Zwei Regeln gelten immer:
+
+1. **Für bestimmte Leser schreiben.** Was einfach ist, hängt davon ab, wer liest.
+2. **Nichts erfinden.** Jede Aussage über die Sache steht im Material: Tatsachen, Zahlen, Fristen, Folgen,
+   Eigenschaften, Versprechen. **Erklären ist erlaubt:** ein Vergleich, ein Alltagsbeispiel oder Allgemeinwissen,
+   das das Material verständlich macht, ohne über die Sache etwas Neues zu behaupten.
+
+## Arbeitsweise erkennen
+
+| Anfrage | Arbeitsweise | Ergebnis |
+|---|---|---|
+| Text aus Notizen, Stichpunkten oder einem Auftrag | **Schreiben** | fertiger Text |
+| ein vorhandener Text soll besser, kürzer oder verständlicher werden | **Überarbeiten** | überarbeiteter Text |
+| «Wie verständlich ist das?», Feedback, Prüfung | **Beurteilen** | Verständlichkeitsfenster und Diagnose |
+
+Schreiben und Überarbeiten folgen den Schritten 1 bis 5. Beurteilen hat einen eigenen Abschnitt.
+
+## 1. Leser und Zweck klären
+
+Beantworte für dich, bevor du schreibst:
+
+- **Wer liest?** Rolle, Vorwissen zum Thema, Sprachkenntnis, Lesesituation.
+- **Wozu?** Was sollen die Leser danach wissen, entscheiden oder tun?
+- **Textsorte und Absender:** Wer spricht (Person, Firma, Behörde)? Sie oder Du?
+- **Variante:** Schweiz (Standard), Deutschland oder Österreich (`referenz/rechtschreibung.md`).
+
+Fehlt eine Angabe, entnimm sie dem Auftrag oder nimm das Plausibelste an und nenne die Annahme nach dem Text.
+Frage nur nach, wenn du im Gespräch mit dem Nutzer bist **und** die Antwort den Text grundlegend ändern würde
+(meist: völlig unklar, wer liest). In automatischen Abläufen fragst du nie.
+
+Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemandem, was er sicher weiss.
+
+## 2. Inhalt ordnen, bevor du formulierst
+
+1. Sammle alle Fakten aus dem Material. Trenne, was die Leser **brauchen**, von dem, was nur interessant ist.
+2. Bestimme den **Kern**: den Satz, den die Leser mitnehmen sollen. Er steht im ersten Absatz.
+3. Ordne den Rest so, wie die Leser ihn brauchen: Bekanntes vor Neuem, Allgemeines vor Einzelheiten, Ergebnis
+   vor Schritten, Bedingung vor Handlung.
+4. Lies den Abschnitt deiner Textsorte in `referenz/textsorten.md` und wähle danach die äussere Form
+   (Zwischentitel, Listen, Absätze). Sie macht die Ordnung sichtbar, sie ersetzt sie nicht.
+5. **Längenvorgabe:** Erreiche sie mit Erklärungen und Beispielen, die den Lesern helfen, nie mit neuen
+   Behauptungen oder Wiederholungen. Reicht das Material trotzdem nicht, schreib kürzer und nenne das nach dem Text.
+
+## 3. Formulieren nach den vier Verständlichmachern
+
+### Einfachheit: Ziel `++`
+
+- Ein Gedanke pro Satz. Die Hauptsache in den Hauptsatz.
+- Das Verb früh; wenig Text zwischen zusammengehörigen Verbteilen.
+- Verben statt Substantive auf -ung, -heit, -keit: «Wir prüfen» statt «Die Prüfung erfolgt».
+- Aktiv, wenn jemand handelt. Sag, wer es tut.
+- Wörter, die diese Leser kennen. Fachwörter nur, wenn die Leser sie kennen oder brauchen, dann beim ersten Mal erklären.
+- Für dieselbe Sache immer dasselbe Wort.
+- Konkret: ein Beispiel, eine Zahl, eine Situation aus der Welt der Leser, aus dem Material.
+- Weitere Regeln zu Wort, Satz und Text: `referenz/einfache-sprache.md`.
+
+### Gliederung/Ordnung: Ziel `++`
+
+- Der Anfang sagt, worum es geht und was die Leser davon haben oder tun müssen.
+- Ein Absatz, ein Gedanke. Der erste Satz eines Absatzes sagt, worum es darin geht.
+- Zusammenhänge benennen, wo es sie gibt: «weil», «deshalb», «aber», «zum Beispiel». Keine Füllübergänge
+  («Darüber hinaus», «Zudem»).
+- Wichtiges durch seine Stellung hervorheben (am Anfang, als eigener kurzer Satz), nicht durch Fettdruck.
+
+### Kürze/Prägnanz: Ziel `+` bis `0`, nicht maximal
+
+- Streichen: Floskeln, Ankündigungen, Wiederholungen ohne Zweck, Nebensächliches.
+- Behalten: Wiederholung mit Zweck. In langen Texten darf das Wichtigste am Ende nochmals stehen; Unvertrautes
+  darf ein zweites Beispiel bekommen.
+- Kein Telegrammstil: Artikel, Verben und Verbindungswörter bleiben stehen.
+- Verständlicher heisst nicht immer kürzer: In den Hamburger Studien wurden rund 40 % der verbesserten Texte
+  kürzer, die übrigen länger.
+
+### Anregende Zusätze: Ziel `+` bis `0`, nicht maximal
+
+- Anregung trägt den Inhalt: ein konkretes Beispiel aus dem Alltag der Leser, ein treffender Vergleich, die
+  direkte Anrede, eine Frage, die die Leser wirklich haben und die der Text sofort beantwortet.
+- **Jeder Text über etwa 150 Wörter bekommt mindestens ein konkretes Beispiel**, das den Kern anschaulich macht:
+  eine typische Frage der Leser, eine Situation aus ihrem Alltag, ein Vergleich. Solche Beispiele darfst du
+  bilden, wenn sie erkennbar Beispiele sind und nichts Neues über die Sache behaupten («Eine Kundin fragt um
+  22 Uhr, ob ihr Paket unterwegs ist»).
+- Blog, Ratgeber und Web: Ziel `+`. E-Mail, Brief und Rechtstext: `0` genügt; dort regt die direkte, freundliche
+  Anrede an.
+- Sparsam: lieber ein starkes Beispiel als drei Effekte.
+- Erst die Ordnung, dann die Anregung. Wackelt der Aufbau, macht Anregung es schlimmer.
+
+Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
+
+## 4. Prüfen vor der Abgabe
+
+1. **Treue:** Jede Tatsache, Zahl, Frist, Folge und jedes Versprechen findet sich im Material. Titel und
+   Werbezeilen versprechen nicht mehr, als das Material hergibt. Fehlt etwas Wichtiges, schreibe
+   `[offen: …]` an die Stelle, statt es zu erfinden.
+2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch und ersetze jeden Fund.
+3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
+4. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
+5. **Beim Überarbeiten:** Vergleiche Satz für Satz mit der Vorlage. Sind alle Fakten, Namen, Zahlen und Fristen
+   noch da und unverändert? Stimmt nach dem Umbau jede Aussage noch: Wer tut, beschliesst oder verlangt was?
+
+## 5. Abgabe
+
+Zuerst der Text, ohne Vorbemerkung. Danach, nach einer Zeile `---`, höchstens drei kurze Zeilen:
+
+- Annahmen (Leser, Variante), falls du welche treffen musstest
+- offene Fragen `[offen: …]`
+- das Verständlichkeitsfenster: `Einfachheit ++ · Gliederung + · Kürze/Prägnanz 0 · Anregende Zusätze +`
+
+Will der Nutzer nur den Text, oder geht der Text in eine Datei, ein Formular oder einen automatischen Ablauf:
+nur den Text.
+
+## Überarbeiten: was zusätzlich gilt
+
+- Die Vorlage ist das Material. Fakten, Fristen, Namen, Zahlen und Zitate bleiben genau erhalten. Keine neuen
+  Aussagen über die Sache, auch keine neuen Begründungen. Erklären darfst du (Regel 2): Fachwörter, die die Leser
+  nicht kennen, erklärst du; ein Beispiel ergänzt du nur, wo die Vorlage zu abstrakt bleibt.
+- Register und Anrede bleiben, ausser sie passen nicht zu den Lesern.
+- KI-Muster der Vorlage verschwinden, und es kommen keine neuen hinzu (auch keine Zwischentitel-Flut).
+- Ist die Vorlage schon gut, ändere wenig und sag das.
+- Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
+  ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt. Weise auf Stellen hin, die eine juristische
+  Prüfung brauchen.
+
+## Beurteilen
+
+1. Kläre die Leser (Schritt 1). Ohne Leser keine Beurteilung.
+2. Lies den ganzen Text. Bilde je Verständlichmacher einen **Gesamteindruck** und stufe ihn von `−−` bis `++` ein,
+   mit den Ankern in `referenz/hamburger-modell.md`, Abschnitt 6. Die Skala misst, **wie stark** ein Merkmal
+   ausgeprägt ist, nicht wie gut der Text ist.
+3. Gib aus:
+   - das Verständlichkeitsfenster mit den vier Werten
+   - je Verständlichmacher ein bis zwei Sätze Begründung mit kurzen Zitaten aus dem Text
+   - die Abweichung vom Optimalprofil mit Richtung, z. B. «Kürze/Prägnanz `++`: zu gedrängt»
+   - die drei wirksamsten Verbesserungen, Einfachheit und Gliederung zuerst
+   - Treue (Erfundenes, Fehlendes) und gehäufte KI-Muster, falls vorhanden
+4. Kannst du Code ausführen, liefert `python3 skripte/messung.py text.md` Satzlängen und Lesbarkeitswerte als
+   Hinweise zur Einfachheit. Die Zahlen stützen das Urteil, sie ersetzen es nicht.
+5. Sag dazu, dass es eine Einschätzung ist, kein Test mit echten Lesern.
+
+## Eigene Stimme
+
+Gibt der Nutzer eigene Texte oder ein Stilprofil mit, oder liegt eine `STIMME.md` im Projekt, schreibe in dieser
+Stimme: `referenz/stimme.md`. Bei Konflikt gewinnt die Verständlichkeit, ausser der Nutzer will es anders.
+
+## Häufige Fehler
+
+| Fehler | Warum falsch | Richtig |
+|---|---|---|
+| Jeder Abschnitt bekommt einen Zwischentitel, dazu Listen und Fettdruck | äussere Form ohne innere Ordnung; Hervorhebungen zeigen keinen gesicherten Effekt | Absätze mit klarem ersten Satz; Zwischentitel nach Länge (`textsorten.md`) |
+| Am Ende steht ein «Fazit» | wiederholt einen kurzen Text, Leerlauf | mit dem nächsten Schritt für die Leser enden |
+| Die Notizen werden «angereichert»: Folgen, Zahlen, Beispiele kommen dazu | verletzt die Treue, Leser werden falsch informiert | nur das Material; Lücken als `[offen: …]` |
+| Ein Slogan verspricht mehr, als das Produkt tut | Treue | Nutzen genau benennen |
+| «Einfach» wird kindlich | Einfachheit ist relativ zu den Lesern | für Fachleser Fachwörter lassen, Sätze trotzdem klar |
+| Kürze wird maximiert | Optimum ist `+` bis `0`; Telegrammstil schadet | streichen, was nichts trägt, Zusammenhänge stehen lassen |
+| Anregung als Effekt: rhetorische Frage, «Stell dir vor», Pathos am Schluss | Leerlauf, klingt nach Schablone | ein konkretes Beispiel aus der Welt der Leser |
+
+## Nachschlagen
+
+| Datei | Wann |
+|---|---|
+| `referenz/textsorten.md` | vor jedem Schreiben und Überarbeiten (Abschnitt der Textsorte) |
+| `referenz/ki-muster.md` | vor jeder Abgabe (Schnellprüfung) |
+| `referenz/rechtschreibung.md` | bei Zahlen, Beträgen, Daten, Anrede, Gruss, Anführungszeichen |
+| `referenz/einfache-sprache.md` | bei Amts-, Fach- und Rechtstexten und für Leser mit wenig Deutschkenntnis |
+| `referenz/hamburger-modell.md` | beim Beurteilen und wenn die Gewichtung der Verständlichmacher unklar ist |
+| `referenz/stimme.md` | wenn eigene Texte oder ein Stilprofil vorliegen |

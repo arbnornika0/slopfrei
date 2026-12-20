@@ -60,7 +60,9 @@ ein verständlicher Text gebaut ist, und misst es. KI-Muster sind dabei nur ein 
 - **Herablassende Einfachheit:** Texte, die für Fachleser kindlich oder platt klingen. Einfachheit
   ist immer relativ zum Leser.
 - **Listen-Look:** Gliederung wird als Aufzählungen, Zwischentitel und Fettdruck missverstanden.
-  Genau das ist ein KI-Merkmal. Das Modell meint vor allem die innere Ordnung.
+  Genau das ist ein KI-Merkmal. Im Modell sind innere Ordnung und äussere Gliederung zwei Teile
+  derselben Dimension; die äussere Form macht die Ordnung sichtbar, sie ersetzt sie nicht.
+  *(Korrigiert nach Dossier 01: «vor allem die innere Ordnung» ist in den Quellen nicht belegt.)*
 - **Erfundene Wissenschaft:** Regeln, Befunde oder Zitate, die dem Modell oder einer Quelle
   zugeschrieben werden, dort aber nicht stehen. Jede Regel muss auf eine Quelle zurückführbar sein.
 - **Formelgläubigkeit:** Ein Lesbarkeitswert ersetzt das Urteil. Das Modell beruht auf
@@ -81,7 +83,8 @@ ein verständlicher Text gebaut ist, und misst es. KI-Muster sind dabei nur ein 
   Skill muss ohne Codeausführung vollständig funktionieren. Das Skript ist eine Ergänzung.
 - **Skript:** Python 3, nur Standardbibliothek, keine Abhängigkeiten.
 - **Sprache aller Dateien:** Deutsch, Schweizer Rechtschreibung (ss statt ß, «Guillemets»,
-  Tausendertrennzeichen 1'000 in Schweizer Texten).
+  Tausender mit geschütztem Leerschlag nach den Schreibweisungen des Bundes, Apostroph als
+  verbreitete Praxis zulässig, im Text konsistent). *(Korrigiert nach Dossier 02, Abschnitt 7.3.)*
 - **Quellenlage:**
   - Das Originalwerk (Langer, Schulz von Thun, Tausch: *Sich verständlich ausdrücken*, Reinhardt)
     ist nicht frei zugänglich. Frei zugänglich sind akademische Sekundärquellen, z. B. Tergan &
@@ -142,6 +145,33 @@ ein verständlicher Text gebaut ist, und misst es. KI-Muster sind dabei nur ein 
 - **Veröffentlichung auf GitHub** macht der Auftraggeber selbst. Der Bauende bereitet das Repo
   lokal vor.
 
+#### Freigabekriterium, angepasst nach Entwicklungsrunde 1 und vor jedem Blick auf den Prüfsatz
+
+**Grund:** In Runde 1 lag schon die Grundlinie ohne Skill (Opus) bei Gliederung +1.89 und
+Einfachheit +1.44, also bereits im Zielband des Optimalprofils (+1 bis +2). Eine «klare
+Verbesserung» bei diesen beiden Massen kann eine Skala mit Obergrenze +2 dort kaum zeigen
+(Deckeneffekt). Das ursprüngliche Kriterium war damit für einen starken Schreiber nicht prüfbar.
+Es wird ersetzt, bevor der Prüfsatz läuft. Der Prüfsatz selbst bleibt unverändert.
+
+**Neue Schlussmessung:** Prüfsatz H1 bis H6, zwei Schreibermodelle (Opus als starker, Haiku als
+schwächerer Schreiber), je ohne und mit Skill, also 24 Texte. Drei Beurteiler auf Sonnet beurteilen
+alle 24 Texte blind und gemischt.
+
+**Der Skill gilt als freigegeben, wenn über beide Schreiber gemittelt gilt:**
+
+1. Mit Skill liegt jeder der vier Verständlichmacher im Optimalprofil oder näher daran als ohne
+   Skill (Abstand zum Optimalprofil mit Skill ≤ ohne Skill).
+2. Treue zum Material mit Skill ≥ ohne Skill, und kein Text mit Skill erhält von der Mehrheit der
+   Beurteiler Treue 0.
+3. Gesamturteil mit Skill höher als ohne Skill, für jeden der beiden Schreiber, und in mindestens
+   4 der 6 Aufgaben je Schreiber nicht tiefer.
+4. KI-Anmutung mit Skill tiefer als ohne Skill.
+5. Kürze/Prägnanz mit Skill nicht unter 0 im Mittel (kein Aufblähen).
+
+Zusätzlich wird für den schwächeren Schreiber getrennt berichtet, wie sich Einfachheit und Gliederung
+verändern; dort ist kein Deckeneffekt zu erwarten. Alle Zahlen stehen ungeschönt in der README, auch
+wenn ein Kriterium verfehlt wird.
+
 ### 7.2 Vom Entwurfsverfasser vorgeschlagen (korrigierbar)
 
 - **Quellenarbeit zuerst:** Vor SKILL.md und referenz/ steht eine eigene Phase. Sie liest die
@@ -194,9 +224,9 @@ ein verständlicher Text gebaut ist, und misst es. KI-Muster sind dabei nur ein 
   mit Textbelegen, die Abweichung vom Optimalprofil und die wirksamsten Verbesserungen zuerst.
 - **Optimalprofil**, wie in den Sekundärquellen belegt: Einfachheit hoch (++/+), Gliederung/Ordnung
   hoch (++/+), Kürze/Prägnanz mittel (+/0), Anregende Zusätze mittel (+/0). Einfachheit gilt als
-  wichtigster Faktor. Befund der Originalstudie: Laien überschätzen anregende Zusätze und
-  unterschätzen Kürze/Prägnanz. Die oft zitierte Aussage, anregende Zusätze helfen nur bei guter
-  Gliederung, ist **noch zu prüfen**.
+  wichtigster Faktor. *(Korrigiert nach Dossier 01: Der «Laien-Befund» ist in den Quellen nicht
+  belegt und entfällt. Dass anregende Zusätze die Gliederung nicht verdrängen dürfen, ist eine
+  Konvention der Autoren, keine gemessene Wechselwirkung. Das Stimulanz-Band reicht bis `−`.)*
 - **Messskript:** Liefert nur Hinweise für Einfachheit und teilweise Kürze, z. B.
   Satzlängenverteilung, Anteil langer Wörter, Nominalstil-Indikatoren (Häufung von -ung/-heit/-keit),
   Wiener Sachtextformel (Bamberger & Vanecek, 1984, weil für Deutsch entwickelt). Die Ausgabe sagt
@@ -218,6 +248,27 @@ ein verständlicher Text gebaut ist, und misst es. KI-Muster sind dabei nur ein 
 - **Stimme:** Aus mitgegebenen Texten entsteht ein Stilprofil (z. B. typische Satzlänge, Wortwahl,
   Haltung, Anredeform). Es ergänzt das Modell und verdrängt es nicht: Bei Konflikt gewinnt die
   Verständlichkeit, ausser der Nutzer will es anders.
+
+## 7.3 Korrekturen nach der Forschung (2026-12-20)
+
+Die Forschung ging vor; wo eine Quelle dem Entwurf widersprach, gilt die Quelle (Abschnitt 7.2).
+Die Dossiers liegen unter `docs/forschung/`. Wichtigste Änderungen:
+
+- Laien-Befund und «vor allem innere Ordnung»: unbelegt, gestrichen (siehe oben).
+- Hervorhebungen und Unterstreichungen zeigten in einer Metaanalyse keinen gesicherten Effekt;
+  ablenkende «verführerische Details» schaden (Dossier 01, Abschnitt 8.4). Das stützt das Anti-Ziel
+  Listen-Look.
+- Für Satzlänge gibt es keine belegte Höchstzahl; die Zahlen 25/15 für DIN 8581-1 und die «neun
+  Wörter» der dpa sind nicht an der Quelle geprüft (Dossier 02, Abschnitt 4.2). Der Skill nennt
+  keine Grenzwerte.
+- Den Wortlaut der Normen hat das Projekt nicht eingesehen, nur ihre Inhaltsverzeichnisse. Der Skill
+  nennt Normabschnitte nur als «behandelt das Thema».
+- humanizer-german ist kein Fork von blader/humanizer und hat keine Lizenz; nichts daraus übernommen.
+- Pangram hat keinen freien Zugang ohne Konto; GPTZero nutzt seit Herbst 2023 nicht mehr nur
+  Perplexität und «Burstiness». Es gibt keinen Beleg, dass Qualitätsregeln allein KI-Texte unter
+  trainierten Detektoren durchbringen: Ziel 9 bleibt «möglich, nicht zugesichert» (Dossier 03).
+- Messskript: 4. Wiener Sachtextformel als Gegenprobe ergänzt, «qu» bei der Silbenzählung
+  berücksichtigt, Anteil der Sätze über 25 Wörter ergänzt (Dossier 02, Abschnitte 5.1, 5.6, 5.7).
 
 ## 8. Dem Bauenden überlassen
 
