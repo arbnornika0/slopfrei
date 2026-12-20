@@ -28,15 +28,15 @@ Forschungswerte):
 | Länge | Zwischentitel | Listen | Fettdruck |
 |---|---|---|---|
 | bis etwa 250 Wörter | keine | nur für 3 und mehr gleichartige Punkte (Termine, Unterlagen, Schritte) | höchstens eine Frist oder Handlung, die niemand übersehen darf |
-| 250 bis 600 Wörter | höchstens 2 bis 3, nur wenn der Text aus klar getrennten Teilen besteht | wie oben | wie oben |
+| 250 bis 600 Wörter | 2 bis 3, wenn der Text aus getrennten Teilen besteht; Blogartikel immer (Abschnitt 2) | wie oben | wie oben |
 | über 600 Wörter | ja, etwa alle 150 bis 300 Wörter | wie oben | wie oben |
 
 - **Verlangt der Auftrag eine Form** (etwa «drei Abschnitte mit Titeln»), gilt der Auftrag vor dieser Tabelle.
 - Web- und Produkttexte sind die Ausnahme: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel,
   weil Besucher einer Webseite überfliegen (Abschnitt 3).
 - Briefe und E-Mails bekommen keine Zwischentitel, egal wie lang.
-- Gibt es Zwischentitel, steht unter jedem mindestens zwei Absätze oder rund 120 Wörter. Das ist eine Untergrenze,
-  kein Grund, einen Zwischentitel zu setzen.
+- Unter jedem Zwischentitel stehen mindestens zwei Absätze, ausser bei Webtexten. Das ist eine Untergrenze, kein
+  Grund, einen Zwischentitel zu setzen.
 - Zwischentitel sind **Aussagen oder Fragen der Leser**, nicht Etiketten im Doppelpunkt-Schema.
   Nicht: «Der Datenschutz: nicht nebenbei erledigen». Sondern: «Klären Sie den Datenschutz vor dem Start».
 - Eine Liste ersetzt keinen Gedankengang. Begründungen, Abwägungen und Zusammenhänge gehören in Sätze.
@@ -67,9 +67,9 @@ Forschungswerte):
   erledigt», wenn die App nur Quittungen erfasst.
 - **Untertitel:** ein eigener Satz direkt unter dem Titel: für wen, und wie der Nutzen entsteht.
 - **Abschnitte:** je ein Nutzen mit eigenem kurzem Titel, zuerst was die Leser gewinnen, dann die Funktion, die
-  es bewirkt. Jeden Fakt
-  nur einmal nennen. Konkrete Fakten (Preis, Datenstandort, Formate) nüchtern nennen, nicht ausschmücken
-  («in Zürich gespeichert», nicht «sicher in Zürich», wenn über Sicherheit nichts im Material steht).
+  es bewirkt. Jeden Fakt nur einmal nennen; die einzige Ausnahme ist das Angebot (unten). Konkrete Fakten (Preis,
+  Datenstandort, Formate) nüchtern nennen, nicht ausschmücken («in Zürich gespeichert», nicht «sicher in Zürich»,
+  wenn über Sicherheit nichts im Material steht).
 - **Angebot und Handlungsaufforderung:** Ein Gratis-Test oder ein tiefer Preis ist ein Argument: früh erwähnen
   (im Untertitel oder ersten Abschnitt) und bei der Handlungsaufforderung wiederholen. Die Aufforderung ist
   Verb plus Gegenstand: «30 Tage gratis testen», «Demo buchen». Was danach passiert (z. B. Preis nach dem Test),
