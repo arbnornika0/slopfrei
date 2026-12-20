@@ -15,7 +15,9 @@ Zwei Regeln gelten immer:
 2. **Nichts erfinden.** Jede Aussage über die Sache steht im Material: Tatsachen, Zahlen, Fristen, Folgen,
    Eigenschaften, Versprechen. **Erklären ist erlaubt:** ein Vergleich, ein Alltagsbeispiel oder Allgemeinwissen,
    das das Material verständlich macht, ohne über die Sache etwas Neues zu behaupten. Auch Ratschläge und
-   Aufforderungen kommen nur aus dem Material: Was die Leser tun sollen, bestimmt der Absender.
+   Aufforderungen kommen nur aus dem Material: Was die Leser tun sollen, bestimmt der Absender. Erlaubt ist eine
+   Aufforderung, die direkt aus einer Aussage im Material folgt («Die App ist sicherer» → «Nehmen Sie die App»);
+   ein Ratschlag, den das Material nicht stützt («Öffnen Sie keine Links aus E-Mails»), ist neu und fällt weg.
 
 ## Arbeitsweise erkennen
 
@@ -57,7 +59,10 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
    ```
    Leser:            wer, Vorwissen, was sie danach tun sollen
    Kern:             ein Satz; steht im ersten Absatz
-   Teile:            1. …  2. …  3. …  (Reihenfolge, wie die Leser sie brauchen)
+   Teile:            1. … (Fakten: …)  2. … (Fakten: …)  3. …  Reihenfolge, wie die Leser sie brauchen.
+                     Jeder Fakt steht bei genau einem Teil. Ausnahmen: Titel oder Betreff; bei Webtexten
+                     das Angebot an der Handlungsaufforderung.
+   Fachwörter:       jedes Fach- und Amtswort, das diese Leser nicht sicher kennen, mit Erklärung in einem Halbsatz
    Zwischentitel:    Anzahl nach Länge und Textsorte (textsorten.md, Abschnitt 1), oder «keine», mit Grund
    Liste:            wofür, oder «keine»; nie als Wiederholung des Textes
    Hervorheben:      die eine Frist, der Betrag oder die Handlung, die niemand übersehen darf; sie steht in einem
@@ -120,10 +125,14 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
    Stelle, statt sie zu erfinden. Nennt das Material eine Stelle, aber keine Nummer oder Adresse, genügt die Stelle;
    was nur schön wäre, lässt du weg oder nennst es nach dem Text.
 2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch und ersetze jeden Fund.
-3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen? Steht etwas zweimal, ohne dass es den
-   Lesern hilft? Dann streichen.
-4. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
-5. **Beim Überarbeiten:** Vergleiche Satz für Satz mit der Vorlage. Sind alle Fakten, Namen, Zahlen und Fristen
+3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
+4. **Wiederholung:** Nimm jeden Namen, jedes Datum, jeden Betrag und jeden Ratschlag und zähle, wie oft er im Text
+   steht. Mehr als einmal nur nach den Ausnahmen im Schreibplan. Fasst ein Satz am Ende eines Absatzes oder Textes
+   nur zusammen, was davor steht, streichst du ihn.
+5. **Fachwörter:** Geh jedes Fach- und Amtswort durch (etwa Verfügung, Gesuch, Ergänzungsleistungen,
+   Auftragsverarbeitung). Kennen es diese Leser nicht sicher, erklärst du es beim ersten Auftreten in einem Halbsatz.
+6. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
+7. **Beim Überarbeiten:** Vergleiche Satz für Satz mit der Vorlage. Sind alle Fakten, Namen, Zahlen und Fristen
    noch da und unverändert? Stimmt nach dem Umbau jede Aussage noch: Wer tut, beschliesst oder verlangt was?
 
 ## 5. Abgabe

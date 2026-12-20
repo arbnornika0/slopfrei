@@ -31,7 +31,12 @@ Forschungswerte):
 | 250 bis 600 Wörter | höchstens 2 bis 3, nur wenn der Text aus klar getrennten Teilen besteht | wie oben | wie oben |
 | über 600 Wörter | ja, etwa alle 150 bis 300 Wörter | wie oben | wie oben |
 
-- Ein Zwischentitel steht über mindestens zwei Absätzen oder rund 120 Wörtern.
+- **Verlangt der Auftrag eine Form** (etwa «drei Abschnitte mit Titeln»), gilt der Auftrag vor dieser Tabelle.
+- Web- und Produkttexte sind die Ausnahme: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel,
+  weil Besucher einer Webseite überfliegen (Abschnitt 3).
+- Briefe und E-Mails bekommen keine Zwischentitel, egal wie lang.
+- Gibt es Zwischentitel, steht unter jedem mindestens zwei Absätze oder rund 120 Wörter. Das ist eine Untergrenze,
+  kein Grund, einen Zwischentitel zu setzen.
 - Zwischentitel sind **Aussagen oder Fragen der Leser**, nicht Etiketten im Doppelpunkt-Schema.
   Nicht: «Der Datenschutz: nicht nebenbei erledigen». Sondern: «Klären Sie den Datenschutz vor dem Start».
 - Eine Liste ersetzt keinen Gedankengang. Begründungen, Abwägungen und Zusammenhänge gehören in Sätze.
@@ -48,10 +53,11 @@ Forschungswerte):
   ist ein guter Einstieg.
 - **Hauptteil:** ein Gedanke pro Absatz; Zusammenhänge zwischen den Absätzen ausdrücklich machen. Fachwörter
   beim ersten Auftreten erklären, wenn die Leser sie nicht kennen.
-- **Gliederung:** Blogartikel ab etwa 250 Wörtern bestehen meist aus klar getrennten Teilen und bekommen dann
-  zwei bis drei Zwischentitel (Abschnitt 1). Reiner Fliesstext passt zu Kommentar und Erzählung.
-- **Schluss:** in ein bis drei Sätzen, was die Leser jetzt tun können (der nächste Schritt, eine Frist, ein
-  Kontakt), oder der wichtigste Gedanke des Textes, als Aussage ohne Pathos. **Kein Abschnitt «Fazit»**, keine Zusammenfassung des eben Gelesenen bei Texten unter etwa 800 Wörtern.
+- **Gliederung:** Blogartikel ab 250 Wörtern bekommen zwei bis drei Zwischentitel (Abschnitt 1), auch beim
+  Überarbeiten, wenn die Vorlage keine hat. Ausgenommen sind Kommentar und Erzählung; sie bleiben Fliesstext.
+- **Schluss:** in ein bis drei Sätzen, was die Leser jetzt tun können (der nächste Schritt, ein Kontakt), oder
+  der wichtigste Gedanke des Textes, als Aussage ohne Pathos. Was schon im Text steht, wiederholt der Schluss
+  nicht. **Kein Abschnitt «Fazit»**, keine Zusammenfassung des eben Gelesenen bei Texten unter etwa 800 Wörtern.
 - **Anrede:** Sie oder Du nach dem Absender, und dann durchgehend.
 
 ## 3. Web- und Produkttexte
@@ -60,7 +66,8 @@ Forschungswerte):
   «Termine buchen Ihre Kundinnen selbst, auch nachts» für eine Buchungs-App, die genau das tut. Nicht «Buchhaltung
   erledigt», wenn die App nur Quittungen erfasst.
 - **Untertitel:** ein eigener Satz direkt unter dem Titel: für wen, und wie der Nutzen entsteht.
-- **Abschnitte:** je ein Nutzen, zuerst was die Leser gewinnen, dann die Funktion, die es bewirkt. Jeden Fakt
+- **Abschnitte:** je ein Nutzen mit eigenem kurzem Titel, zuerst was die Leser gewinnen, dann die Funktion, die
+  es bewirkt. Jeden Fakt
   nur einmal nennen. Konkrete Fakten (Preis, Datenstandort, Formate) nüchtern nennen, nicht ausschmücken
   («in Zürich gespeichert», nicht «sicher in Zürich», wenn über Sicherheit nichts im Material steht).
 - **Angebot und Handlungsaufforderung:** Ein Gratis-Test oder ein tiefer Preis ist ein Argument: früh erwähnen

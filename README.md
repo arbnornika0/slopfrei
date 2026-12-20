@@ -58,7 +58,7 @@ Danach genügt eine normale Anfrage auf Deutsch. Der Skill springt an, wenn ein 
 ## Das Modell in Kürze
 
 Inghard Langer, Friedemann Schulz von Thun und Reinhard Tausch liessen ab etwa 1970 an der Universität Hamburg
-viele Texte von Fachleuten auf Eigenschaftspaaren einschätzen. Eine Faktorenanalyse fasste die Merkmale zu vier
+Fachleute Texte unterschiedlicher Schwierigkeit auf gegensätzlichen Eigenschaftspaaren einschätzen. Eine Faktorenanalyse fasste die Merkmale zu vier
 Dimensionen zusammen, den **Verständlichmachern**. Gemessen wird mit geschulten Beurteilern, die jede Dimension
 unabhängig voneinander und blind auf einer Skala von `−−` bis `++` einstufen.
 
@@ -79,7 +79,7 @@ durch die Verbesserung kürzer.
 
 Das Modell hat bekannte Schwächen. Es ist rein empirisch gewonnen und theoretisch schwach begründet, es beurteilt
 den Text, ohne das Vorwissen der Leser zu berücksichtigen, und es sagt mehr darüber, *was* ein verständlicher Text
-hat, als darüber, *wie* man ihn auf Deutsch schreibt (Tergan & Mandl 1983; Groeben 1982; Lutz 2017). Der Skill
+hat, als darüber, *wie* man ihn auf Deutsch schreibt (Tergan & Mandl 1983; Christmann 2004; Lutz 2017). Der Skill
 behält die vier Verständlichmacher als Gerüst und Massstab und ergänzt an drei Stellen. Jede Ergänzung ist einem
 Verständlichmacher zugeordnet und mit Quelle belegt.
 
@@ -92,7 +92,8 @@ Verständlichmacher zugeordnet und mit Quelle belegt.
 3. **Ein Katalog typischer Muster deutscher KI-Texte**, etwa Floskel-Einstiege, Zwischentitel-Flut, «Fazit» unter
    kurzen Texten, Dreierreihen und erfundene Details. Jedes Muster wird gestrichen, weil es gegen einen
    Verständlichmacher verstösst, nicht weil es «nach KI riecht». Grundlage sind Studien zu Sprachmustern von
-   Sprachmodellen (Reinhart u. a. 2025; Irrgang u. a. 2024) und öffentliche Beobachtungssammlungen.
+   Sprachmodellen (für Deutsch Irrgang u. a. 2024, für Englisch Reinhart u. a. 2025) und öffentliche
+   Beobachtungssammlungen. Für Deutsch ist die Forschungslage dünn; das steht bei jedem Muster dabei.
 
 Dazu kommen Konventionen für Textsorten, die Rechtschreibung der Schweiz, Deutschlands und Österreichs und auf
 Wunsch die eigene Stimme des Nutzers, abgeleitet aus eigenen Texten.
@@ -109,7 +110,26 @@ Schulz von Thun und Tausch, sind nur über Sekundärquellen belegt. Den Status j
 
 ## Und KI-Detektoren?
 
-<!-- DETEKTOREN -->
+Der Skill ist kein «Humanizer». Er streicht Muster, die typisch für KI-Texte sind, weil sie die Verständlichkeit
+verschlechtern, und er erfindet keine Details. Tricks gegen Detektoren lässt er bewusst weg: unsichtbare Zeichen,
+absichtliche Fehler, ausgetauschte Synonyme. Sie verschlechtern den Text, und trainierte Detektoren lernen sie
+(Masrour u. a. 2025; Dugan u. a. 2024).
+
+**Gemessen haben wir die Wirkung auf Detektoren nicht.** GPTZero und Sapling verbieten in ihren
+Nutzungsbedingungen den automatisierten Zugriff, Pangram und andere verlangen ein Konto oder einen bezahlten
+API-Schlüssel. Eine Zusage, dass Texte mit dem Skill nicht als KI erkannt werden, gibt es deshalb nicht.
+
+Zwei Befunde sprechen dafür, Detektorwerte nicht zum Massstab zu machen:
+
+- Detektoren irren sich auch bei Menschen. In einer Studie hielten sieben Detektoren im Mittel 61 % der Aufsätze
+  von Nicht-Muttersprachlern für KI-Texte. Besonders häufig traf es Texte mit einfacher Wortwahl (Liang u. a. 2023).
+  Einfachheit ist aber der wichtigste Verständlichmacher. Neuere trainierte Detektoren wie Pangram melden für
+  solche Texte kaum noch Fehlalarme (nach Angaben des Anbieters, Emi & Spero 2024).
+- Ob Qualitätsregeln allein einen KI-Text für Detektoren menschlich machen, hat nach unserer Recherche niemand
+  untersucht. Der verlässlichste Weg bleibt der einfachste: Ein Text, den Sie selbst überarbeiten und mit eigenem
+  Wissen ergänzen, ist auch Ihr Text.
+
+Wer es selbst prüfen will, kann Texte von Hand in einen Detektor einfügen; das erlauben die Anbieter.
 
 ## Aufbau
 
