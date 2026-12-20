@@ -10,5 +10,6 @@ Erste Veröffentlichung.
 - Rechtschreibung der Schweiz, Deutschlands und Österreichs; auf Wunsch eine eigene Stimme aus eigenen Texten.
 - Messskript `skripte/messung.py` (Satzlängen, Wiener Sachtextformel, Flesch-Amstad, LIX) ohne Zusatzpakete.
 - Blindtest mit zwei vorab eingefrorenen Prüfsätzen. Ergebnis: Treue zum Material in beiden höher; Gesamturteil
-  in beiden tiefer; das vorab festgelegte Freigabekriterium ist nicht erfüllt. Einzelheiten in der README.
+  in beiden tiefer; das vorab festgelegte Freigabekriterium ist nicht erfüllt. Einzelheiten in
+  [docs/nachweis.md](docs/nachweis.md).
 - Arbeitstitel bis zur Veröffentlichung: `verstaendlich-schreiben`.

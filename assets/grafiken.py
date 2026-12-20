@@ -148,7 +148,7 @@ def nachweis(c):
         t.append(f'<text x="{x0}" y="{oben-44}" font-size="18" fill="{c["muted"]}">{skala}</text>')
         for v in striche:
             t.append(f'<line x1="{X(v)}" x2="{X(v)}" y1="{oben-22}" y2="{unten-12}" stroke="{c["grid"]}" stroke-width="1.5"/>')
-            t.append(f'<text x="{X(v)}" y="{unten+12}" text-anchor="middle" font-size="17" fill="{c["muted"]}">{v:.1f}</text>')
+            t.append(f'<text x="{X(v)}" y="{unten+12}" text-anchor="middle" font-size="17" fill="{c["muted"]}">{f"{v:.1f}".replace(".", ",")}</text>')
         for i, (p, s) in enumerate(reihen):
             y = ypos(i)
             a = PRUEFSAETZE[p][(f"{s}-ohne", m)]
@@ -166,7 +166,7 @@ def nachweis(c):
 </div>
 <div style="position:absolute;right:72px;top:70px;font-size:19px">{legende}</div>
 <svg width="1136" height="420" style="position:absolute;left:72px;top:170px;overflow:visible">{''.join(t)}</svg>
-<div class="fuss m">Schreiber: Claude Opus und Haiku. Beurteiler: Claude Sonnet, blind. Freigabekriterium nicht erfüllt, siehe README.</div>""")
+<div class="fuss m">Schreiber: Claude Opus und Haiku. Beurteiler: Claude Sonnet, blind. Freigabekriterium nicht erfüllt, Einzelheiten in docs/nachweis.md.</div>""")
 
 
 def icon(c):
