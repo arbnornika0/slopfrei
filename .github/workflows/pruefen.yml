@@ -1,0 +1,42 @@
+name: Prüfungen
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Messskript testen
+        run: python -m unittest skripte/test_messung.py -v
+      - name: Manifeste und Bewertungen sind gültiges JSON
+        run: |
+          for f in .claude-plugin/*.json $(find pruefung/bewertungen -name '*.json'); do
+            python -m json.tool "$f" > /dev/null || { echo "Ungültig: $f"; exit 1; }
+          done
+      - name: SKILL.md hat gültigen Kopf
+        run: |
+          python - <<'PY'
+          import re, sys
+          s = open("SKILL.md", encoding="utf-8").read()
+          m = re.match(r"^---\n(.*?)\n---\n", s, re.S)
+          assert m, "Kein YAML-Kopf"
+          kopf = dict(l.split(": ", 1) for l in m.group(1).splitlines() if ": " in l)
+          assert kopf.get("name") == "slopfrei", kopf.get("name")
+          assert 0 < len(kopf.get("description", "")) <= 1024, "description fehlt oder ist zu lang"
+          assert len(s.splitlines()) <= 500, "SKILL.md hat mehr als 500 Zeilen"
+          print("ok:", kopf["name"], len(kopf["description"]), "Zeichen")
+          PY
+      - name: Auswertung der Prüfsätze reproduzieren
+        run: |
+          python pruefung/freigabe.py --schluessel pruefung/bewertungen/pruefsatz/schluessel.json pruefung/bewertungen/pruefsatz/bewertung-ps-*.json
+          python pruefung/freigabe.py --schluessel pruefung/bewertungen/pruefsatz2/schluessel.json pruefung/bewertungen/pruefsatz2/bewertung-ps2-*.json

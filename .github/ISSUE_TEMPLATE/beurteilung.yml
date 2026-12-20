@@ -1,0 +1,28 @@
+name: Beurteilung durch Menschen
+description: Texte aus dem Blindtest selbst beurteilen und die Ergebnisse teilen.
+labels: ["beurteilung"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Bitte beurteilen Sie die Texte nach der [Beurteilungsanleitung](https://github.com/arbnornika0/slopfrei/blob/main/pruefung/beurteilungsanleitung.md), ohne vorher nachzusehen, mit oder ohne Skill sie entstanden sind.
+  - type: input
+    id: texte
+    attributes:
+      label: Welche Texte?
+      placeholder: "z. B. pruefung/texte/pruefsatz2-*/H7.md"
+    validations:
+      required: true
+  - type: textarea
+    id: bewertung
+    attributes:
+      label: Bewertungen
+      description: Am besten als JSON im Format der Anleitung.
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: hintergrund
+    attributes:
+      label: Ihr Hintergrund (freiwillig)
+      placeholder: "z. B. Lektorin, Lehrer, Leser ohne Fachwissen"

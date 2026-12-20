@@ -1,4 +1,7 @@
-# Entwurf: Skill «verstaendlich-schreiben» (Arbeitstitel)
+# Entwurf: Skill «slopfrei»
+
+> Arbeitstitel bis 2026-12-20: «verstaendlich-schreiben». Der Name wurde nach Prüfsatz 2 geändert; am Verhalten
+> des Skills ändert das nichts. Die Abschnitte unten stehen im ursprünglichen Wortlaut.
 
 Stand: 2026-12-20 · Status: Entwurf, noch nicht freigegeben
 

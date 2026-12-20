@@ -1,0 +1,30 @@
+name: Fehler im Ergebnis
+description: Der Skill erfindet etwas, verändert Fakten oder verstösst gegen eine eigene Regel.
+labels: ["fehler"]
+body:
+  - type: textarea
+    id: auftrag
+    attributes:
+      label: Auftrag und Material
+      description: Was haben Sie dem Agenten gegeben? Bitte ohne vertrauliche Daten.
+    validations:
+      required: true
+  - type: textarea
+    id: ergebnis
+    attributes:
+      label: Ergebnis
+      description: Der Text, den der Skill geliefert hat.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was ist falsch?
+      description: Welche Stelle, und gegen welche Regel oder welchen Verständlichmacher verstösst sie?
+    validations:
+      required: true
+  - type: input
+    id: umgebung
+    attributes:
+      label: Agent und Modell
+      placeholder: "z. B. Claude Code mit Claude Opus"

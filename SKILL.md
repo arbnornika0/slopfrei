@@ -1,9 +1,9 @@
 ---
-name: verstaendlich-schreiben
+name: slopfrei
 description: Verwenden, wenn ein deutscher Text geschrieben, überarbeitet, gekürzt, vereinfacht oder auf Verständlichkeit geprüft werden soll, etwa ein Blogartikel, Web- oder Produkttext, eine E-Mail, ein Brief, Newsletter, eine Anleitung oder ein Hinweis; auch wenn ein Text nach KI, Floskeln, Werbung oder Amtsdeutsch klingt. Use when writing, revising or reviewing German-language prose for clarity and readability.
 ---
 
-# Verständlich schreiben
+# slopfrei
 
 Dieser Skill setzt das **Hamburger Verständlichkeitsmodell** (Langer, Schulz von Thun, Tausch) für deutsche Texte
 um. Ein Text ist verständlich, wenn er **für seine Leser** einfach, geordnet, angemessen knapp und mit Mass

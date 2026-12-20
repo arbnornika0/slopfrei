@@ -1,6 +1,6 @@
 # Forschungsnotiz 01: Das Hamburger Verständlichkeitsmodell
 
-Stand: 2026-12-20 · Zweck: Quellenbasis für `referenz/hamburger-modell.md` und die Beurteilungsanleitung des Skills «verstaendlich-schreiben».
+Stand: 2026-12-20 · Zweck: Quellenbasis für `referenz/hamburger-modell.md` und die Beurteilungsanleitung des Skills «slopfrei» (Arbeitstitel «verstaendlich-schreiben»).
 
 ## 0. Vorbemerkung: Quellenlage und Lesehinweise
 

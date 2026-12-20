@@ -1,6 +1,6 @@
 # Forschungsbericht 02: Einfache Sprache, Lesbarkeitsformeln, Stilregeln, Schweizer Konventionen
 
-Stand: 2026-12-20 · Bezug: Entwurf `docs/superpowers/specs/2026-12-20-verstaendlich-schreiben-design.md`
+Stand: 2026-12-20 · Bezug: Entwurf `docs/entwurf.md`
 Sprache und Schreibung: Deutsch, Schweizer Rechtschreibung. Zitate sind höchstens zwei Sätze lang. Die Normen DIN ISO 24495-1 und DIN 8581-1 sind kostenpflichtig und wurden nicht gekauft: Von ihnen wurden nur die öffentlich bei DIN zugänglichen Inhaltsverzeichnisse und die Produktseiten gelesen.
 
 ## 0. Lesehilfe

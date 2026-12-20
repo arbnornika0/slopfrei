@@ -1,13 +1,33 @@
-# Verständlich schreiben
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dunkel.png">
+    <img src="assets/banner-hell.png" width="100%" alt="slopfrei: Deutsche Texte, die Menschen verstehen. Ein Agent-Skill nach dem Hamburger Verständlichkeitsmodell. Darunter ein Beispiel: Der Satz «Sicherheit ist keine Nebensache, sondern die Grundlage für unsere tägliche Arbeit» ist gestrichen, ebenso «und unversehrt»; stehen bleibt «Damit wir alle gesund nach Hause kommen, führen wir ab März vier Neuerungen ein.»">
+  </picture>
+</p>
 
-Ein Agent-Skill für deutsche Texte nach dem **Hamburger Verständlichkeitsmodell**. Er schreibt, überarbeitet und
-beurteilt Blogartikel, Web- und Produkttexte, E-Mails, Briefe und Anleitungen, in Schweizer, deutscher oder
-österreichischer Schreibweise.
+<p align="center">
+  <a href="https://github.com/arbnornika0/slopfrei/actions/workflows/pruefen.yml"><img alt="Prüfungen" src="https://github.com/arbnornika0/slopfrei/actions/workflows/pruefen.yml/badge.svg"></a>
+  <a href="https://github.com/arbnornika0/slopfrei/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/release/arbnornika0/slopfrei?label=Version&color=2b2b2b"></a>
+  <a href="LICENSE"><img alt="Lizenz: MIT" src="https://img.shields.io/badge/Lizenz-MIT-2b2b2b"></a>
+  <a href="https://agentskills.io"><img alt="Format: Agent Skill" src="https://img.shields.io/badge/Format-Agent_Skill-2b2b2b"></a>
+  <img alt="Sprache: Deutsch" src="https://img.shields.io/badge/Sprache-Deutsch_(CH%2C_DE%2C_AT)-2b2b2b">
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#beispiel">Beispiel</a> ·
+  <a href="#das-modell-in-kürze">Das Modell</a> ·
+  <a href="#nachweis">Nachweis</a> ·
+  <a href="#english-summary">English</a>
+</p>
+
+**slopfrei** ist ein Agent-Skill für deutsche Texte nach dem **Hamburger Verständlichkeitsmodell**. Er schreibt,
+überarbeitet und beurteilt Blogartikel, Web- und Produkttexte, E-Mails, Briefe und Anleitungen, in Schweizer,
+deutscher oder österreichischer Schreibweise.
 
 Sprachmodelle schreiben flüssig. Ihre Texte enthalten aber oft Floskeln, und sie ergänzen gern Details, die
-plausibel klingen, aber nirgends stehen. Dieser Skill setzt ein Modell dagegen, das seit fünfzig
-Jahren erprobt ist: Ein Text ist verständlich, wenn er für seine Leser einfach, geordnet, angemessen knapp und mit
-Mass anregend ist.
+plausibel klingen, aber nirgends stehen. Der Skill setzt ein Modell dagegen, das seit fünfzig Jahren erprobt ist:
+Ein Text ist verständlich, wenn er für seine Leser einfach, geordnet, angemessen knapp und mit Mass anregend ist.
 
 ## Was der Skill tut
 
@@ -31,20 +51,20 @@ setzt er `[offen: …]` an ihre Stelle.
 **Claude Code, als Plugin** (mit Updates):
 
 ```
-/plugin marketplace add arbnornika0/verstaendlich-schreiben
-/plugin install verstaendlich-schreiben@verstaendlich-schreiben
+/plugin marketplace add arbnornika0/slopfrei
+/plugin install slopfrei@slopfrei
 ```
 
 **Claude Code, von Hand:** Den Ordner als persönlichen Skill ablegen, dann steht er in allen Projekten bereit.
 
 ```
-git clone https://github.com/arbnornika0/verstaendlich-schreiben ~/.claude/skills/verstaendlich-schreiben
+git clone https://github.com/arbnornika0/slopfrei ~/.claude/skills/slopfrei
 ```
 
-Für ein einzelnes Projekt gehört der Ordner nach `.claude/skills/verstaendlich-schreiben/` im Projekt.
+Für ein einzelnes Projekt gehört der Ordner nach `.claude/skills/slopfrei/` im Projekt.
 
-**claude.ai:** Packen Sie die Dateien als ZIP so, dass das Archiv einen Ordner `verstaendlich-schreiben/` mit
-`SKILL.md`, `referenz/` und `skripte/` enthält, und laden Sie es unter den Skills hoch
+**claude.ai:** Laden Sie [`slopfrei.zip`](https://github.com/arbnornika0/slopfrei/releases/latest/download/slopfrei.zip)
+aus dem neusten Release herunter und laden Sie die Datei unter den Skills hoch
 ([Anleitung von Anthropic](https://support.claude.com/en/articles/12512180-using-skills-in-claude)). Dafür muss
 die Codeausführung eingeschaltet sein. Der Skill selbst braucht keinen Code; das Messskript ist eine Ergänzung.
 
@@ -55,6 +75,57 @@ gehört, steht dort.
 Danach genügt eine normale Anfrage auf Deutsch. Der Skill springt an, wenn ein deutscher Text geschrieben,
 überarbeitet oder beurteilt werden soll.
 
+## Beispiel
+
+Eine Mitteilung an die Mitarbeitenden einer Schreinerei. Links der Entwurf eines Sprachmodells ohne Vorgaben,
+rechts die Überarbeitung mit slopfrei. Beide Texte stammen unverändert aus dem Blindtest (Prüfsatz 2, Aufgabe H11,
+Schreiber Claude Opus); gekürzt ist nur der Mittelteil.
+
+<table>
+<tr><th width="50%">Vorlage</th><th width="50%">Mit slopfrei überarbeitet</th></tr>
+<tr><td valign="top">
+
+**Mehr Sicherheit in der Werkstatt: Vier Neuerungen ab März**
+
+Sicherheit ist keine Nebensache, sondern die Grundlage für unsere tägliche Arbeit. Damit wir alle gesund und
+unversehrt nach Hause kommen, führen wir ab März vier Neuerungen ein. Sie betreffen jeden von uns, und wir zählen
+auf Ihre Unterstützung.
+
+Der Gehörschutz wird in der Maschinenhalle zur Pflicht. Der Lärmpegel an den Hobel- und Fräsmaschinen liegt über
+dem empfohlenen Grenzwert. Gehörschutz steht am Eingang der Halle bereit. Wer lieber einen eigenen, angepassten
+Gehörschutz verwenden möchte, kann diesen selbstverständlich benutzen.
+
+[…]
+
+Gemeinsam sorgen wir für einen sicheren Arbeitsplatz. Haben Sie weitere Ideen oder Anregungen? Sprechen Sie uns
+jederzeit an, wir freuen uns auf Ihre Rückmeldungen.
+
+</td><td valign="top">
+
+**Vier Neuerungen in der Werkstatt ab März**
+
+Damit wir alle gesund nach Hause kommen, führen wir ab März vier Neuerungen ein. Sie betreffen jede und jeden
+von uns.
+
+**Gehörschutz:** In der Maschinenhalle ist er ab März Pflicht, denn der Lärmpegel an den Hobel- und
+Fräsmaschinen liegt über dem empfohlenen Grenzwert. Am Eingang der Halle liegt Gehörschutz bereit. Einen
+eigenen, angepassten dürfen Sie ebenfalls benutzen.<br>
+**Was Sie tun:** Tragen Sie in der Maschinenhalle Gehörschutz.
+
+[…]
+
+Haben Sie weitere Ideen oder Anregungen? Sprechen Sie uns jederzeit an.
+
+</td></tr>
+</table>
+
+Gestrichen sind die Floskeln am Anfang und am Schluss, jede Neuerung hat ein Stichwort, und was die Leser tun
+müssen, steht in einer eigenen Zeile. Alle Fakten sind geblieben. Die ganzen Texte:
+[Vorlage](pruefung/eingaben/H11-arbeitssicherheit-schreinerei.md),
+[Überarbeitung](pruefung/texte/pruefsatz2-opus-mit/H11.md). Die drei Beurteiler gaben der Überarbeitung im Mittel
+8.0 von 10 Punkten. Claude Opus ohne Skill kam bei derselben Aufgabe auf 8.3; wie das einzuordnen ist, steht
+unter [Nachweis](#nachweis).
+
 ## Das Modell in Kürze
 
 Inghard Langer, Friedemann Schulz von Thun und Reinhard Tausch liessen ab etwa 1970 an der Universität Hamburg
@@ -62,12 +133,10 @@ Fachleute Texte unterschiedlicher Schwierigkeit auf gegensätzlichen Eigenschaft
 Dimensionen zusammen, den **Verständlichmachern**. Gemessen wird mit geschulten Beurteilern, die jede Dimension
 unabhängig voneinander und blind auf einer Skala von `−−` bis `++` einstufen.
 
-| Verständlichmacher | Worum es geht | Ziel |
-|---|---|---|
-| Einfachheit | geläufige Wörter, kurze Sätze, konkret, Fachwörter erklärt | `++` |
-| Gliederung/Ordnung | roter Faden, Wichtiges zuerst; Absätze und Titel machen die Ordnung sichtbar | `++` |
-| Kürze/Prägnanz | nichts Überflüssiges, aber auch nicht gedrängt | `+` bis `0` |
-| Anregende Zusätze | Beispiele, Vergleiche und direkte Anrede, die den Inhalt tragen | `+` bis `0` |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/modell-dunkel.png">
+  <img src="assets/modell-hell.png" width="100%" alt="Die vier Verständlichmacher mit ihrem Ziel auf der Skala von minus-minus bis plus-plus: Einfachheit (geläufige Wörter, kurze Sätze, konkret, Fachwörter erklärt), Ziel plus bis plus-plus. Gliederung/Ordnung (roter Faden, Wichtiges zuerst, sichtbare Ordnung), Ziel plus bis plus-plus. Kürze/Prägnanz (nichts Überflüssiges, aber nicht gedrängt), Ziel null bis plus. Anregende Zusätze (Beispiele, Vergleiche, direkte Anrede), Ziel null bis plus.">
+</picture>
 
 Bei Kürze und Anregung liegt das Optimum in der Mitte: Ein Telegrammstil ist zu gedrängt, und zu viel Anregung
 lenkt vom Wichtigen ab. In den Studien der Autoren fanden 27 % von 602 Lesern die Originaltexte «angenehm zu
@@ -125,7 +194,7 @@ zu wissen, wie sie entstanden sind. Anders als dort sind die Beurteiler **KI-Mod
   Verständlichmacher, die Treue zum Material (0 bis 2), die KI-Anmutung (1 menschlich bis 5 KI) und ein
   Gesamturteil (1 bis 10).
 - **Freigabekriterium, vor der Messung festgelegt**
-  ([Entwurf, Abschnitt 7](docs/superpowers/specs/2026-12-20-verstaendlich-schreiben-design.md)): Mit Skill liegen
+  ([Entwurf, Abschnitt 7](docs/entwurf.md)): Mit Skill liegen
   alle Verständlichmacher im Optimalprofil, die Treue ist mindestens gleich, das Gesamturteil ist bei jedem
   Schreiber höher und in mindestens vier von sechs Aufgaben nicht tiefer, die KI-Anmutung ist tiefer, und die
   Kürze fällt nicht unter 0.
@@ -135,6 +204,11 @@ zu wissen, wie sie entstanden sind. Anders als dort sind die Beurteiler **KI-Mod
   wiederholt `python3 pruefung/freigabe.py --schluessel … bewertung-*.json`.
 
 ### Ergebnisse der beiden Prüfsätze
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nachweis-dunkel.png">
+  <img src="assets/nachweis-hell.png" width="100%" alt="Punktdiagramm mit drei Feldern, Werte in der Tabelle darunter. Treue zum Material: mit Skill in allen vier Zeilen höher als ohne. Gesamturteil: mit Skill in allen vier Zeilen tiefer. KI-Anmutung: in Prüfsatz 1 etwa gleich, in Prüfsatz 2 mit Skill etwas tiefer, also menschlicher.">
+</picture>
 
 Mittelwerte aus je 18 Urteilen (6 Aufgaben × 3 Beurteiler), mit Skill gegen ohne Skill:
 
@@ -180,11 +254,11 @@ im Mittel 0.31 Punkte.
   Gesamturteile, die bis etwa 0.3 Punkte auseinanderlagen.
 - Prüfsatz 1 wurde nach seiner Auswertung zu Entwicklungsdaten; der Skill wurde danach weiter verändert. Die
   Fassungen sind als Git-Tags `pruefsatz-fassung` und `pruefsatz2-fassung` festgehalten, der Verlauf aller Runden
-  steht im [Entwurf](docs/superpowers/specs/2026-12-20-verstaendlich-schreiben-design.md), Abschnitt 7.
+  steht im [Entwurf](docs/entwurf.md), Abschnitt 7.
 
 ## Und KI-Detektoren?
 
-Der Skill ist kein «Humanizer». Er streicht Muster, die typisch für KI-Texte sind, weil sie die Verständlichkeit
+Trotz des Namens ist slopfrei kein «Humanizer». Er streicht Muster, die typisch für KI-Texte sind, weil sie die Verständlichkeit
 verschlechtern, und er erfindet keine Details. Tricks gegen Detektoren lässt er bewusst weg: unsichtbare Zeichen,
 absichtliche Fehler, ausgetauschte Synonyme. Sie verschlechtern den Text, und trainierte Detektoren lernen sie
 (Masrour u. a. 2025; Dugan u. a. 2024).
@@ -218,7 +292,8 @@ referenz/
   stimme.md                 eigene Stimme aus eigenen Texten
 skripte/messung.py          Satzlängen, Wiener Sachtextformel, Flesch-Amstad, LIX (nur Hinweise)
 pruefung/                   Aufgaben, Texte, Blindbewertungen, Auswertung
-docs/                       Entwurf und Forschungsdossiers
+assets/                     Grafiken der README
+docs/                       Entwurf (entwurf.md) und Forschungsdossiers
 QUELLEN.md                  Quellenverzeichnis mit Status
 ```
 
@@ -237,8 +312,12 @@ Das Messskript braucht nur Python 3 ohne Zusatzpakete: `python3 skripte/messung.
 ## Mitmachen
 
 Willkommen sind vor allem Beurteilungen durch Menschen (die Anleitung liegt in `pruefung/beurteilungsanleitung.md`),
-Quellen zu Österreich, Hinweise aus den Normtexten und neue KI-Muster mit Beleg. Bitte jede neue Regel mit Quelle
-und Zuordnung zu einem Verständlichmacher.
+Quellen zu Österreich, Hinweise aus den Normtexten und neue KI-Muster mit Beleg. Jede neue Regel braucht eine
+Quelle und die Zuordnung zu einem Verständlichmacher, und jede Änderung am Skill einen Test. Wie das geht, steht in
+[CONTRIBUTING.md](CONTRIBUTING.md); für Vorschläge gibt es [Vorlagen für Issues](https://github.com/arbnornika0/slopfrei/issues/new/choose).
+
+Wer slopfrei in einer Arbeit zitiert, findet die Angaben in [CITATION.cff](CITATION.cff) oder über «Cite this
+repository» oben rechts auf GitHub.
 
 ## Lizenz
 
@@ -246,7 +325,7 @@ MIT, siehe [LICENSE](LICENSE).
 
 ## English summary
 
-*verstaendlich-schreiben* is an Agent Skill for German-language writing based on the Hamburg comprehensibility
+*slopfrei* is an Agent Skill for German-language writing based on the Hamburg comprehensibility
 model (Langer, Schulz von Thun & Tausch): simplicity, structure, concision and moderate stimulation, judged for a
 specific readership. It writes, revises and reviews blog posts, web and product copy, emails, letters and
 instructions in Swiss, German or Austrian spelling. The model is extended where research has criticised it:
@@ -256,4 +335,4 @@ dimensions. The evidence is documented: two frozen hold-out sets, blind ratings 
 source with its verification status. Result, reported as pre-registered: with the skill, texts stuck more closely
 to the source material (fewer invented details) in both hold-out sets and for both writer models; the raters'
 overall score, however, was slightly lower with the skill, so the pre-registered release criterion was not met. Install it in Claude Code with
-`/plugin marketplace add arbnornika0/verstaendlich-schreiben`.
+`/plugin marketplace add arbnornika0/slopfrei`.

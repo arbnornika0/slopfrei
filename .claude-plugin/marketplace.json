@@ -1,11 +1,14 @@
 {
-  "name": "verstaendlich-schreiben",
-  "owner": { "name": "arbnornika0" },
+  "name": "slopfrei",
+  "owner": {
+    "name": "arbnornika0",
+    "url": "https://github.com/arbnornika0"
+  },
   "plugins": [
     {
-      "name": "verstaendlich-schreiben",
+      "name": "slopfrei",
       "source": "./",
-      "description": "Deutsche Texte schreiben, überarbeiten und beurteilen nach dem Hamburger Verständlichkeitsmodell."
+      "description": "Deutsche Texte schreiben, überarbeiten und beurteilen nach dem Hamburger Verständlichkeitsmodell: für bestimmte Leser, ohne Floskeln und ohne erfundene Details."
     }
   ]
 }

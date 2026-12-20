@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Wenn Sie slopfrei verwenden oder zitieren, nutzen Sie bitte diese Angaben."
+title: "slopfrei: Ein Agent-Skill für deutsche Texte nach dem Hamburger Verständlichkeitsmodell"
+type: software
+authors:
+  - alias: arbnornika0
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/arbnornika0/slopfrei"
+abstract: >-
+  Agent-Skill, der deutsche Texte nach dem Hamburger Verständlichkeitsmodell (Langer, Schulz von Thun & Tausch)
+  schreibt, überarbeitet und beurteilt. Ergänzt um eine Leseranalyse, Regeln aus Normen und Leseforschung und
+  einen Katalog typischer Muster deutscher KI-Texte. Dokumentiert mit einem Blindtest an zwei vorab eingefrorenen
+  Prüfsätzen.
+keywords:
+  - Verständlichkeit
+  - Hamburger Verständlichkeitsmodell
+  - Einfache Sprache
+  - Agent Skill
+  - Sprachmodelle
+  - German
+references:
+  - type: book
+    title: "Verständlichkeit in Schule, Verwaltung, Politik und Wissenschaft"
+    authors:
+      - family-names: Langer
+        given-names: Inghard
+      - family-names: Schulz von Thun
+        given-names: Friedemann
+      - family-names: Tausch
+        given-names: Reinhard
+    year: 1974
+    publisher:
+      name: Reinhardt
+      city: München

@@ -1,0 +1,29 @@
+name: Neue Regel oder neues KI-Muster
+description: Eine belegte Regel vorschlagen, die einem Verständlichmacher dient.
+labels: ["regel"]
+body:
+  - type: textarea
+    id: regel
+    attributes:
+      label: Regel
+      description: Was soll der Skill tun oder lassen? Mit Beispiel aus einem echten Text.
+    validations:
+      required: true
+  - type: dropdown
+    id: dimension
+    attributes:
+      label: Verständlichmacher
+      options:
+        - Einfachheit
+        - Gliederung/Ordnung
+        - Kürze/Prägnanz
+        - Anregende Zusätze
+    validations:
+      required: true
+  - type: textarea
+    id: quelle
+    attributes:
+      label: Quelle
+      description: Studie, Norm oder Leitfaden mit Seitenzahl. Eine eigene Ableitung bitte begründen.
+    validations:
+      required: true
