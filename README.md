@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arbnornika0/slopfrei/actions/workflows/pruefen.yml"><img alt="Prüfungen" src="https://github.com/arbnornika0/slopfrei/actions/workflows/pruefen.yml/badge.svg"></a>
-  <a href="https://github.com/arbnornika0/slopfrei/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/release/arbnornika0/slopfrei?label=Version&color=2b2b2b"></a>
-  <a href="LICENSE"><img alt="Lizenz: MIT" src="https://img.shields.io/badge/Lizenz-MIT-2b2b2b"></a>
-  <a href="https://agentskills.io"><img alt="Format: Agent Skill" src="https://img.shields.io/badge/Format-Agent_Skill-2b2b2b"></a>
-  <img alt="Sprache: Deutsch" src="https://img.shields.io/badge/Sprache-Deutsch_(CH%2C_DE%2C_AT)-2b2b2b">
+  <a href="https://github.com/arbnornika0/slopfrei/actions/workflows/pruefen.yml"><img alt="Prüfungen" src="https://img.shields.io/github/actions/workflow/status/arbnornika0/slopfrei/pruefen.yml?branch=main&amp;label=Pr%C3%BCfungen&amp;style=flat-square&amp;labelColor=111111&amp;color=444444"></a>
+  <a href="https://github.com/arbnornika0/slopfrei/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/release/arbnornika0/slopfrei?label=Version&amp;style=flat-square&amp;labelColor=111111&amp;color=444444"></a>
+  <a href="LICENSE"><img alt="Lizenz: MIT" src="https://img.shields.io/badge/Lizenz-MIT-444444?style=flat-square&amp;labelColor=111111&amp;color=444444"></a>
+  <a href="https://agentskills.io"><img alt="Format: Agent Skill" src="https://img.shields.io/badge/Format-Agent%20Skill-444444?style=flat-square&amp;labelColor=111111&amp;color=444444"></a>
+  <img alt="Sprache: Deutsch (CH, DE, AT)" src="https://img.shields.io/badge/Sprache-Deutsch%20(CH%2C%20DE%2C%20AT)-444444?style=flat-square&amp;labelColor=111111&amp;color=444444">
 </p>
 
 <p align="center">
