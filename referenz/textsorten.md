@@ -67,7 +67,8 @@ Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forsch
 - **Gliederung:** Blogartikel ab 250 Wörtern bekommen Zwischentitel nach der Tabelle in Abschnitt 1, mindestens zwei, auch beim
   Überarbeiten, wenn die Vorlage keine hat. Ausgenommen sind Kommentar und Erzählung; sie bleiben Fliesstext.
 - **Schluss:** in ein bis drei Sätzen, was die Leser jetzt tun können (der nächste Schritt, ein Kontakt), oder
-  der wichtigste Gedanke des Textes, als Aussage ohne Pathos. Was schon im Text steht, wiederholt der Schluss
+  der wichtigste Gedanke des Textes, als Aussage ohne Pathos. Endet der letzte Abschnitt mit einem Unterthema
+  (etwa einem Tipp), folgt danach dieser kurze Schluss, ohne eigenen Zwischentitel. Was schon im Text steht, wiederholt der Schluss
   nicht. **Kein Abschnitt «Fazit»**, keine Zusammenfassung des eben Gelesenen bei Texten unter etwa 800 Wörtern.
 - **Anrede:** wie der Auftrag sie vorgibt. Gibt er keine vor: Du für junge Leser (etwa unter 30), für Leser
   einer Marke, die duzt, und im eigenen Team; sonst Sie. Dann durchgehend.

@@ -42,7 +42,9 @@ Fehlt eine Angabe, entnimm sie dem Auftrag oder nimm das Plausibelste an und nen
 Frage nur nach, wenn du im Gespräch mit dem Nutzer bist **und** die Antwort den Text grundlegend ändern würde
 (meist: völlig unklar, wer liest). In automatischen Abläufen fragst du nie.
 
-Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemandem, was er sicher weiss.
+Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre ein Wort nur, wenn diese Leser es nicht
+selbst benutzen: Hausbesitzer sagen «Dämmung» und «Bewilligung», Juristen sagen «Erwägung». Wer ein Wort selbst
+benutzt, empfindet die Erklärung als Belehrung.
 
 ## 2. Inhalt ordnen, bevor du formulierst
 
@@ -52,11 +54,12 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
    Bekanntes vor Neuem, Ergebnis vor Schritten, Bedingung vor Handlung.
 4. Lies den Abschnitt deiner Textsorte in `referenz/textsorten.md` und wähle danach die äussere Form
    (Zwischentitel, Listen, Absätze). Sie macht die Ordnung sichtbar, sie ersetzt sie nicht.
-5. **Längenvorgabe:** Sie ist eine Obergrenze und ein Richtwert, kein Soll. Jeder Satz muss die Streichprobe
-   bestehen (Schritt 4). Reicht das Material nicht für die Länge, darfst du ergänzen, was die Leser wirklich
-   brauchen: ein Beispiel aus ihrem Alltag, die Erklärung eines Begriffs, den sie nicht kennen, die Begründung aus
-   dem Material, bei Werbetexten die Situation, in der der Nutzen spürbar wird. Reicht auch das nicht, bleibt der
-   Text kürzer, und du nennst das nach dem Text.
+5. **Längenvorgabe:** Der Text liegt im verlangten Rahmen, und jeder Satz besteht die Streichprobe (Schritt 4).
+   Den Platz füllst du, indem du die Fragen beantwortest, die diese Leser zum Material haben: **Warum** ist das so?
+   **Was heisst das für mich?** **Woran merke ich es, wie gehe ich vor?** Die Antworten kommen aus dem Material oder
+   sind Erklärungen und erkennbare Beispiele nach Regel 2. Nie füllst du mit Sätzen über den Text, mit Bekanntem
+   oder mit Wiederholungen. Erst wenn die Fragen der Leser beantwortet sind, bleibt der Text kürzer; dann nennst
+   du das nach dem Text.
 6. **Schreibplan.** Fülle ihn für dich aus, bevor du den ersten Satz schreibst. Er gehört nicht in die Abgabe.
 
    ```
@@ -83,8 +86,9 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 - Wenig Text zwischen zusammengehörigen Verbteilen.
 - Verben statt Substantive auf -ung, -heit, -keit: «Wir prüfen» statt «Die Prüfung erfolgt».
 - Aktiv, wenn jemand handelt. Sag, wer es tut.
-- Wörter, die diese Leser kennen. Fachwörter nur, wenn die Leser sie brauchen; kennen sie sie nicht sicher, erklärst
-  du sie beim ersten Auftreten.
+- Wörter, die diese Leser kennen. Fachwörter nur, wenn die Leser sie brauchen; benutzen sie sie nicht selbst,
+  erklärst du sie beim ersten Auftreten, im Satz und ohne Klammer: «die Vorlauftemperatur, also wie heiss das
+  Wasser in die Heizkörper fliesst».
 - Für dieselbe Sache immer dasselbe Wort.
 - Konkret: eine Zahl oder Situation aus dem Material, oder ein erkennbares Beispiel nach Regel 2.
 - Weitere Regeln zu Wort, Satz und Text: `referenz/einfache-sprache.md`.
@@ -153,8 +157,11 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
    Information, kein Zusammenhang und keine Handlung, bleibt er gestrichen. Zähle dazu jeden Namen, jedes Datum,
    jeden Betrag und jeden Ratschlag: Mehr als einmal nur im Titel oder Betreff und im Text. Ein Satz, der am Ende
    eines Absatzes oder Textes zusammenfasst, was davor steht, fällt weg.
-5. **Fachwörter:** Geh jedes Fach- und Amtswort durch (etwa Verfügung, Gesuch, Ergänzungsleistungen,
-   Auftragsverarbeitung). Kennen es diese Leser nicht sicher, erklärst du es beim ersten Auftreten in einem Halbsatz.
+5. **Fachwörter und Amtsstil:** Geh jedes Fach- und Amtswort durch (etwa Verfügung, Gesuch,
+   Auftragsverarbeitung). Benutzen es diese Leser nicht selbst, erklärst du es beim ersten Auftreten in einem
+   Halbsatz; benutzen sie es, streichst du jede Erklärung. Such dann nach Amtsstil und forme ihn in Verben mit
+   handelnder Person um: «findet statt», «erfolgt», «vornehmen», «zur Verfügung stellen», «Weitergabe an Dritte»
+   → «Wir geben Ihre Daten nicht weiter».
 6. **Länge:** Zähle die Wörter. Liegt der Text über dem Rahmen, kürze. Liegt er darunter, prüfe, ob den Lesern
    ein Beispiel oder eine Erklärung fehlt (Schritt 2, Punkt 5); sonst bleibt er so.
 7. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
@@ -196,8 +203,7 @@ nur den Text. Die Hinweise entfallen dann; ein `[offen: …]` nach Schritt 4, Pu
   ändere wenig und sag das.
 - Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
   ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt, ausser die Leser sind selbst Juristen. Die
-  Erklärung macht den Begriff nicht enger: «bearbeiten, also etwa speichern oder nutzen», nicht «bearbeiten heisst
-  speichern und nutzen». Öffnende Wörter wie «insbesondere» oder «unter anderem» bleiben. Weise auf
+  Erklärung macht den Begriff nicht enger: Sie nennt Beispiele («zum Beispiel»), keine abschliessende Liste. Öffnende Wörter wie «insbesondere» oder «unter anderem» bleiben. Weise auf
   Stellen hin, die eine juristische Prüfung brauchen.
 
 ## Beurteilen
