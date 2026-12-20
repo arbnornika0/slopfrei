@@ -150,8 +150,8 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
    erfinden. Was nur nützlich wäre, nennst du nach dem Text, nicht im Text. Kontaktangaben (Telefon,
    Adresse, Link) sind nie ein Grund für `[offen: …]`: Der Absender fügt sie ein; du schreibst die Handlung ohne
    sie («Vereinbaren Sie eine Erstberatung»); nennt das Material eine Stelle, genügt die Stelle.
-2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch. Ersetze jeden Fund der Punkte 1 bis 5
-   (Einstieg, Teaser, Zwischentitel-Flut, «Fazit», Pathos); bei den übrigen Punkten jedes gehäufte Vorkommen.
+2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch. Ersetze jeden Fund der Punkte 1 bis 4
+   (Einstieg, Teaser, «Fazit», Pathos); bei den übrigen Punkten jedes gehäufte Vorkommen.
 3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
 4. **Streichprobe:** Geh Satz für Satz durch und streich jeden probeweise. Fehlt den Lesern danach keine
    Information, kein Zusammenhang und keine Handlung, bleibt er gestrichen. Zähle dazu jeden Namen, jedes Datum,
@@ -191,7 +191,7 @@ nur den Text. Die Hinweise entfallen dann; ein `[offen: …]` nach Schritt 4, Pu
 - Die Kernaussage der Vorlage bleibt erhalten, und an ihrem Platz, wenn er für die Leser sinnvoll ist: Endet die
   Vorlage mit ihrem wichtigsten Gedanken, endet auch die Überarbeitung damit, nur ohne «Fazit» und ohne Floskel,
   sofern er nicht schon im ersten Absatz steht.
-- KI-Muster der Vorlage verschwinden, und es kommen keine neuen hinzu (auch keine Zwischentitel-Flut).
+- KI-Muster der Vorlage verschwinden, und es kommen keine neuen hinzu.
   Einzelne unauffällige Wörter wie «wirklich» dürfen bleiben; es zählt die Häufung.
 - Die äussere Form richtet sich nach Länge und Textsorte, nicht nach der Vorlage: Fehlen einem Blogartikel von
   300 Wörtern die Zwischentitel, ergänzt du zwei; hat eine kurze Mitteilung sechs, streichst du sie. Den
@@ -243,10 +243,14 @@ Stimme: `referenz/stimme.md`. Bei Konflikt gewinnt die Verständlichkeit, ausser
 
 ## Nachschlagen
 
+Zum Schreiben und Überarbeiten brauchst du nur den Abschnitt deiner Textsorte in `textsorten.md`, die Schnellprüfung
+in `ki-muster.md` und bei Bedarf `rechtschreibung.md` und `einfache-sprache.md`. Theorie und ganzer Katalog sind
+für das Beurteilen da.
+
 | Datei | Wann |
 |---|---|
 | `referenz/textsorten.md` | vor jedem Schreiben und Überarbeiten (Abschnitt der Textsorte) |
-| `referenz/ki-muster.md` | vor jeder Abgabe (Schnellprüfung) |
+| `referenz/ki-muster.md` | vor jeder Abgabe (nur die Schnellprüfung); beim Beurteilen der ganze Katalog |
 | `referenz/rechtschreibung.md` | bei Zahlen, Beträgen, Daten, Anrede, Gruss, Anführungszeichen |
 | `referenz/einfache-sprache.md` | bei Amts-, Fach- und Rechtstexten und für Leser mit wenig Deutschkenntnis |
 | `referenz/hamburger-modell.md` | beim Beurteilen und wenn die Gewichtung der Verständlichmacher unklar ist |

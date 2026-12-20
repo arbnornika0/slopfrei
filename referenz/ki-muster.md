@@ -5,8 +5,13 @@ Stand: Dezember 2026. Die Muster wandern mit jeder Modellgeneration; dieser Kata
 **Wozu der Katalog dient:** Jedes Muster hier ist zuerst ein **Verstoss gegen einen Verständlichmacher**. Es wird
 gestrichen, weil es den Text schlechter macht, nicht weil es «nach KI riecht». Kein Muster beweist, dass ein Text
 von einer KI stammt; viele kommen auch in menschlichen Texten vor (Wikipedia «Signs of AI writing»; Wikipedia
-«Anzeichen für KI-generierte Inhalte»). Einzelne Vorkommen sind meist kein Problem; es zählt die **Häufung**. Ausnahme sind die Punkte 1 bis 5 der
-Schnellprüfung: Sie werden bei jedem Vorkommen ersetzt.
+«Anzeichen für KI-generierte Inhalte»). Einzelne Vorkommen sind meist kein Problem; es zählt die **Häufung**. Ausnahme sind die Punkte 1 bis 4 der
+Schnellprüfung: Sie werden bei jedem Vorkommen ersetzt. Zwischentitel, Listen und Hervorhebungen regelt
+`textsorten.md`, Abschnitt 1 (Gliederung nach dem Hamburger Modell); dieser Katalog nimmt sie nur auf, wo sie
+ohne Inhalt sind (Punkt 5).
+
+**Beim Schreiben und Überarbeiten genügt die Schnellprüfung.** Den ganzen Katalog brauchst du beim Beurteilen
+oder wenn ein Text nach KI klingt und du nicht weisst, warum.
 
 **Belegstufen:** S1 empirische Studie · S2 Beobachtungssammlung (Wikipedia en/de) · S3 Auswertung ohne
 Peer-Review · S4 Praxisbeobachtung (andere Skills und Ratgeber; «Grundlinie» heisst: in den Testtexten dieses Projekts ohne
@@ -23,11 +28,11 @@ Vor der Abgabe jeden Text darauf durchsehen:
    dazu jeder Satz über den Text selbst: «Dieser Artikel zeigt/erklärt …», «Im Folgenden …», «Hier erfahren Sie …»
 2. **Rhetorische Frage oder Doppelpunkt-Teaser** als Auftakt: «Das Ergebnis? …», «Die Lösung: …». Erlaubt ist eine
    echte Frage der Leser, die der nächste Satz beantwortet.
-3. **Zwischentitel-Flut, Listen, Fettdruck** in Texten, die das nicht tragen; Titel im Schema «Was er kann: …».
-   Nicht gemeint: Titel, Listen und Stichwörter, die die Teile eines Textes oder die Handlungen der Leser zeigen.
-   Die gehören zur Gliederung (`textsorten.md`, Abschnitt 1).
-4. **«Fazit»** oder «Zusammenfassend lässt sich sagen» am Ende eines kurzen Textes
-5. **Schlussformel mit Pathos:** «… wo es wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft ist …»
+3. **«Fazit»** oder «Zusammenfassend lässt sich sagen» am Ende eines kurzen Textes
+4. **Schlussformel mit Pathos:** «… wo es wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft ist …»
+5. **Form ohne Inhalt:** Titel im Schema «Was er kann: …», ein Zwischentitel über jedem Absatz, Fett mitten im
+   Satz, Listen statt Begründungen. Titel, Listen und Stichwörter, die Teile oder Handlungen zeigen, sind kein
+   Fund (`textsorten.md`, Abschnitt 1).
 6. **Dreierreihen** aus Gewohnheit: drei Adjektive, drei Beispiele, drei Halbsätze im selben Bau
 7. **Negativer Parallelismus:** «nicht nur … sondern auch», «Es geht nicht um X, sondern um Y»
 8. **Bedeutungsüberhöhung und Werbesprache:** «spielt eine zentrale Rolle», «entscheidend», «nahtlos», «Schluss mit …»
