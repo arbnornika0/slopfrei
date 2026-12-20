@@ -211,6 +211,22 @@ Gliederung in jeder Runde (+1.33 bis +1.67 gegen +1.83 bis +1.94 ohne Skill). Se
 
 Eingefroren für Prüfsatz 2: Skill-Fassung von Runde 11 (Tag `pruefsatz2-fassung`), ohne spätere Änderung.
 
+#### Ergebnis Prüfsatz 2 (Skill-Fassung `pruefsatz2-fassung`, 2026-12-20)
+
+Freigabe **nicht erteilt**: 4 von 5 Kriterien. Erfüllt: 1 (Optimalprofil), 2 (Treue 1.67 vs 1.47), 4 (KI-Anmutung
+2.64 vs 2.81), 5 (Kürze +0.39). Verfehlt: 3 (Gesamturteil Opus 7.56 vs 8.11, nicht tiefer in 1 von 6; Haiku 7.22
+vs 7.61, nicht tiefer in 2 von 6). Daten in `pruefung/bewertungen/pruefsatz2/`.
+
+Nachträgliche Analyse (beide Prüfsätze, 144 Urteile; keine geprüfte Hypothese): Das Gesamturteil korreliert mit
+Gliederung r = 0.59, KI-Anmutung r = −0.49, Einfachheit r = 0.40, Treue nur r = 0.15 (Gesamturteil bei Treue 1:
+7.58, bei Treue 2: 7.79). Die Texte ohne Skill liegen schon im Optimalprofil. Die Gewinne der Entwicklungsrunden
+bei Opus übertrugen sich nicht; Rezepte wie die feste Zeile «Was Sie tun» wirkten in anderen Textsorten
+mechanisch (Überanpassung an Entwicklungsaufgaben).
+
+Entscheid des Entwurfsverfassers: keine weitere Anpassung an Prüfsatz 2. Ergebnis ungeschönt in der README. Eine
+weitere Verbesserung bräuchte eine neue Hypothese (etwa eine schlankere Fassung mit weniger Rezepten) und einen
+dritten, ungesehenen Prüfsatz.
+
 ### 7.2 Vom Entwurfsverfasser vorgeschlagen (korrigierbar)
 
 - **Quellenarbeit zuerst:** Vor SKILL.md und referenz/ steht eine eigene Phase. Sie liest die

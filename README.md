@@ -4,8 +4,8 @@ Ein Agent-Skill für deutsche Texte nach dem **Hamburger Verständlichkeitsmodel
 beurteilt Blogartikel, Web- und Produkttexte, E-Mails, Briefe und Anleitungen, in Schweizer, deutscher oder
 österreichischer Schreibweise.
 
-Sprachmodelle schreiben flüssig. Ihre Texte sind aber oft übergliedert und voller Floskeln, und sie ergänzen gern
-Details, die plausibel klingen, aber nirgends stehen. Dieser Skill setzt ein Modell dagegen, das seit fünfzig
+Sprachmodelle schreiben flüssig. Ihre Texte enthalten aber oft Floskeln, und sie ergänzen gern Details, die
+plausibel klingen, aber nirgends stehen. Dieser Skill setzt ein Modell dagegen, das seit fünfzig
 Jahren erprobt ist: Ein Text ist verständlich, wenn er für seine Leser einfach, geordnet, angemessen knapp und mit
 Mass anregend ist.
 
@@ -106,7 +106,81 @@ Schulz von Thun und Tausch, sind nur über Sekundärquellen belegt. Den Status j
 
 ## Nachweis
 
-<!-- ERGEBNISSE -->
+**Kurz:** Der Skill hält sich nachweislich genauer an Ihr Material. Dass er Texte insgesamt besser macht, konnten
+wir nicht zeigen: In zwei vorab festgelegten Prüfungen urteilten die Beurteiler über Texte mit Skill im Mittel
+etwas schlechter als über Texte ohne Skill. Beides steht hier ungeschönt, wie es das Prüfprotokoll verlangt.
+
+### Wie gemessen wurde
+
+Die Methode folgt der Originalstudie des Hamburger Modells: Beurteiler stufen Texte auf den vier Skalen ein, ohne
+zu wissen, wie sie entstanden sind. Anders als dort sind die Beurteiler **KI-Modelle, keine Menschen**.
+
+- **Schreiber:** Claude Opus (das Standardmodell in Claude Code) und Claude Haiku (ein kleines Modell), je mit
+  und ohne Skill. Ohne Skill bekamen sie denselben Auftrag wie ein Nutzer im Chat.
+- **Aufgaben:** je sechs: zwei Blog- oder Ratgebertexte, ein Webtext, eine E-Mail oder Mitteilung, die
+  Überarbeitung eines KI-Textes und die eines Amts- oder Rechtstextes.
+- **Beurteiler:** drei unabhängige Claude-Sonnet-Agenten, also ein anderes Modell als die Schreiber. Sie
+  beurteilten die 24 Texte jeder Runde blind, unter Zufallsnummern und in verschiedener Reihenfolge, nach
+  [`pruefung/beurteilungsanleitung.md`](pruefung/beurteilungsanleitung.md). Bewertet wurden die vier
+  Verständlichmacher, die Treue zum Material (0 bis 2), die KI-Anmutung (1 menschlich bis 5 KI) und ein
+  Gesamturteil (1 bis 10).
+- **Freigabekriterium, vor der Messung festgelegt**
+  ([Entwurf, Abschnitt 7](docs/superpowers/specs/2026-12-20-verstaendlich-schreiben-design.md)): Mit Skill liegen
+  alle Verständlichmacher im Optimalprofil, die Treue ist mindestens gleich, das Gesamturteil ist bei jedem
+  Schreiber höher und in mindestens vier von sechs Aufgaben nicht tiefer, die KI-Anmutung ist tiefer, und die
+  Kürze fällt nicht unter 0.
+- **Trennung von Entwicklung und Prüfung:** Der Skill wurde an Entwicklungsaufgaben verbessert. Gemessen wurde an
+  Prüfsätzen, die vorher eingefroren waren. Prüfsatz 2 schrieb ein eigener Agent; der Entwickler kannte ihn vor
+  der Auswertung nicht. Texte, Schlüssel und Bewertungen liegen in [`pruefung/`](pruefung/), die Auswertung
+  wiederholt `python3 pruefung/freigabe.py --schluessel … bewertung-*.json`.
+
+### Ergebnisse der beiden Prüfsätze
+
+Mittelwerte aus je 18 Urteilen (6 Aufgaben × 3 Beurteiler), mit Skill gegen ohne Skill:
+
+| | Opus mit | Opus ohne | Haiku mit | Haiku ohne |
+|---|---|---|---|---|
+| **Prüfsatz 1** · Treue (0–2) | **1.83** | 1.17 | **1.89** | 1.28 |
+| Gesamturteil (1–10) | 7.89 | **8.17** | 7.17 | **7.78** |
+| KI-Anmutung (1–5, tiefer ist besser) | 2.28 | 2.28 | 2.78 | 2.72 |
+| **Prüfsatz 2** · Treue (0–2) | **1.78** | 1.50 | **1.56** | 1.44 |
+| Gesamturteil (1–10) | 7.56 | **8.11** | 7.22 | **7.61** |
+| KI-Anmutung (1–5, tiefer ist besser) | **2.56** | 2.61 | **2.72** | 3.00 |
+
+Freigabe nach dem vorab festgelegten Kriterium: **nein** in beiden Prüfsätzen (3 und 4 von 5 Kriterien). Erfüllt
+waren jeweils Optimalprofil, Treue und Kürze, in Prüfsatz 2 auch die tiefere KI-Anmutung. Verfehlt war beide Male
+das Gesamturteil. Die drei Beurteiler lagen in 100 % der Fälle höchstens einen Punkt auseinander.
+
+### Was die Zahlen bedeuten
+
+- **Treue ist der belastbare Gewinn.** In beiden Prüfsätzen und bei beiden Schreibern erfanden Texte mit Skill
+  weniger. Ohne Skill ergänzten die Modelle Menünamen, Hilfsangebote, Nutzenversprechen und Ratschläge, die nicht im
+  Material standen; die Beurteiler vermerkten das in ihren Begründungen.
+- **Ein besseres Gesamturteil gab es nicht.** Auch die Verbesserungen in den Entwicklungsrunden (bei Opus +0.16
+  bis +0.33 Punkte) haben sich auf den ungesehenen Aufgaben nicht bestätigt.
+- **Eine mögliche Erklärung** (nachträglich ermittelt, keine geprüfte Hypothese): Heutige Modelle schreiben schon
+  ohne Skill im Optimalprofil des Hamburger Modells; ihr Abstand dazu lag fast immer bei 0. Viel Spielraum nach
+  oben bleibt da nicht. Zudem hing das Gesamturteil der Beurteiler stark an Gliederung (r = 0.59) und KI-Anmutung
+  (r = −0.49), kaum an der Treue (r = 0.15): Texte mit erfundenen Details bekamen im Mittel 7.58, treue Texte 7.79.
+  Ein Text, der nur sagt, was im Material steht, wirkt neben einem ausgeschmückten nüchterner, und dieser Eindruck
+  wog für die Beurteiler mehr als die erfundenen Stellen.
+- **Was das für Sie heisst:** Der Skill lohnt sich, wo Genauigkeit zählt: Briefe an Kunden, Produkt- und
+  Webtexte, Mitteilungen mit Fristen, Überarbeitungen von Amts- und Rechtstexten. Wer vor allem flüssige,
+  ausgeschmückte Texte will und die Fakten ohnehin selbst prüft, gewinnt mit dem Skill wenig.
+
+Der Modus **Beurteilen** wurde gesondert geprüft (Entwicklungsrunde 1, frühere Fassung des Skills): Bei 48
+Einstufungen lag das Urteil des Skills 47-mal höchstens einen Punkt vom Mittel der drei Beurteiler entfernt,
+im Mittel 0.31 Punkte.
+
+### Grenzen der Messung
+
+- KI beurteilt KI. Ob Menschen gleich urteilen, ist nicht geprüft; Beurteilungen durch Menschen sind willkommen
+  (siehe Mitmachen).
+- Sechs Aufgaben je Prüfsatz sind wenig. Dieselben Texte ohne Skill bekamen in verschiedenen Runden
+  Gesamturteile, die bis etwa 0.3 Punkte auseinanderlagen.
+- Prüfsatz 1 wurde nach seiner Auswertung zu Entwicklungsdaten; der Skill wurde danach weiter verändert. Die
+  Fassungen sind als Git-Tags `pruefsatz-fassung` und `pruefsatz2-fassung` festgehalten, der Verlauf aller Runden
+  steht im [Entwurf](docs/superpowers/specs/2026-12-20-verstaendlich-schreiben-design.md), Abschnitt 7.
 
 ## Und KI-Detektoren?
 
@@ -178,6 +252,8 @@ specific readership. It writes, revises and reviews blog posts, web and product 
 instructions in Swiss, German or Austrian spelling. The model is extended where research has criticised it:
 an explicit reader analysis, concrete word, sentence and text rules from plain-language standards and reading
 research, and a catalogue of patterns typical of German AI-generated text, each mapped to one of the four
-dimensions. The evidence is documented: a frozen hold-out set, blind ratings by independent AI raters, and every
-source with its verification status. Install it in Claude Code with
+dimensions. The evidence is documented: two frozen hold-out sets, blind ratings by independent AI raters, and every
+source with its verification status. Result, reported as pre-registered: with the skill, texts stuck more closely
+to the source material (fewer invented details) in both hold-out sets and for both writer models; the raters'
+overall score, however, was slightly lower with the skill, so the pre-registered release criterion was not met. Install it in Claude Code with
 `/plugin marketplace add arbnornika0/verstaendlich-schreiben`.
