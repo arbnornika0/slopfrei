@@ -70,6 +70,7 @@ Vor der Abgabe jeden Text darauf durchsehen:
 | Negativer Parallelismus | «nicht nur … sondern auch», «Es geht nicht um X, sondern um Y» | Die Aussage direkt: «X und Y», «Es geht um Y» | K, A | S2 (en/de.wikipedia) |
 | Dreierreihen aus Gewohnheit | «schnell, einfach und sicher», drei gleich gebaute Halbsätze | So viele Glieder, wie es Sachen gibt. Zwei oder vier sind auch Zahlen | K, A | S2 (en/de.wikipedia) |
 | Leere Übergänge | «Darüber hinaus», «Zudem», «Ferner», «Nicht zuletzt» | Den echten Zusammenhang nennen («deshalb», «aber», «zum Beispiel») oder einfach den nächsten Satz | G, K | S2 (de.wikipedia); verwandt S1 (Irrgang u. a. 2024: Diskursmarker) |
+| Formelhafte Beispiele | «Ein Beispiel: …» mehrmals im Text; Beispiele, die nur den Satz davor wiederholen | Ein Beispiel als Situation im Satz erzählen; nur eines, das etwas Neues zeigt | A, K | S4 (Testrunde 6 dieses Skills) |
 | Wiederholte Satzgerüste | drei Absätze, die alle mit «Ein …» anfangen; dieselbe Satzlänge Satz für Satz | Satzbau nach Inhalt: kurzer Satz für die Kernaussage, längerer für eine Begründung | G, A | S1 (Irrgang u. a. 2024: maximale Satzähnlichkeit) |
 
 ### Form

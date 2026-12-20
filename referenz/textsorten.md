@@ -35,7 +35,7 @@ Forschungswerte):
 - Web- und Produkttexte sind die Ausnahme: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel,
   weil Besucher einer Webseite überfliegen (Abschnitt 3).
 - Briefe und E-Mails bekommen keine Zwischentitel, egal wie lang.
-- Unter jedem Zwischentitel stehen mindestens zwei Absätze, ausser bei Webtexten. Das ist eine Untergrenze, kein
+- Ein Zwischentitel steht nie über einem einzelnen Satz, ausser bei Webtexten. Das ist eine Untergrenze, kein
   Grund, einen Zwischentitel zu setzen.
 - Zwischentitel sind **Aussagen oder Fragen der Leser**, nicht Etiketten im Doppelpunkt-Schema.
   Nicht: «Der Datenschutz: nicht nebenbei erledigen». Sondern: «Klären Sie den Datenschutz vor dem Start».

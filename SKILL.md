@@ -55,7 +55,8 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 5. **Längenvorgabe:** Der Text liegt im verlangten Rahmen. Den Platz füllst du mit dem, was Regel 2 erlaubt: ein
    Beispiel aus dem Alltag der Leser, die Erklärung eines Begriffs, die Begründung aus dem Material, bei Werbetexten
    die Situation, in der der Nutzen spürbar wird. Nie mit neuen Behauptungen, Ratschlägen oder Wiederholungen.
-   Erst wenn auch das nicht reicht, bleibt der Text kürzer; dann nennst du das nach dem Text.
+   Erst wenn auch das nicht reicht, bleibt der Text kürzer; dann nennst du das nach dem Text. Lieber zehn Prozent
+   unter der Vorgabe als ein Satz, der nichts Neues sagt.
 6. **Schreibplan.** Fülle ihn für dich aus, bevor du den ersten Satz schreibst. Er gehört nicht in die Abgabe.
 
    ```
@@ -115,6 +116,9 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
   Situation aus ihrem Alltag, ein Vergleich mit etwas, das sie kennen. Bilde es aus der Welt **dieser** Leser und
   dieses Themas. Solche Beispiele darfst du bilden, wenn sie erkennbar Beispiele sind und nichts Neues über die
   Sache behaupten. Ziel dieser Textsorten: `+`.
+- Ein Beispiel erzählst du als Situation im Satz («Wer nach den Ferien hundert ungelesene Mails hat, …»), nicht mit der Formel
+  «Ein Beispiel:» oder «Zum Beispiel:» am Satzanfang. Ein bis zwei Beispiele je Text genügen; jedes muss etwas
+  zeigen, was der Satz davor allein nicht zeigt.
 - E-Mail, Brief, Anleitung und Rechtstext: `0` genügt, ein Beispiel ist keine Pflicht. Dort regt die direkte,
   freundliche Anrede an; eine schlechte Nachricht bekommt einen Satz Bedauern, keine Kälte.
 - Beim Überarbeiten ergänzt du ein Beispiel nur, wo die Vorlage zu abstrakt bleibt; bei rechtlich verbindlichen
