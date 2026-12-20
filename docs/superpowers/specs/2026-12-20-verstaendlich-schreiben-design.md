@@ -172,6 +172,26 @@ Zusätzlich wird für den schwächeren Schreiber getrennt berichtet, wie sich Ei
 verändern; dort ist kein Deckeneffekt zu erwarten. Alle Zahlen stehen ungeschönt in der README, auch
 wenn ein Kriterium verfehlt wird.
 
+#### Ergebnis Prüfsatz 1 (Skill-Fassung `pruefsatz-fassung`, 2026-12-20)
+
+Freigabe **nicht erteilt**: 3 von 5 Kriterien erfüllt. Erfüllt: 1 (Optimalprofil), 2 (Treue 1.86 vs 1.22,
+kein Skill-Text mit Treue 0), 5 (Kürze +0.06). Verfehlt: 3 (Gesamturteil Opus 7.89 vs 8.17, Haiku 7.17 vs
+7.78; je nur 2 von 6 Aufgaben nicht tiefer) und 4 (KI-Anmutung 2.53 vs 2.50). Daten in
+`pruefung/bewertungen/pruefsatz/`.
+
+Hauptursache nach den Begründungen der Beurteiler: Der Skill drosselte die **äussere Gliederung**
+(Zwischentitel, Listen, Stichwörter, Hervorhebung) stärker, als das Hamburger Modell es vorsieht
+(Schulz von Thun 1975: Absätze, Überschriften, strukturierende Bemerkungen, Hervorhebung wichtiger Stellen
+gehören zur Gliederung). Dazu: Handlungsaufforderung ohne Nutzen-Satz, Anrede «Sie» bei jungen Lesern,
+Titel-Frage unbeantwortet, eine Überarbeitung, die eine KI-Vorlage kaum veränderte.
+
+#### Prüfsatz 2, festgelegt vor jedem Blick auf seine Aufgaben
+
+Prüfsatz 1 ist jetzt gesehen und zählt ab hier als Entwicklungsdaten. Ein neuer Prüfsatz 2 (H7 bis H12)
+wird von einem eigenen Agenten geschrieben, nach denselben Textsorten wie Prüfsatz 1; der Entwurfsverfasser
+liest ihn nicht vor der Auswertung. Ablauf, Schreiber, Beurteiler und **Freigabekriterium bleiben unverändert**
+(Abschnitt oben, Punkte 1 bis 5). Beide Ergebnisse, Prüfsatz 1 und 2, stehen in der README.
+
 ### 7.2 Vom Entwurfsverfasser vorgeschlagen (korrigierbar)
 
 - **Quellenarbeit zuerst:** Vor SKILL.md und referenz/ steht eine eigene Phase. Sie liest die
