@@ -5,7 +5,8 @@ Stand: Dezember 2026. Die Muster wandern mit jeder Modellgeneration; dieser Kata
 **Wozu der Katalog dient:** Jedes Muster hier ist zuerst ein **Verstoss gegen einen Verständlichmacher**. Es wird
 gestrichen, weil es den Text schlechter macht, nicht weil es «nach KI riecht». Kein Muster beweist, dass ein Text
 von einer KI stammt; viele kommen auch in menschlichen Texten vor (Wikipedia «Signs of AI writing»; Wikipedia
-«Anzeichen für KI-generierte Inhalte»). Einzelne Vorkommen sind kein Problem. Es zählt die **Häufung**.
+«Anzeichen für KI-generierte Inhalte»). Einzelne Vorkommen sind meist kein Problem; es zählt die **Häufung**. Ausnahme sind die Punkte 1 bis 5 der
+Schnellprüfung: Sie werden bei jedem Vorkommen ersetzt.
 
 **Belegstufen:** S1 empirische Studie · S2 Beobachtungssammlung (Wikipedia en/de) · S3 Auswertung ohne
 Peer-Review · S4 Praxisbeobachtung (andere Skills und Ratgeber; «Grundlinie» heisst: in den Testtexten dieses Projekts ohne
@@ -20,7 +21,8 @@ Vor der Abgabe jeden Text darauf durchsehen:
 
 1. **Floskel-Einstieg** statt Sache: «In der heutigen Zeit …», «Immer mehr Firmen …», «Doch was steckt dahinter?»;
    dazu jeder Satz über den Text selbst: «Dieser Artikel zeigt/erklärt …», «Im Folgenden …», «Hier erfahren Sie …»
-2. **Rhetorische Frage oder Doppelpunkt-Teaser** als Auftakt: «Das Ergebnis? …», «Die Lösung: …»
+2. **Rhetorische Frage oder Doppelpunkt-Teaser** als Auftakt: «Das Ergebnis? …», «Die Lösung: …». Erlaubt ist eine
+   echte Frage der Leser, die der nächste Satz beantwortet.
 3. **Zwischentitel-Flut, Listen, Fettdruck** in Texten, die das nicht tragen; Titel im Schema «Was er kann: …»
 4. **«Fazit»** oder «Zusammenfassend lässt sich sagen» am Ende eines kurzen Textes
 5. **Schlussformel mit Pathos:** «… wo es wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft ist …»
@@ -41,8 +43,8 @@ Vor der Abgabe jeden Text darauf durchsehen:
 | Einleitungsfloskel | «In der heutigen Zeit», «Es ist wichtig zu beachten, dass», «Immer mehr …» | Mit der Sache beginnen: was der Leser wissen oder tun soll | K, L | S4 (humanizer-german) |
 | Rhetorischer Auftakt, Doppelpunkt-Teaser | «Doch was kann ein solcher Bot tatsächlich?», «Das Ergebnis? …», «Die Wahrheit: …» | Die Antwort direkt sagen. Eine Frage nur, wenn die Leser sie wirklich haben und der Text sie sofort beantwortet | A (Leerlauf), K | S4 (blader/humanizer; stop-slop) |
 | Ankündigung des Selbstverständlichen (Sätze über den Text selbst) | «In diesem Beitrag erfahren Sie …», «Dieser Artikel zeigt/erklärt, …», «Im Folgenden …», «Ich möchte Ihnen erklären, wie es dazu kommt» | Weglassen. Den Aufbau nur in Texten über etwa 1000 Wörter in einem Satz ankündigen | K | S4 (Grundlinie, Testrunde 1) |
-| Zusammenfassungsformel | «Fazit:», «Zusammenfassend lässt sich sagen», «Insgesamt» | Bei kurzen Texten weglassen. Bei langen: Das Wichtigste in einem Satz nochmals sagen, ohne Formel | K, G | S2 (de.wikipedia) |
-| Schlussformel mit Pathos | «… wo sie wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft sieht vielversprechend aus» | Mit dem enden, was der Leser als Nächstes tun kann oder wissen muss | K, A | S2 (en.wikipedia); S4 (humanizer-german; Grundlinie) |
+| Zusammenfassungsformel | «Fazit:», «Zusammenfassend lässt sich sagen», «Insgesamt» | Bei kurzen Texten weglassen. Ab etwa 800 Wörtern: das Wichtigste in einem Satz nochmals sagen, ohne Formel und ohne eigenen Abschnitt | K, G | S2 (de.wikipedia) |
+| Schlussformel mit Pathos | «… wo sie wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft sieht vielversprechend aus» | Mit dem nächsten Schritt enden, wenn das Material einen nennt, sonst mit dem wichtigsten Gedanken als nüchterne Aussage | K, A | S2 (en.wikipedia); S4 (humanizer-german; Grundlinie) |
 | «Herausforderungen»-Schema | «Trotz … steht X vor Herausforderungen», dann hoffnungsvoller Ausblick | Die konkrete Schwierigkeit benennen und was daraus folgt | G, K | S2 (en/de.wikipedia) |
 | Chatbot-Reste | «Natürlich!», «Gerne!», «Ich hoffe, das hilft», «Tolle Frage!» | Ersatzlos streichen | L | S2 (de.wikipedia) |
 

@@ -15,7 +15,7 @@ Behördenleitfäden. Jede Regel ist einem Verständlichmacher zugeordnet und nen
 | | Leichte Sprache | Einfache Sprache (und dieser Skill) |
 |---|---|---|
 | Für wen | Menschen mit Lernschwierigkeiten und kognitiven Beeinträchtigungen | alle, auch Leser mit wenig Deutschkenntnis |
-| Inhalt | nur das Wichtigste | alle Informationen |
+| Inhalt | nur das Wichtigste | alle Informationen, die die Leser brauchen |
 | Sätze | ein Satz pro Zeile, kaum Nebensätze | Fliesstext, Nebensätze erlaubt |
 | Regelwerk | DIN SPEC 33429 | DIN ISO 24495-1:2024, DIN 8581-1:2024 |
 
@@ -40,7 +40,7 @@ Vorstufe «Leser und Zweck klären», «hilfreich» in der Prüfung am Schluss (
 | **Konkrete** statt abstrakte Wörter | Einfachheit | Befund: Konkretheitseffekt gut belegt (nach Christmann & Groeben 1999) |
 | **Verben statt Substantivierungen:** «prüfen» statt «die Prüfung vornehmen»; Funktionsverbgefüge auflösen («in Kenntnis setzen» → «mitteilen») | Einfachheit | Leitfaden (Tipp 15; Merkblatt «Behördenbriefe»). Norm-Thema (DIN 8581-1, 7.3, 7.4). Befund nur schwach: Auflösen brachte einen leichten, nicht signifikanten Vorteil (Zenke 2009). Kein Dogma: Umformen nur, wo es den Text für die Zielgruppe lesbarer macht (Göpferich 2009); Passiv und Nominalstil sind nicht in allen Fällen schwerer verständlich (Lutz 2017) |
 | Fremdwörter und Anglizismen zurückhaltend | Einfachheit | Leitfaden (Tipp 12) |
-| **Zahlen nur so genau wie nötig** («rund 7000 Franken» statt «7'258.00 Franken», wenn die Genauigkeit nichts bringt) | Einfachheit, Kürze | Leitfaden (Botschaftsleitfaden). Norm-Thema (DIN 8581-1, 7.9) |
+| **Zahlen nur so genau wie nötig** («rund 7000 Franken» statt «7'258.00 Franken», wenn die Genauigkeit nichts bringt). Nur beim Schreiben aus Rohmaterial; nie bei Beträgen, die jemand zahlen muss, bei Fristen und Zitaten, nie beim Überarbeiten | Einfachheit, Kürze | Leitfaden (Botschaftsleitfaden). Norm-Thema (DIN 8581-1, 7.9) |
 | Abkürzungen beim ersten Mal ausschreiben | Einfachheit | Norm-Thema (DIN 8581-1, 7.7) |
 
 ## Satzebene

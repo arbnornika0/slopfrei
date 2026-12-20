@@ -53,7 +53,7 @@ Forschungswerte):
   ist ein guter Einstieg.
 - **Hauptteil:** ein Gedanke pro Absatz; Zusammenhänge zwischen den Absätzen ausdrücklich machen. Fachwörter
   beim ersten Auftreten erklären, wenn die Leser sie nicht kennen.
-- **Gliederung:** Blogartikel ab 250 Wörtern bekommen zwei bis drei Zwischentitel (Abschnitt 1), auch beim
+- **Gliederung:** Blogartikel ab 250 Wörtern bekommen Zwischentitel nach der Tabelle in Abschnitt 1, mindestens zwei, auch beim
   Überarbeiten, wenn die Vorlage keine hat. Ausgenommen sind Kommentar und Erzählung; sie bleiben Fliesstext.
 - **Schluss:** in ein bis drei Sätzen, was die Leser jetzt tun können (der nächste Schritt, ein Kontakt), oder
   der wichtigste Gedanke des Textes, als Aussage ohne Pathos. Was schon im Text steht, wiederholt der Schluss
@@ -72,8 +72,9 @@ Forschungswerte):
   wenn über Sicherheit nichts im Material steht).
 - **Angebot und Handlungsaufforderung:** Ein Gratis-Test oder ein tiefer Preis ist ein Argument: früh erwähnen
   (im Untertitel oder ersten Abschnitt) und bei der Handlungsaufforderung wiederholen. Die Aufforderung ist
-  Verb plus Gegenstand: «30 Tage gratis testen», «Demo buchen». Was danach passiert (z. B. Preis nach dem Test),
-  steht dabei.
+  Verb plus Gegenstand: «30 Tage gratis testen», «Demo buchen». Sie ist kein eigener Abschnitt mit Titel, sondern
+  eine Zeile am Schluss, als Schaltfläche markiert: `[30 Tage gratis testen]`. Was danach passiert (z. B. Preis
+  nach dem Test), steht in einem Satz dabei.
 - **Für Fachleser** (Anwälte, Ärzte, Ingenieure): deren Fachsprache benutzen, nichts aus ihrem Fach erklären;
   Werbesprache wirkt bei ihnen besonders schlecht. Genauigkeit überzeugt mehr als Begeisterung.
 - **Keine** Superlative, «revolutionär», «nahtlos», «Schluss mit …», keine Ausrufezeichen-Häufung.
@@ -124,7 +125,7 @@ Zum Beispiel Behörden, Vermieter, Vereine, Versicherungen an alle Kunden.
 Verträge, AGB, Datenschutzhinweise, Verfügungen, Versicherungsbedingungen.
 
 - Die rechtliche Aussage darf sich nicht ändern. Bei jeder Vereinfachung prüfen: Gilt sie noch genau gleich?
-- Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt (z. B. «Personendaten, also alle Angaben zu
+- Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt, ausser die Leser sind selbst Juristen (z. B. «Personendaten, also alle Angaben zu
   Ihrer Person»).
 - Aufzählungen von Rechten, Fristen, Daten und Empfängern als Liste.
 - Weise den Nutzer auf Stellen hin, an denen eine juristische Prüfung nötig ist.

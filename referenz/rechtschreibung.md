@@ -11,9 +11,9 @@ Schweizerhochdeutsch (2018), DIN 5008 (nach Sekundärquellen).
 |---|---|---|
 | ß | immer **ss** | Strasse, Grüsse, gross, schliesslich |
 | Anführungszeichen | «Guillemets», innen ‹einfache› | Er sagte: «Das heisst ‹sofort›.» |
-| Tausender | in sachlichen und amtlichen Texten **Leerschlag** (geschützt), vierstellige Zahlen ungegliedert (Schreibweisungen des Bundes); in Wirtschaft, Web und Werbung ist der **Apostroph** verbreitet. Eine Form wählen und im ganzen Text beibehalten | 12 500 Franken · 1250 Franken · CHF 12'500 |
+| Tausender | in sachlichen und amtlichen Texten **Leerschlag** (geschützt), vierstellige Zahlen ungegliedert (Schreibweisungen des Bundes); in Wirtschaft, Web und Werbung ist der **Apostroph** verbreitet. Standard dieses Skills: Leerschlag in Briefen von Behörden und in Rechtstexten, sonst Apostroph. Im ganzen Text dieselbe Form | 12 500 Franken · 1250 Franken · CHF 12'500 |
 | Dezimalzeichen bei Beträgen | Punkt | Fr. 327.65 · CHF 6.50 |
-| Ganze Beträge abgekürzt | Strich statt Nullen | Fr. 20.– · CHF 120.– |
+| Ganze Beträge abgekürzt (Tabellen, Preislisten) | Strich statt Nullen | Fr. 20.– · CHF 120.– |
 | Beträge im Fliesstext | Zahl und Währung ausgeschrieben | 20 Franken · 6 Franken pro Monat |
 | Mehrere Währungen | ISO-Code ohne Punkt | CHF, EUR |
 | Datum im Fliesstext | Monat ausgeschrieben, keine führende Null | am 2. September 2027 · kurz: 2.9.2027 |

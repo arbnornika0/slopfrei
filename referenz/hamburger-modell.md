@@ -199,7 +199,7 @@ Zwischentitel über einem ungeordneten Text ergeben kein `++` (aus Lutz 2017 abg
 - `−−` Keinerlei Anregung: keine Anrede, keine Beispiele, keine Fragen; nüchtern, farblos, unpersönlich.
 
 **Immer relativ zu den Lesern:** Dieselbe Formulierung kann für Fachleute `++` und für Laien `0` sein
-(Göpferich 2009; Christmann 2004). Ohne Leserangabe ist keine Beurteilung möglich.
+(Göpferich 2009; Christmann 2004). Ohne Leserangabe ist keine Beurteilung möglich; fehlt sie, nimmt der Skill die plausibelste Leserschaft an und nennt sie.
 
 ## 7. Kritik und wie der Skill darauf antwortet
 
