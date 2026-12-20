@@ -52,11 +52,11 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
    Bekanntes vor Neuem, Ergebnis vor Schritten, Bedingung vor Handlung.
 4. Lies den Abschnitt deiner Textsorte in `referenz/textsorten.md` und wähle danach die äussere Form
    (Zwischentitel, Listen, Absätze). Sie macht die Ordnung sichtbar, sie ersetzt sie nicht.
-5. **Längenvorgabe:** Der Text liegt im verlangten Rahmen. Den Platz füllst du mit dem, was Regel 2 erlaubt: ein
-   Beispiel aus dem Alltag der Leser, die Erklärung eines Begriffs, die Begründung aus dem Material, bei Werbetexten
-   die Situation, in der der Nutzen spürbar wird. Nie mit neuen Behauptungen, Ratschlägen oder Wiederholungen.
-   Erst wenn auch das nicht reicht, bleibt der Text kürzer; dann nennst du das nach dem Text. Lieber zehn Prozent
-   unter der Vorgabe als ein Satz, der nichts Neues sagt.
+5. **Längenvorgabe:** Sie ist eine Obergrenze und ein Richtwert, kein Soll. Jeder Satz muss die Streichprobe
+   bestehen (Schritt 4). Reicht das Material nicht für die Länge, darfst du ergänzen, was die Leser wirklich
+   brauchen: ein Beispiel aus ihrem Alltag, die Erklärung eines Begriffs, den sie nicht kennen, die Begründung aus
+   dem Material, bei Werbetexten die Situation, in der der Nutzen spürbar wird. Reicht auch das nicht, bleibt der
+   Text kürzer, und du nennst das nach dem Text.
 6. **Schreibplan.** Fülle ihn für dich aus, bevor du den ersten Satz schreibst. Er gehört nicht in die Abgabe.
 
    ```
@@ -66,10 +66,11 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
                      Jeder Fakt steht bei genau einem Teil. Ausnahme: Titel oder Betreff.
    Fachwörter:       jedes Fach- und Amtswort, das diese Leser nicht sicher kennen, mit Erklärung in einem Halbsatz
    Form:             Zwischentitel, Stichwörter, Listen nach Länge und Textsorte (textsorten.md, Abschnitt 1);
-                     müssen die Leser handeln: wo jede Handlung sichtbar steht; Listen nie als Wiederholung
+                     wo jede Handlung, die das Material verlangt, sichtbar steht; Listen nie als Wiederholung
    Hervorheben:      je Text höchstens eine Frist, ein Betrag oder eine Handlung, die niemand übersehen darf: in
                      einem eigenen Satz, früh oder direkt bei der Handlung; fett nur nach textsorten.md, Abschnitt 1
-   Beispiel:         welches, aus der Welt dieser Leser (Pflicht nach Schritt 3, Anregende Zusätze)
+   Beispiel:         welches, aus der Welt dieser Leser (Pflicht nach Schritt 3, Anregende Zusätze); es zeigt
+                     eine Aussage des Materials und fügt keine Regel, Frist oder Bedingung hinzu
    Länge:            verlangter Rahmen; womit du ihn füllst (Schritt 2, Punkt 5)
    Fehlt:            was das Material nicht hergibt → weglassen oder [offen: …]
    ```
@@ -102,7 +103,12 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 
 ### Kürze/Prägnanz: Ziel `+` bis `0`, nicht maximal
 
-- Streichen: Floskeln, Ankündigungen, Wiederholungen ohne Zweck, Nebensächliches.
+- Streichen: Floskeln, Ankündigungen, Wiederholungen ohne Zweck, Nebensächliches. Typische Füllsätze:
+  - Sätze über den Text: «Drei Fragen helfen, das zu klären», «Diese Fragen geben Ihnen eine Grundlage».
+  - Erklärungen, die diese Leser nicht brauchen: «Mit Altbau ist ein Haus gemeint, das schon lange steht».
+  - Derselbe Gedanke zweimal: «Beim Konto bekommst du Zins. Dein Guthaben bekommt dann Zins.»
+  - Begründungen einer Bitte, die sich von selbst versteht: «Nehmen Sie die Frage mit, denn sie betrifft die
+    Kosten.»
 - Behalten: Wiederholung mit Zweck. In Texten über etwa 800 Wörter darf das Wichtigste am Ende in einem Satz
   nochmals stehen, ohne eigenen Abschnitt; Unvertrautes darf ein zweites Beispiel bekommen.
 - Kein Telegrammstil: Artikel, Verben und Verbindungswörter bleiben stehen.
@@ -135,19 +141,22 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
 1. **Treue:** Geh Satz für Satz durch. Jede Aussage über die Sache (Tatsache, Zahl, Frist, Folge, Eigenschaft,
    Versprechen) findest du im Material oder sie folgt direkt daraus. Was du nicht findest: streichen, auch wenn
    es plausibel klingt. Ausgenommen sind Erklärungen und erkennbare Beispiele nach Regel 2. Titel und Werbezeilen
-   versprechen nicht mehr, als das Material hergibt. Fehlt eine Angabe, ohne die die Leser nicht handeln können
-   (etwa eine Frist oder ein Betrag), schreibe `[offen: …]` an die Stelle, statt sie zu erfinden. Nennt das
+   versprechen nicht mehr, als das Material hergibt. Verlangt der Text eine Handlung, die ohne eine fehlende Angabe
+   nicht möglich ist (etwa eine Frist oder ein Betrag), schreibe `[offen: …]` an die Stelle, statt sie zu
+   erfinden. Was nur nützlich wäre, nennst du nach dem Text, nicht im Text. Nennt das
    Material eine Stelle, aber keine Nummer oder Adresse, genügt die Stelle; was nur schön wäre, lässt du weg oder
    nennst es nach dem Text.
 2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch. Ersetze jeden Fund der Punkte 1 bis 5
    (Einstieg, Teaser, Zwischentitel-Flut, «Fazit», Pathos); bei den übrigen Punkten jedes gehäufte Vorkommen.
 3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
-4. **Wiederholung:** Nimm jeden Namen, jedes Datum, jeden Betrag und jeden Ratschlag und zähle, wie oft er im Text
-   steht. Mehr als einmal nur nach den Ausnahmen im Schreibplan. Fasst ein Satz am Ende eines Absatzes oder Textes
-   nur zusammen, was davor steht, streichst du ihn.
+4. **Streichprobe:** Geh Satz für Satz durch und streich jeden probeweise. Fehlt den Lesern danach keine
+   Information, kein Zusammenhang und keine Handlung, bleibt er gestrichen. Zähle dazu jeden Namen, jedes Datum,
+   jeden Betrag und jeden Ratschlag: Mehr als einmal nur im Titel oder Betreff und im Text. Ein Satz, der am Ende
+   eines Absatzes oder Textes zusammenfasst, was davor steht, fällt weg.
 5. **Fachwörter:** Geh jedes Fach- und Amtswort durch (etwa Verfügung, Gesuch, Ergänzungsleistungen,
    Auftragsverarbeitung). Kennen es diese Leser nicht sicher, erklärst du es beim ersten Auftreten in einem Halbsatz.
-6. **Länge:** Zähle die Wörter. Liegt der Text unter dem verlangten Rahmen, ergänze nach Schritt 2, Punkt 5.
+6. **Länge:** Zähle die Wörter. Liegt der Text über dem Rahmen, kürze. Liegt er darunter, prüfe, ob den Lesern
+   ein Beispiel oder eine Erklärung fehlt (Schritt 2, Punkt 5); sonst bleibt er so.
 7. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
 8. **Beim Überarbeiten:** Vergleiche Satz für Satz mit der Vorlage. Sind alle Fakten, Namen, Zahlen und Fristen
    noch da und unverändert? Stimmt nach dem Umbau jede Aussage noch: Wer tut, beschliesst oder verlangt was?
@@ -162,13 +171,14 @@ Zuerst der Text, ohne Vorbemerkung. Danach, nach einer Zeile `---`, höchstens d
 - das Verständlichkeitsfenster: `Einfachheit ++ · Gliederung + · Kürze/Prägnanz 0 · Anregende Zusätze +`
 
 Will der Nutzer nur den Text, oder geht der Text in eine Datei, ein Formular oder einen automatischen Ablauf:
-nur den Text. Die Hinweise entfallen dann; `[offen: …]` bleibt im Text stehen.
+nur den Text. Die Hinweise entfallen dann; ein `[offen: …]` nach Schritt 4, Punkt 1 bleibt im Text stehen.
 
 ## Überarbeiten: was zusätzlich gilt
 
 - Die Vorlage ist das Material. Fakten, Fristen, Namen, Zahlen und Zitate bleiben genau erhalten; nur ein
   ausdrücklicher Kürzungsauftrag erlaubt, Nebensächliches wegzulassen (Schritt 2, Punkt 1). Keine neuen
-  Aussagen über die Sache, auch keine neuen Begründungen. Erklären darfst du (Regel 2): Fachwörter, die die Leser
+  Aussagen über die Sache, auch keine neuen Begründungen. Lücken der Vorlage bleiben Lücken: kein `[offen: …]` im
+  Text, höchstens ein Hinweis nach dem Text. Erklären darfst du (Regel 2): Fachwörter, die die Leser
   nicht kennen, erklärst du; ein Beispiel ergänzt du nur, wo die Vorlage zu abstrakt bleibt.
 - Register und Anrede bleiben, ausser sie passen nicht zu den Lesern.
 - Die Kernaussage der Vorlage bleibt erhalten, und an ihrem Platz, wenn er für die Leser sinnvoll ist: Endet die
@@ -185,7 +195,9 @@ nur den Text. Die Hinweise entfallen dann; `[offen: …]` bleibt im Text stehen.
 - Ist die Vorlage schon gut (keine Funde in der Schnellprüfung, Teile und Handlungen sichtbar, passende Form),
   ändere wenig und sag das.
 - Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
-  ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt, ausser die Leser sind selbst Juristen. Weise auf
+  ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt, ausser die Leser sind selbst Juristen. Die
+  Erklärung macht den Begriff nicht enger: «bearbeiten, also etwa speichern oder nutzen», nicht «bearbeiten heisst
+  speichern und nutzen». Öffnende Wörter wie «insbesondere» oder «unter anderem» bleiben. Weise auf
   Stellen hin, die eine juristische Prüfung brauchen.
 
 ## Beurteilen

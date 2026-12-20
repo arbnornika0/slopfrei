@@ -38,8 +38,9 @@ Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forsch
 | über 600 Wörter | ja, etwa alle 150 bis 300 Wörter | wie oben | wie oben |
 
 - **Verlangt der Auftrag eine Form** (etwa «drei Abschnitte mit Titeln»), gilt der Auftrag vor dieser Tabelle.
-- **Müssen die Leser handeln**, steht jede Handlung sichtbar: als Liste, als eigener Satz am Absatzanfang oder
+- **Verlangt das Material Handlungen**, steht jede sichtbar: als Liste, als eigener Satz am Absatzanfang oder
   unter einem Stichwort («Was Sie tun: …»). Eine Handlung, die nur in einem Nebensatz steckt, ist versteckt.
+  Nennt das Material zu einem Thema keine Handlung, ist es eine Information; du erfindest keine.
 - **Mehrere gleichrangige Themen** (vier Neuerungen, drei Rechte, zwei Varianten): je Thema ein Absatz, der mit
   einem fetten Stichwort oder einem kurzen Titel beginnt. Das gilt auch in Briefen und Mitteilungen.
 - Web- und Produkttexte: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel, weil Besucher einer
@@ -127,7 +128,7 @@ Zum Beispiel Behörden, Vermieter, Vereine, Versicherungen an alle Kunden.
   beantworten, in dieser Reihenfolge, wenn das Material sie hergibt.
 - Begründungen kurz und ehrlich; keine Werbesprache gegenüber Kollegen («Kleine Schritte, grosse Wirkung»).
 - Mehrere Neuerungen: je Neuerung ein Absatz, der mit einem fetten Stichwort beginnt, oder eine nummerierte
-  Liste. In jedem steht, was sich ändert und, wenn die Leser etwas tun müssen, was sie tun. Termine mit Datum und
+  Liste. In jedem steht, was sich ändert und, wenn das Material eine Handlung nennt, was die Leser tun. Termine mit Datum und
   Uhrzeit.
 
 ## 7. Anleitung
