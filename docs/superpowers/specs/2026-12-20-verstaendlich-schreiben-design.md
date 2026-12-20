@@ -192,6 +192,25 @@ wird von einem eigenen Agenten geschrieben, nach denselben Textsorten wie Prüfs
 liest ihn nicht vor der Auswertung. Ablauf, Schreiber, Beurteiler und **Freigabekriterium bleiben unverändert**
 (Abschnitt oben, Punkte 1 bis 5). Beide Ergebnisse, Prüfsatz 1 und 2, stehen in der README.
 
+#### Entwicklung zwischen Prüfsatz 1 und 2 (Runden 7 bis 11)
+
+Gesamturteil mit vs ohne Skill (je 3 Beurteiler, 6 Aufgaben; Rauschen der Beurteiler etwa ±0.3):
+
+| Runde | Aufgaben | Opus | Haiku | Änderung davor |
+|---|---|---|---|---|
+| 7 | H1–H6 | 8.00 vs 7.83 (4/6) | 6.89 vs 7.50 (1/6) | äussere Gliederung nach dem Modell gestärkt |
+| 8 | H1–H6 | 7.94 vs 7.78 (5/6) | 7.11 vs 7.56 (3/6) | Streichprobe gegen Füllsätze |
+| 9 | H1–H6 | 8.17 vs 7.89 (5/6) | 7.28 vs 7.56 (3/6) | Länge über Leserfragen, Fachwort-Test, Amtsstil |
+| 10 | D1–D6 | 7.89 vs 7.56 (4/6) | 7.06 vs 7.44 (2/6) | feste Zeile «Was Sie tun», Schaltfläche zuletzt |
+| 11 | D1–D6 | 8.06 vs 7.83 (3/6) | 7.72 vs 7.33 (4/6) | Form nicht mehr als KI-Muster; weniger Lesestoff |
+
+Wichtigster Befund: Die Schnellprüfung der KI-Muster verlangte, «Zwischentitel-Flut, Listen, Fettdruck» bei jedem
+Vorkommen zu ersetzen. Das widersprach der äusseren Gliederung des Hamburger Modells und senkte bei Haiku die
+Gliederung in jeder Runde (+1.33 bis +1.67 gegen +1.83 bis +1.94 ohne Skill). Seit Runde 11 regelt allein
+`textsorten.md` die Form; Haiku-Gliederung +1.78.
+
+Eingefroren für Prüfsatz 2: Skill-Fassung von Runde 11 (Tag `pruefsatz2-fassung`), ohne spätere Änderung.
+
 ### 7.2 Vom Entwurfsverfasser vorgeschlagen (korrigierbar)
 
 - **Quellenarbeit zuerst:** Vor SKILL.md und referenz/ steht eine eigene Phase. Sie liest die
