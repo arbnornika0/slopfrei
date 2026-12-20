@@ -35,6 +35,8 @@ Forschungswerte):
 - Zwischentitel sind **Aussagen oder Fragen der Leser**, nicht Etiketten im Doppelpunkt-Schema.
   Nicht: «Der Datenschutz: nicht nebenbei erledigen». Sondern: «Klären Sie den Datenschutz vor dem Start».
 - Eine Liste ersetzt keinen Gedankengang. Begründungen, Abwägungen und Zusammenhänge gehören in Sätze.
+- Eine Liste wiederholt nie, was im Fliesstext schon steht. Sie lohnt sich, wenn sie einen schwer lesbaren Satz
+  ersetzt.
 - Absätze: drei bis sechs Sätze sind üblich. Ein Ein-Satz-Absatz ist ein Hervorhebungsmittel; sparsam einsetzen.
 
 ## 2. Blogartikel und Ratgeber
@@ -75,7 +77,8 @@ Forschungswerte):
   bitte bis Freitag bestätigen».
 - **Erster Absatz:** das Anliegen. Verlangt die E-Mail etwas, gehört das in den ersten Absatz oder spätestens
   ans Ende, dort konkret: wer, was, bis wann.
-- **Kurze Absätze, keine Zwischentitel.** Liste nur für mehrere gleichartige Punkte (Termine, Unterlagen).
+- **Kurze Absätze, keine Zwischentitel.** Liste nur, wenn mehrere gleichartige Punkte sonst einen schwer lesbaren
+  Satz ergäben (etwa fünf Unterlagen), und nie als Wiederholung des Textes.
 - **Schlechte Nachrichten:** zuerst der Sachverhalt, dann kurz der Grund, dann die Lösung oder der Vorschlag.
   Ein «leider» oder eine Entschuldigung genügt; keine Rechtfertigungsschleifen.
 - **Keine Leerformeln:** «Ich hoffe, es geht Ihnen gut», «Ich möchte Ihnen kurz erklären …», «Bei Fragen stehe
@@ -93,7 +96,7 @@ Zum Beispiel Behörden, Vermieter, Vereine, Versicherungen an alle Kunden.
 - **Was gleich bleibt**, kurz sagen, wenn Leser sonst unsicher wären.
 - **Leser mit Deutsch als Zweitsprache** mitdenken: kurze Sätze, geläufige Wörter, Fachwörter erklärt. Das ist
   Einfache Sprache, nicht Leichte Sprache (`einfache-sprache.md`).
-- Ansprechstelle konkret: wer, wie erreichbar.
+- Ansprechstelle so konkret, wie das Material sie nennt: wer, wie erreichbar.
 
 ## 6. Interne Mitteilung und Newsletter
 

@@ -14,7 +14,8 @@ Zwei Regeln gelten immer:
 1. **Für bestimmte Leser schreiben.** Was einfach ist, hängt davon ab, wer liest.
 2. **Nichts erfinden.** Jede Aussage über die Sache steht im Material: Tatsachen, Zahlen, Fristen, Folgen,
    Eigenschaften, Versprechen. **Erklären ist erlaubt:** ein Vergleich, ein Alltagsbeispiel oder Allgemeinwissen,
-   das das Material verständlich macht, ohne über die Sache etwas Neues zu behaupten.
+   das das Material verständlich macht, ohne über die Sache etwas Neues zu behaupten. Auch Ratschläge und
+   Aufforderungen kommen nur aus dem Material: Was die Leser tun sollen, bestimmt der Absender.
 
 ## Arbeitsweise erkennen
 
@@ -50,7 +51,20 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 4. Lies den Abschnitt deiner Textsorte in `referenz/textsorten.md` und wähle danach die äussere Form
    (Zwischentitel, Listen, Absätze). Sie macht die Ordnung sichtbar, sie ersetzt sie nicht.
 5. **Längenvorgabe:** Erreiche sie mit Erklärungen und Beispielen, die den Lesern helfen, nie mit neuen
-   Behauptungen oder Wiederholungen. Reicht das Material trotzdem nicht, schreib kürzer und nenne das nach dem Text.
+   Behauptungen, Ratschlägen oder Wiederholungen. Reicht das Material nicht, schreib kürzer und nenne das nach dem Text.
+6. **Schreibplan.** Fülle ihn für dich aus, bevor du den ersten Satz schreibst. Er gehört nicht in die Abgabe.
+
+   ```
+   Leser:            wer, Vorwissen, was sie danach tun sollen
+   Kern:             ein Satz; steht im ersten Absatz
+   Teile:            1. …  2. …  3. …  (Reihenfolge, wie die Leser sie brauchen)
+   Zwischentitel:    Anzahl nach Länge und Textsorte (textsorten.md, Abschnitt 1), oder «keine», mit Grund
+   Liste:            wofür, oder «keine»; nie als Wiederholung des Textes
+   Hervorheben:      die eine Frist, der Betrag oder die Handlung, die niemand übersehen darf; sie steht in einem
+                     eigenen Satz, früh im Text oder direkt bei der Handlung
+   Beispiel:         welches, aus der Welt dieser Leser
+   Fehlt:            was das Material nicht hergibt → weglassen oder [offen: …]
+   ```
 
 ## 3. Formulieren nach den vier Verständlichmachern
 
@@ -102,8 +116,9 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
 1. **Treue:** Geh Satz für Satz durch. Jede Aussage über die Sache (Tatsache, Zahl, Frist, Folge, Eigenschaft,
    Versprechen) findest du im Material oder sie folgt zwingend daraus. Was du nicht findest: streichen, auch wenn
    es plausibel klingt. Titel und Werbezeilen versprechen nicht mehr, als das Material hergibt. Fehlt eine
-   Angabe, ohne die die Leser nicht handeln können (Frist, Betrag, Kontakt), schreibe `[offen: …]` an die Stelle,
-   statt sie zu erfinden. Was nur schön wäre, lässt du weg.
+   Angabe, ohne die die Leser nicht handeln können (etwa eine Frist oder ein Betrag), schreibe `[offen: …]` an die
+   Stelle, statt sie zu erfinden. Nennt das Material eine Stelle, aber keine Nummer oder Adresse, genügt die Stelle;
+   was nur schön wäre, lässt du weg oder nennst es nach dem Text.
 2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch und ersetze jeden Fund.
 3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen? Steht etwas zweimal, ohne dass es den
    Lesern hilft? Dann streichen.
@@ -131,6 +146,9 @@ nur den Text.
 - Die Kernaussage der Vorlage bleibt erhalten, und an ihrem Platz, wenn er für die Leser sinnvoll ist: Endet die
   Vorlage mit ihrem wichtigsten Gedanken, endet auch die Überarbeitung damit, nur ohne «Fazit» und ohne Floskel.
 - KI-Muster der Vorlage verschwinden, und es kommen keine neuen hinzu (auch keine Zwischentitel-Flut).
+- Die äussere Form richtet sich nach Länge und Textsorte, nicht nach der Vorlage: Fehlen einem Blogartikel von
+  300 Wörtern die Zwischentitel, ergänzt du zwei; hat eine kurze Mitteilung sechs, streichst du sie. Den
+  Schreibplan (Schritt 2) füllst du auch beim Überarbeiten aus.
 - Ist die Vorlage schon gut, ändere wenig und sag das.
 - Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
   ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt. Weise auf Stellen hin, die eine juristische
