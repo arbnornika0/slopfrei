@@ -23,7 +23,9 @@ Vor der Abgabe jeden Text darauf durchsehen:
    dazu jeder Satz über den Text selbst: «Dieser Artikel zeigt/erklärt …», «Im Folgenden …», «Hier erfahren Sie …»
 2. **Rhetorische Frage oder Doppelpunkt-Teaser** als Auftakt: «Das Ergebnis? …», «Die Lösung: …». Erlaubt ist eine
    echte Frage der Leser, die der nächste Satz beantwortet.
-3. **Zwischentitel-Flut, Listen, Fettdruck** in Texten, die das nicht tragen; Titel im Schema «Was er kann: …»
+3. **Zwischentitel-Flut, Listen, Fettdruck** in Texten, die das nicht tragen; Titel im Schema «Was er kann: …».
+   Nicht gemeint: Titel, Listen und Stichwörter, die die Teile eines Textes oder die Handlungen der Leser zeigen.
+   Die gehören zur Gliederung (`textsorten.md`, Abschnitt 1).
 4. **«Fazit»** oder «Zusammenfassend lässt sich sagen» am Ende eines kurzen Textes
 5. **Schlussformel mit Pathos:** «… wo es wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft ist …»
 6. **Dreierreihen** aus Gewohnheit: drei Adjektive, drei Beispiele, drei Halbsätze im selben Bau
@@ -77,7 +79,7 @@ Vor der Abgabe jeden Text darauf durchsehen:
 
 | Muster | Beispiele | Stattdessen | Verstoss | Beleg |
 |---|---|---|---|---|
-| Listen-Look | Zwischentitel über fast jedem Absatz, Aufzählungen mit fetten Anfängen, Emojis | Fliesstext mit klaren Absätzen; Liste nur für gleichartige Dinge oder Schritte (`textsorten.md`) | G (äussere statt innere Ordnung) | S2 (en/de.wikipedia); Leseforschung: kein gesicherter Effekt von Hervorhebungen (Christmann & Groeben 1999) |
+| Listen-Look | Zwischentitel über fast jedem Absatz, Aufzählungen statt Begründungen, Fett mitten im Satz, Emojis | Absätze mit klarem ersten Satz; Titel, Listen und Stichwörter nur, wo sie Teile oder Handlungen zeigen (`textsorten.md`) | G (äussere statt innere Ordnung) | S2 (en/de.wikipedia); Leseforschung: kein gesicherter Effekt von Hervorhebungen (Christmann & Groeben 1999) |
 | Doppelpunkt-Zwischentitel | «Was er kann: Fragen beantworten», «Der Datenschutz: nicht nebenbei erledigen» | Titel als Aussage oder Frage der Leser: «Der Bot beantwortet Fragen aus Ihren Unterlagen» | G, A | S4 (Grundlinie) |
 | Gedankenstrich-Häufung | in jedem Absatz ein «–» | Punkt, Komma oder Klammer. Gedankenstrich nur, wo eine echte Pause oder ein Einschub gemeint ist | – | S2 (de.wikipedia, nur zusammen mit anderen Zeichen) |
 | Falsche Typografie | "gerade Anführungszeichen" in Schweizer Texten, Title Case in Titeln | «Guillemets» (CH), Satzschreibung in Titeln (`rechtschreibung.md`) | – | S2 (en.wikipedia) |

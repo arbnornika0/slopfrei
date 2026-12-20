@@ -232,9 +232,10 @@ Die Zuordnung zu den Verständlichmachern ist eine Ableitung dieses Skills.
 
 - Kurze, geläufige und **konkrete** Wörter erleichtern das Verstehen; der Konkretheitseffekt ist gut belegt.
 - Schachtelsätze, eingebettete Relativsätze, Nominalisierungen und überlange Sätze erschweren die Verarbeitung.
-- Hervorhebungen und Unterstreichungen zeigten metaanalytisch **keinen gesicherten Effekt**. [Ableitung:] Fettdruck ist
-  darum kein Gliederungsmittel, auf das man sich verlassen sollte, obwohl das Hamburger Modell Hervorhebungen zur
-  äusseren Gliederung zählt. Über Zwischentitel sagt der Befund nichts.
+- Hervorhebungen und Unterstreichungen zeigten metaanalytisch **keinen gesicherten Effekt**. [Ableitung:] Fett zum
+  Betonen im Satz bringt darum wenig;
+  als Wegweiser (Stichwort am Absatzanfang) dient es der Übersichtlichkeit, die das Hamburger Modell zur äusseren
+  Gliederung zählt. Über Zwischentitel sagt der Befund nichts.
 - In einzelnen Untersuchungen wurden vom Allgemeinen zum Besonderen geordnete Texte besser behalten (Christmann
   1989; Gold & Fleisher 1986). Allgemein empfehlen lässt sich keine Reihenfolge; sie soll sich an der Sache
   orientieren, den Lesern vertraut und durchschaubar sein.

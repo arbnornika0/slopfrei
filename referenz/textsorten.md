@@ -18,23 +18,33 @@ und Ableitung aus dem Hamburger Modell, keine Forschungsbefunde.
 7. Anleitung
 8. Rechtlich verbindliche Texte
 
-## 1. Äussere Gliederung nach Länge
+## 1. Äussere Gliederung
 
-Die Gliederung wird mit der Textlänge wichtiger; bei kurzen Mitteilungen ist wenig äussere Gliederung verschmerzbar
-(Schulz von Thun 1975). Hervorhebungen und Unterstreichungen zeigten in der Leseforschung keinen gesicherten Effekt
-(nach Christmann & Groeben 1999). Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine
-Forschungswerte):
+Im Hamburger Modell ist die äussere Gliederung die Hälfte des Verständlichmachers Gliederung/Ordnung:
+Ankündigung des Aufbaus, Absätze, Überschriften, strukturierende Bemerkungen, Hervorhebung wichtiger Stellen.
+Sie soll die innere Ordnung abbilden, und ihr Gewicht wächst mit der Länge (Schulz von Thun 1975; Lutz 2017).
+Auch DIN ISO 24495-1 behandelt Struktur und Überschriften als eigenen Grundsatz (Norm-Thema). Typografische
+Hervorhebung einzelner Wörter zeigte in der Leseforschung keinen gesicherten Effekt (nach Christmann & Groeben 1999);
+Fett taugt deshalb als Wegweiser (Stichwort am Absatzanfang), nicht zum Betonen im Satz.
 
-| Länge | Zwischentitel | Listen | Fettdruck |
+**Grundregel: Sieht ein Leser die Seite an, erkennt er die Teile und findet, was er tun muss.**
+
+Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forschungswerte):
+
+| Länge | Zwischentitel | Listen | Fett |
 |---|---|---|---|
-| bis etwa 250 Wörter | keine | nur für 3 und mehr gleichartige Punkte (Termine, Unterlagen, Schritte) | höchstens eine Frist oder Handlung, die niemand übersehen darf |
+| bis etwa 250 Wörter | keine, ausser Web (unten) | für 3 und mehr gleichartige Punkte (Termine, Unterlagen, Schritte, Regeln) | die eine Frist; oder Stichwörter am Absatzanfang, wenn der Text mehrere gleichrangige Themen hat |
 | 250 bis 600 Wörter | 2 bis 3, wenn der Text aus getrennten Teilen besteht; Blogartikel immer (Abschnitt 2) | wie oben | wie oben |
 | über 600 Wörter | ja, etwa alle 150 bis 300 Wörter | wie oben | wie oben |
 
 - **Verlangt der Auftrag eine Form** (etwa «drei Abschnitte mit Titeln»), gilt der Auftrag vor dieser Tabelle.
-- Web- und Produkttexte sind die Ausnahme: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel,
-  weil Besucher einer Webseite überfliegen (Abschnitt 3).
-- Briefe und E-Mails bekommen keine Zwischentitel, egal wie lang.
+- **Müssen die Leser handeln**, steht jede Handlung sichtbar: als Liste, als eigener Satz am Absatzanfang oder
+  unter einem Stichwort («Was Sie tun: …»). Eine Handlung, die nur in einem Nebensatz steckt, ist versteckt.
+- **Mehrere gleichrangige Themen** (vier Neuerungen, drei Rechte, zwei Varianten): je Thema ein Absatz, der mit
+  einem fetten Stichwort oder einem kurzen Titel beginnt. Das gilt auch in Briefen und Mitteilungen.
+- Web- und Produkttexte: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel, weil Besucher einer
+  Webseite überfliegen (Abschnitt 3).
+- E-Mails an eine Person bekommen keine Zwischentitel; Stichwörter und Listen nach den Regeln oben.
 - Ein Zwischentitel steht nie über einem einzelnen Satz, ausser bei Webtexten. Das ist eine Untergrenze, kein
   Grund, einen Zwischentitel zu setzen.
 - Zwischentitel sind **Aussagen oder Fragen der Leser**, nicht Etiketten im Doppelpunkt-Schema.
@@ -58,7 +68,10 @@ Forschungswerte):
 - **Schluss:** in ein bis drei Sätzen, was die Leser jetzt tun können (der nächste Schritt, ein Kontakt), oder
   der wichtigste Gedanke des Textes, als Aussage ohne Pathos. Was schon im Text steht, wiederholt der Schluss
   nicht. **Kein Abschnitt «Fazit»**, keine Zusammenfassung des eben Gelesenen bei Texten unter etwa 800 Wörtern.
-- **Anrede:** Sie oder Du nach dem Absender, und dann durchgehend.
+- **Anrede:** wie der Auftrag sie vorgibt. Gibt er keine vor: Du für junge Leser (etwa unter 30), für Leser
+  einer Marke, die duzt, und im eigenen Team; sonst Sie. Dann durchgehend.
+- **Titel als Frage:** Der Text beantwortet sie ausdrücklich, im ersten Absatz oder am Schluss, mit einem klaren
+  Satz («Ja, wenn …», «Für die meisten nicht, denn …»).
 
 ## 3. Web- und Produkttexte
 
@@ -67,14 +80,14 @@ Forschungswerte):
   erledigt», wenn die App nur Quittungen erfasst.
 - **Untertitel:** ein eigener Satz direkt unter dem Titel: für wen, und wie der Nutzen entsteht.
 - **Abschnitte:** je ein Nutzen mit eigenem kurzem Titel, zuerst was die Leser gewinnen, dann die Funktion, die
-  es bewirkt. Jeden Fakt nur einmal nennen; die einzige Ausnahme ist das Angebot (unten). Konkrete Fakten (Preis,
+  es bewirkt. Jeden Fakt und jedes Argument nur einmal nennen, auch den Preis. Konkrete Fakten (Preis,
   Datenstandort, Formate) nüchtern nennen, nicht ausschmücken («in Zürich gespeichert», nicht «sicher in Zürich»,
   wenn über Sicherheit nichts im Material steht).
-- **Angebot und Handlungsaufforderung:** Ein Gratis-Test oder ein tiefer Preis ist ein Argument: früh erwähnen
-  (im Untertitel oder ersten Abschnitt) und bei der Handlungsaufforderung wiederholen. Die Aufforderung ist
+- **Angebot und Handlungsaufforderung:** Preis und Testangebot stehen einmal, am Schluss bei der
+  Handlungsaufforderung, wo die Leser entscheiden. Die Aufforderung ist
   Verb plus Gegenstand: «30 Tage gratis testen», «Demo buchen». Sie ist kein eigener Abschnitt mit Titel, sondern
-  eine Zeile am Schluss, als Schaltfläche markiert: `[30 Tage gratis testen]`. Was danach passiert (z. B. Preis
-  nach dem Test), steht in einem Satz dabei.
+  ein kurzer Schluss: ein Satz, der sagt, was die Leser beim Klick bekommen (aus dem Material), dann die
+  Schaltfläche `[30 Tage gratis testen]`, dann, was danach gilt (z. B. Preis nach dem Test).
 - **Für Fachleser** (Anwälte, Ärzte, Ingenieure): deren Fachsprache benutzen, nichts aus ihrem Fach erklären;
   Werbesprache wirkt bei ihnen besonders schlecht. Genauigkeit überzeugt mehr als Begeisterung.
 - **Keine** Superlative, «revolutionär», «nahtlos», «Schluss mit …», keine Ausrufezeichen-Häufung.
@@ -85,8 +98,8 @@ Forschungswerte):
   bitte bis Freitag bestätigen».
 - **Erster Absatz:** das Anliegen. Verlangt die E-Mail etwas, gehört das in den ersten Absatz oder spätestens
   ans Ende, dort konkret: wer, was, bis wann.
-- **Kurze Absätze, keine Zwischentitel.** Liste nur, wenn mehrere gleichartige Punkte sonst einen schwer lesbaren
-  Satz ergäben (etwa fünf Unterlagen), und nie als Wiederholung des Textes.
+- **Kurze Absätze, keine Zwischentitel.** Drei und mehr gleichartige Punkte (Regeln, Termine, Unterlagen) als
+  Liste; nie als Wiederholung des Textes.
 - **Schlechte Nachrichten:** zuerst der Sachverhalt, dann kurz der Grund, dann die Lösung oder der Vorschlag.
   Ein «leider» oder eine Entschuldigung genügt; keine Rechtfertigungsschleifen.
 - **Keine Leerformeln:** «Ich hoffe, es geht Ihnen gut», «Ich möchte Ihnen kurz erklären …», «Bei Fragen stehe
@@ -101,6 +114,8 @@ Zum Beispiel Behörden, Vermieter, Vereine, Versicherungen an alle Kunden.
 - **Zuerst, was sich für die Leser ändert** oder was sie tun müssen, dann der Grund, dann die Rechtsgrundlage.
   Beschlüsse und Paragrafen gehören nach hinten, nicht in den ersten Satz.
 - **Beträge, Fristen und Termine** in eigene Sätze oder eine kurze Liste, nie in einen Nebensatz.
+- **Mehrere Themen** (etwa Datenarten, Zweck, Weitergabe, Rechte): je Thema ein kurzer Titel oder ein fettes
+  Stichwort, gern als Frage der Leser («Wer bekommt meine Daten?»).
 - **Was gleich bleibt**, kurz sagen, wenn Leser sonst unsicher wären.
 - **Leser mit Deutsch als Zweitsprache** mitdenken: kurze Sätze, geläufige Wörter, Fachwörter erklärt. Das ist
   Einfache Sprache, nicht Leichte Sprache (`einfache-sprache.md`).
@@ -111,7 +126,9 @@ Zum Beispiel Behörden, Vermieter, Vereine, Versicherungen an alle Kunden.
 - Leser fragen: Was ändert sich? Ab wann? Was muss ich tun? Bis wann? Wen frage ich? Genau diese Fragen
   beantworten, in dieser Reihenfolge, wenn das Material sie hergibt.
 - Begründungen kurz und ehrlich; keine Werbesprache gegenüber Kollegen («Kleine Schritte, grosse Wirkung»).
-- Mehrere Neuerungen: je ein kurzer Absatz oder eine Liste; Termine mit Datum und Uhrzeit.
+- Mehrere Neuerungen: je Neuerung ein Absatz, der mit einem fetten Stichwort beginnt, oder eine nummerierte
+  Liste. In jedem steht, was sich ändert und, wenn die Leser etwas tun müssen, was sie tun. Termine mit Datum und
+  Uhrzeit.
 
 ## 7. Anleitung
 

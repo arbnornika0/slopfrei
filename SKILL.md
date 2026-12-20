@@ -63,11 +63,10 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
    Leser:            wer, Vorwissen, was sie danach tun sollen
    Kern:             ein Satz; steht im ersten Absatz
    Teile:            1. … (Fakten: …)  2. … (Fakten: …)  3. …  Reihenfolge, wie die Leser sie brauchen.
-                     Jeder Fakt steht bei genau einem Teil. Ausnahmen: Titel oder Betreff; bei Webtexten
-                     das Angebot an der Handlungsaufforderung.
+                     Jeder Fakt steht bei genau einem Teil. Ausnahme: Titel oder Betreff.
    Fachwörter:       jedes Fach- und Amtswort, das diese Leser nicht sicher kennen, mit Erklärung in einem Halbsatz
-   Zwischentitel:    Anzahl nach Länge und Textsorte (textsorten.md, Abschnitt 1), oder «keine», mit Grund
-   Liste:            wofür, oder «keine»; nie als Wiederholung des Textes
+   Form:             Zwischentitel, Stichwörter, Listen nach Länge und Textsorte (textsorten.md, Abschnitt 1);
+                     müssen die Leser handeln: wo jede Handlung sichtbar steht; Listen nie als Wiederholung
    Hervorheben:      je Text höchstens eine Frist, ein Betrag oder eine Handlung, die niemand übersehen darf: in
                      einem eigenen Satz, früh oder direkt bei der Handlung; fett nur nach textsorten.md, Abschnitt 1
    Beispiel:         welches, aus der Welt dieser Leser (Pflicht nach Schritt 3, Anregende Zusätze)
@@ -95,8 +94,11 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 - Ein Absatz, ein Gedanke. Der erste Satz eines Absatzes sagt, worum es darin geht.
 - Zusammenhänge benennen, wo es sie gibt: «weil», «deshalb», «aber», «zum Beispiel». Keine Füllübergänge
   («Darüber hinaus», «Zudem»).
-- Wichtiges durch seine Stellung hervorheben (am Anfang, als eigener kurzer Satz). Fettdruck höchstens für die
-  eine Frist oder Handlung nach `referenz/textsorten.md`, Abschnitt 1.
+- **Äussere Gliederung zeigt die innere:** Absätze, Zwischentitel, Listen und Stichwörter machen die Teile auf
+  einen Blick sichtbar. Wer die Seite überfliegt, erkennt die Teile und findet jede Handlung, die er ausführen muss.
+  Wie viel davon je Länge und Textsorte: `referenz/textsorten.md`, Abschnitt 1.
+- Wichtiges durch seine Stellung hervorheben (am Anfang, als eigener kurzer Satz). Fett als Wegweiser (Stichwort
+  am Absatzanfang) oder für die eine Frist, nie zum Betonen mitten im Satz.
 
 ### Kürze/Prägnanz: Ziel `+` bis `0`, nicht maximal
 
@@ -177,7 +179,11 @@ nur den Text. Die Hinweise entfallen dann; `[offen: …]` bleibt im Text stehen.
 - Die äussere Form richtet sich nach Länge und Textsorte, nicht nach der Vorlage: Fehlen einem Blogartikel von
   300 Wörtern die Zwischentitel, ergänzt du zwei; hat eine kurze Mitteilung sechs, streichst du sie. Den
   Schreibplan (Schritt 2) füllst du auch beim Überarbeiten aus.
-- Ist die Vorlage schon gut, ändere wenig und sag das.
+- Eine Überarbeitung ordnet um, nicht nur Wörter: Versteckt die Vorlage Handlungen oder Themen im Fliesstext,
+  machst du sie sichtbar (textsorten.md, Abschnitt 1). Floskeln der Vorlage (Schnellprüfung in ki-muster.md)
+  streichst du alle.
+- Ist die Vorlage schon gut (keine Funde in der Schnellprüfung, Teile und Handlungen sichtbar, passende Form),
+  ändere wenig und sag das.
 - Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
   ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt, ausser die Leser sind selbst Juristen. Weise auf
   Stellen hin, die eine juristische Prüfung brauchen.
@@ -208,7 +214,8 @@ Stimme: `referenz/stimme.md`. Bei Konflikt gewinnt die Verständlichkeit, ausser
 
 | Fehler | Warum falsch | Richtig |
 |---|---|---|
-| Jeder Abschnitt bekommt einen Zwischentitel, dazu Listen und Fettdruck | äussere Form ohne innere Ordnung; Hervorhebungen zeigen keinen gesicherten Effekt | Absätze mit klarem ersten Satz; Zwischentitel nach Länge (`textsorten.md`) |
+| Jeder Absatz bekommt einen Zwischentitel, Fett mitten im Satz, Listen statt Begründungen | äussere Form ohne innere Ordnung | Titel, Listen und Stichwörter nur dort, wo sie Teile oder Handlungen zeigen (`textsorten.md`) |
+| Fliesstext ohne sichtbare Teile, obwohl die Leser mehrere Dinge tun oder finden müssen | Gliederung ist zur Hälfte äussere Übersichtlichkeit (Hamburger Modell) | je Thema ein Absatz mit Stichwort; Handlungen sichtbar; Listen für gleichartige Punkte |
 | Am Ende steht ein «Fazit» | wiederholt einen kurzen Text, Leerlauf | mit dem nächsten Schritt enden, wenn das Material einen nennt, sonst mit dem wichtigsten Gedanken |
 | Die Notizen werden «angereichert»: Folgen, Zahlen, Kundenfälle kommen dazu, als wären sie Tatsachen | verletzt die Treue, Leser werden falsch informiert | nur das Material; Beispiele erkennbar als Beispiele; Lücken als `[offen: …]` |
 | Ein Slogan verspricht mehr, als das Produkt tut | Treue | Nutzen genau benennen |
