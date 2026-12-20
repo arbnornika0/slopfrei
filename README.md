@@ -111,8 +111,7 @@ Danach genügt eine Bitte auf Deutsch, etwa «Mach diesen Brief verständlicher�
 ## Worauf beruht der Skill?
 
 Inghard Langer, Friedemann Schulz von Thun und Reinhard Tausch liessen ab etwa 1970 in Hamburg Texte von
-Fachleuten einstufen. Daraus gewannen sie die vier Verständlichmacher. Beurteiler stufen jeden für sich ein, von
-`−−` bis `++`.
+Fachleuten einstufen. Daraus gewannen sie die vier Verständlichmacher.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/modell-dunkel.png">

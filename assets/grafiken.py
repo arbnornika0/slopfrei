@@ -108,7 +108,7 @@ def modell(c):
     return seite(c, 1280, 700, f"""
 <div style="padding:60px 72px 0">
   <h1>Die vier Verständlichmacher</h1>
-  <div class="unter m">Jede Dimension wird für sich auf einer Skala von −− bis ++ beurteilt. Markiert ist das Ziel.</div>
+  <div class="unter m">Beurteiler stufen jeden für sich ein, von −− bis ++. Markiert ist das Ziel.</div>
 </div>
 <svg width="1136" height="470" style="position:absolute;left:72px;top:170px;overflow:visible">{''.join(t)}</svg>
 <div class="fuss m">Langer, Schulz von Thun &amp; Tausch (1974); Optimalprofil nach Schulz von Thun (1975)</div>""")
