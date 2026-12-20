@@ -1,0 +1,11 @@
+{
+  "name": "verstaendlich-schreiben",
+  "owner": { "name": "arbnornika0" },
+  "plugins": [
+    {
+      "name": "verstaendlich-schreiben",
+      "source": "./",
+      "description": "Deutsche Texte schreiben, überarbeiten und beurteilen nach dem Hamburger Verständlichkeitsmodell."
+    }
+  ]
+}

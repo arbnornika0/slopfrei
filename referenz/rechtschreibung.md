@@ -19,7 +19,7 @@ Schweizerhochdeutsch (2018), DIN 5008 (nach Sekundärquellen).
 | Datum im Fliesstext | Monat ausgeschrieben, keine führende Null | am 2. September 2027 · kurz: 2.9.2027 |
 | Uhrzeit | Punkt | um 14.30 Uhr |
 | «E-Mail» | das E-Mail (Schweiz), die E-Mail (Ausland) | |
-| Helvetismen | für Leser in der Schweiz verwenden; sie sind Standardsprache, kein Dialekt (Schreibweisungen; Duden Schweizerhochdeutsch). Für ein gemischtes Publikum die gemeindeutsche Variante, wo es eine gibt | parkieren, Spital, innert, allfällig, Traktandum, Velo |
+| Helvetismen | für Leser in der Schweiz verwenden; sie sind Standardsprache, kein Dialekt (Schreibweisungen; Duden Schweizerhochdeutsch). Für ein gemischtes Publikum die gemeindeutsche Variante, wo es eine gibt (eigene Setzung) | parkieren, Spital, innert, Ferien, Traktandum, Lastwagen |
 
 ## E-Mail und Brief in der Schweiz
 
@@ -28,9 +28,9 @@ Schweizerhochdeutsch (2018), DIN 5008 (nach Sekundärquellen).
 | Neutrale Anrede | «Guten Tag Frau Meier» |
 | Förmliche Anrede | «Sehr geehrte Frau Meier» (wirkt in jungen Firmen eher altmodisch) |
 | Komma nach der Anrede | in der Deutschschweiz üblicherweise keines; der Text beginnt gross. Nur durch Lehrmaterial und Ratgeber belegt, daher Konvention, keine Regel |
-| Gruss | «Freundliche Grüsse», ohne Komma («Mit freundlichen Grüssen» wirkt eher veraltet) |
+| Gruss | «Freundliche Grüsse» («Mit freundlichen Grüssen» wirkt eher veraltet; SRF-Sprachexpertin in der «Südostschweiz», 2026). Kein Komma danach: Konvention, für die Schweiz nicht an einer Quelle geprüft |
 | Regional | «Grüezi Frau Meier» nur bei Schweizer Empfängern und lockerem Ton |
-| Betreff | kurz, sagt worum es geht, ohne Punkt, ohne das Wort «Betreff» in E-Mails |
+| Betreff | kurz und klar, sagt worum es geht (Bundeskanzlei, Merkblatt «Behördenbriefe»); ohne Punkt und ohne das Wort «Betreff» (DIN 5008 für Briefe, nach Sekundärquellen, hier übertragen) |
 
 ## Deutschland
 
@@ -38,8 +38,8 @@ Schweizerhochdeutsch (2018), DIN 5008 (nach Sekundärquellen).
 |---|---|
 | ß | nach langem Vokal und Diphthong: Straße, Grüße, groß |
 | Anführungszeichen | „…“ und ‚…‘ (Variante: »…« und ›…‹) |
-| Zahlen | Tausenderpunkt, Dezimalkomma: 12.500 · 6,50 € |
-| Anrede | «Guten Tag, Frau Meier,» mit Komma, danach klein weiter (Duden) |
+| Zahlen | Tausenderpunkt, Dezimalkomma: 12.500 · 6,50 |
+| Anrede | «Guten Tag, Frau Meier,» mit Komma, danach klein weiter (Duden zur Anrede in Brief und E-Mail) |
 | Gruss | «Freundliche Grüße» oder «Mit freundlichen Grüßen», ohne Komma |
 | «E-Mail» | die E-Mail |
 
@@ -47,9 +47,11 @@ Schweizerhochdeutsch (2018), DIN 5008 (nach Sekundärquellen).
 
 Für Österreich hat dieses Projekt keine eigene Quelle geprüft (Österreichisches Wörterbuch, ÖNORM A 1080). Der Skill
 schreibt daher **wie für Deutschland** (ß, „…“) und sagt das, wenn die Variante wichtig ist. Austriazismen
-(z. B. «Jänner», «heuer») nur, wenn der Nutzer sie verwendet.
+nur, wenn der Nutzer sie verwendet.
 
 ## Für alle Varianten
+
+Typografische Konventionen, eigene Setzungen dieses Skills (ausser den Anführungszeichen nicht an einer Quelle geprüft):
 
 - Typografische Anführungszeichen, keine geraden ("…").
 - Satzschreibung in Titeln: «Was ein Chatbot wirklich kann», nicht «Was Ein Chatbot Wirklich Kann».

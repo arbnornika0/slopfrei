@@ -35,10 +35,10 @@ Vorstufe «Leser und Zweck klären», «hilfreich» in der Prüfung am Schluss (
 
 | Regel | Verständlichmacher | Belegstärke |
 |---|---|---|
-| Wörter wählen, die **diese Leser** kennen. Fachwörter vermeiden oder beim ersten Gebrauch erklären, z. B. in Klammern oder einem Nebensatz | Einfachheit | Befund: weniger Fachbegriffe und Fremdwörter verbesserten das Ergebnis im Lückentest signifikant (Universität Hohenheim 2010, 379 Teilnehmende; Institutsbericht ohne Peer-Review). Leitfaden (Tipps 9 bis 12). Norm-Thema (DIN 8581-1, 7.1.2; ISO 5.3.2) |
+| Wörter wählen, die **diese Leser** kennen. Fachwörter vermeiden oder beim ersten Gebrauch erklären, z. B. in Klammern oder einem Nebensatz | Einfachheit | Befund: weniger Fachbegriffe und Fremdwörter verbesserten das Ergebnis im Lückentest signifikant (Universität Hohenheim 2010, Studie zur «Apotheken Umschau», 379 Teilnehmende; Institutsbericht ohne Peer-Review). Leitfaden (Tipps 9 bis 12). Norm-Thema (DIN 8581-1, 7.1.2; ISO 5.3.2) |
 | **Für dieselbe Sache immer dasselbe Wort.** Kein Synonymwechsel aus Stilgründen | Einfachheit, Gliederung | Leitfaden (Botschaftsleitfaden). Norm-Thema (DIN 8581-1, 7.1.1) |
 | **Konkrete** statt abstrakte Wörter | Einfachheit | Befund: Konkretheitseffekt gut belegt (nach Christmann & Groeben 1999) |
-| **Verben statt Substantivierungen:** «prüfen» statt «die Prüfung vornehmen»; Funktionsverbgefüge auflösen («in Kenntnis setzen» → «mitteilen») | Einfachheit | Leitfaden (Tipp 15; Merkblatt «Behördenbriefe»). Norm-Thema (DIN 8581-1, 7.3, 7.4). Befund nur schwach: Auflösen brachte einen leichten, nicht signifikanten Vorteil (Zenke 2009). Kein Dogma: Fachleser sind Nominalstil oft gewohnt (Göpferich 2009; Lutz 2017) |
+| **Verben statt Substantivierungen:** «prüfen» statt «die Prüfung vornehmen»; Funktionsverbgefüge auflösen («in Kenntnis setzen» → «mitteilen») | Einfachheit | Leitfaden (Tipp 15; Merkblatt «Behördenbriefe»). Norm-Thema (DIN 8581-1, 7.3, 7.4). Befund nur schwach: Auflösen brachte einen leichten, nicht signifikanten Vorteil (Zenke 2009). Kein Dogma: Umformen nur, wo es den Text für die Zielgruppe lesbarer macht (Göpferich 2009); Passiv und Nominalstil sind nicht in allen Fällen schwerer verständlich (Lutz 2017) |
 | Fremdwörter und Anglizismen zurückhaltend | Einfachheit | Leitfaden (Tipp 12) |
 | **Zahlen nur so genau wie nötig** («rund 7000 Franken» statt «7'258.00 Franken», wenn die Genauigkeit nichts bringt) | Einfachheit, Kürze | Leitfaden (Botschaftsleitfaden). Norm-Thema (DIN 8581-1, 7.9) |
 | Abkürzungen beim ersten Mal ausschreiben | Einfachheit | Norm-Thema (DIN 8581-1, 7.7) |
@@ -48,10 +48,10 @@ Vorstufe «Leser und Zweck klären», «hilfreich» in der Prüfung am Schluss (
 | Regel | Verständlichmacher | Belegstärke |
 |---|---|---|
 | **Ein Gedanke pro Satz.** Komplexes Satz für Satz entflechten; keine Bandwurmsätze | Einfachheit | Leitfaden (Merkblatt «Behördenbriefe»; Tipp 14). Befund: Schachtelsätze, eingebettete Relativsätze und überlange Sätze erschweren die Verarbeitung (nach Christmann & Groeben 1999). Norm-Thema (DIN 8581-1, 6.1, 6.2) |
-| **Satzlänge als Warnlampe, nicht als Grenzwert.** Zur Orientierung: Der Spiegel und die Süddeutsche Zeitung lagen 2009 im Mittel bei rund 15 Wörtern je Satz (Hohenheim 2009). Sätze über 25 Wörter einzeln prüfen: Trägt der Inhalt die Länge? | Einfachheit | Ableitung. **Keine** belegte Höchstzahl: Die oft zitierten Werte (z. B. «höchstens 25, empfohlen 15» für DIN 8581-1, «neun Wörter» der dpa) sind in diesem Projekt nicht an der Quelle geprüft |
-| **Verbteile nahe zusammen:** nicht zu viel Text zwischen Hilfsverb und Vollverb oder zwischen Verb und Verbzusatz | Einfachheit | Ratgeber (Reiners, Schneider, nach Thurmair). Befund schwach: Im Alltag ist die Satzklammer unauffällig (Thurmair). Norm-Thema (DIN 8581-1, 6.4) |
+| **Satzlänge als Warnlampe, nicht als Grenzwert.** Zur Orientierung: Der Spiegel und die Süddeutsche Zeitung lagen 2009 im Mittel bei rund 15 Wörtern je Satz (Universität Hohenheim, Studie zur Bundestagswahl 2009). Sätze über 25 Wörter einzeln prüfen: Trägt der Inhalt die Länge? | Einfachheit | Ableitung; die Schwelle 25 ist gesetzt, nicht aus einer geprüften Quelle. **Keine** belegte Höchstzahl: Die oft zitierten Werte (z. B. «höchstens 25, empfohlen 15» für DIN 8581-1, «neun Wörter» der dpa) sind in diesem Projekt nicht an der Quelle geprüft |
+| **Verbteile nahe zusammen:** nicht zu viel Text zwischen Hilfsverb und Vollverb oder zwischen Verb und Verbzusatz | Einfachheit | Ratgeberregel (bei Thurmair Reiners und Schneider zugeschrieben; Originale nicht eingesehen, unbestätigt). Befund schwach: Im Alltag ist die Satzklammer unauffällig (Thurmair). Norm-Thema (DIN 8581-1, 6.4) |
 | **Aktiv als Normalfall.** Passiv, wenn der Handelnde unbekannt oder unwichtig ist | Einfachheit | Ratgeber; Befundlage gemischt. Norm-Thema (DIN 8581-1, 6.12). Kein Verbot |
-| **Verneinung gezielt:** keine doppelte Verneinung, keine Verneinung ohne Anlass («nicht unwichtig» → «wichtig»), Anweisungen positiv formulieren («Bewahren Sie … auf» statt «Werfen Sie … nicht weg») | Einfachheit | Befund gemischt: Verneinte Sätze brauchen im Mittel länger, passende Verneinung kostet aber keinen Zusatzaufwand (Kaup u. a. 2006; Nieuwland & Kuperberg 2008). Norm-Thema (DIN 8581-1, 6.8) |
+| **Verneinung gezielt:** keine doppelte Verneinung, keine Verneinung ohne Anlass («nicht unwichtig» → «wichtig»), Anweisungen positiv formulieren («Bewahren Sie … auf» statt «Werfen Sie … nicht weg») | Einfachheit | Befund gemischt: Verneinte Sätze brauchen im Mittel länger, passende Verneinung kostet aber keinen Zusatzaufwand (englischsprachige Verarbeitungsforschung: Kaup u. a. 2006, nur Sekundär; Nieuwland & Kuperberg 2008). Norm-Thema (DIN 8581-1, 6.8) |
 | Keine langen Attributketten und Genitivketten («die Prüfung der Unterlagen der Antragsteller der Gemeinde») | Einfachheit | Norm-Thema (DIN 8581-1, 6.6, 6.7). Leitfaden (Substantivketten vermeiden) |
 | Bezüge eindeutig: Pronomen nur, wo klar ist, worauf sie zeigen | Einfachheit, Gliederung | Norm-Thema (DIN 8581-1, 6.3). Befund: lokale Kohärenz (Kintsch & van Dijk 1978) |
 
@@ -71,8 +71,9 @@ Vorstufe «Leser und Zweck klären», «hilfreich» in der Prüfung am Schluss (
 ## Lesbarkeitsformeln
 
 Das Skript `skripte/messung.py` berechnet Hinweise: Satzlängen, Anteil langer Wörter, 1. und 4. Wiener
-Sachtextformel (Bamberger & Vanecek 1984), Flesch nach Amstad (1978) und LIX (Björnsson 1968). Die Formeln sind
-in drei unabhängigen Sekundärquellen übereinstimmend belegt; die Primärwerke sind nicht eingesehen.
+Sachtextformel (Bamberger & Vanecek 1984), Flesch nach Amstad (1978) und LIX (Björnsson 1968). Die Koeffizienten
+stimmen in den Sekundärquellen überein: WSTF1 und Flesch-Amstad in je drei unabhängigen Quellen, WSTF4 in zwei, LIX
+in vier nicht unabhängigen. Die Primärwerke und die Originalskalen sind nicht eingesehen.
 
 **Grenzen:** Die Formeln messen nur Wort- und Satzlänge. Ein Fachwort, das die Leser kennen, erhöht den Wert
 trotzdem; Ordnung, Zusammenhang und Beispiele gehen gar nicht ein. Schon die Autoren des Hamburger Modells schrieben,

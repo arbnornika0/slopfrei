@@ -4,6 +4,9 @@ Lies vor dem Schreiben den Abschnitt deiner Textsorte. Gattungen haben Konventio
 Leser Aufmerksamkeit. Was in einer Gattung verständlich ist, kann in einer anderen falsch wirken: Absagen auf
 Bewerbungen werden zum Beispiel nicht verständlicher, wenn man sie kürzt (Göpferich 2009).
 
+Regeln mit Quellenangabe sind belegt. Regeln ohne Quellenangabe sind **eigene Setzungen** dieses Skills: Praxis
+und Ableitung aus dem Hamburger Modell, keine Forschungsbefunde.
+
 ## Inhalt
 
 1. Äussere Gliederung nach Länge (gilt für alle)
@@ -43,8 +46,10 @@ Forschungswerte):
   ist ein guter Einstieg.
 - **Hauptteil:** ein Gedanke pro Absatz; Zusammenhänge zwischen den Absätzen ausdrücklich machen. Fachwörter
   beim ersten Auftreten erklären, wenn die Leser sie nicht kennen.
+- **Gliederung:** Blogartikel ab etwa 250 Wörtern bestehen meist aus klar getrennten Teilen und bekommen dann
+  zwei bis drei Zwischentitel (Abschnitt 1). Reiner Fliesstext passt zu Kommentar und Erzählung.
 - **Schluss:** in ein bis drei Sätzen, was die Leser jetzt tun können (der nächste Schritt, eine Frist, ein
-  Kontakt). **Kein Abschnitt «Fazit»**, keine Zusammenfassung des eben Gelesenen bei Texten unter etwa 800 Wörtern.
+  Kontakt), oder der wichtigste Gedanke des Textes, als Aussage ohne Pathos. **Kein Abschnitt «Fazit»**, keine Zusammenfassung des eben Gelesenen bei Texten unter etwa 800 Wörtern.
 - **Anrede:** Sie oder Du nach dem Absender, und dann durchgehend.
 
 ## 3. Web- und Produkttexte

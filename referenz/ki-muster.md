@@ -8,7 +8,8 @@ von einer KI stammt; viele kommen auch in menschlichen Texten vor (Wikipedia «S
 «Anzeichen für KI-generierte Inhalte»). Einzelne Vorkommen sind kein Problem. Es zählt die **Häufung**.
 
 **Belegstufen:** S1 empirische Studie · S2 Beobachtungssammlung (Wikipedia en/de) · S3 Auswertung ohne
-Peer-Review · S4 Praxisbeobachtung (andere Skills, Grundlinie dieses Projekts). Quellen in `QUELLEN.md`.
+Peer-Review · S4 Praxisbeobachtung (andere Skills und Ratgeber; «Grundlinie» heisst: in den Testtexten dieses Projekts ohne
+Skill beobachtet, eine eigene Setzung, kein Forschungsbeleg). Quellen in `QUELLEN.md`.
 
 **Verständlichmacher:** E Einfachheit · G Gliederung/Ordnung · K Kürze/Prägnanz · A Anregende Zusätze ·
 L Leserbezug · T Treue zum Material
@@ -18,7 +19,7 @@ L Leserbezug · T Treue zum Material
 Vor der Abgabe jeden Text darauf durchsehen:
 
 1. **Floskel-Einstieg** statt Sache: «In der heutigen Zeit …», «Immer mehr Firmen …», «Doch was steckt dahinter?»;
-   dazu Ankündigungen wie «Dieser Artikel zeigt, …»
+   dazu jeder Satz über den Text selbst: «Dieser Artikel zeigt/erklärt …», «Im Folgenden …», «Hier erfahren Sie …»
 2. **Rhetorische Frage oder Doppelpunkt-Teaser** als Auftakt: «Das Ergebnis? …», «Die Lösung: …»
 3. **Zwischentitel-Flut, Listen, Fettdruck** in Texten, die das nicht tragen; Titel im Schema «Was er kann: …»
 4. **«Fazit»** oder «Zusammenfassend lässt sich sagen» am Ende eines kurzen Textes
@@ -39,9 +40,9 @@ Vor der Abgabe jeden Text darauf durchsehen:
 |---|---|---|---|---|
 | Einleitungsfloskel | «In der heutigen Zeit», «Es ist wichtig zu beachten, dass», «Immer mehr …» | Mit der Sache beginnen: was der Leser wissen oder tun soll | K, L | S4 (humanizer-german) |
 | Rhetorischer Auftakt, Doppelpunkt-Teaser | «Doch was kann ein solcher Bot tatsächlich?», «Das Ergebnis? …», «Die Wahrheit: …» | Die Antwort direkt sagen. Eine Frage nur, wenn die Leser sie wirklich haben und der Text sie sofort beantwortet | A (Leerlauf), K | S4 (blader/humanizer; stop-slop) |
-| Ankündigung des Selbstverständlichen | «In diesem Beitrag erfahren Sie …», «Dieser Artikel zeigt, worum es geht und wie Sie vorgehen», «Ich möchte Ihnen erklären, wie es dazu kommt» | Weglassen. Den Aufbau nur in Texten über etwa 1000 Wörter in einem Satz ankündigen | K | S4 (Grundlinie, Testrunde 1) |
+| Ankündigung des Selbstverständlichen (Sätze über den Text selbst) | «In diesem Beitrag erfahren Sie …», «Dieser Artikel zeigt/erklärt, …», «Im Folgenden …», «Ich möchte Ihnen erklären, wie es dazu kommt» | Weglassen. Den Aufbau nur in Texten über etwa 1000 Wörter in einem Satz ankündigen | K | S4 (Grundlinie, Testrunde 1) |
 | Zusammenfassungsformel | «Fazit:», «Zusammenfassend lässt sich sagen», «Insgesamt» | Bei kurzen Texten weglassen. Bei langen: Das Wichtigste in einem Satz nochmals sagen, ohne Formel | K, G | S2 (de.wikipedia) |
-| Schlussformel mit Pathos | «… wo sie wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft sieht vielversprechend aus» | Mit dem enden, was der Leser als Nächstes tun kann oder wissen muss | K, A | S2 (en.wikipedia); S4 (Grundlinie) |
+| Schlussformel mit Pathos | «… wo sie wirklich zählt», «Kleine Schritte, grosse Wirkung», «Die Zukunft sieht vielversprechend aus» | Mit dem enden, was der Leser als Nächstes tun kann oder wissen muss | K, A | S2 (en.wikipedia); S4 (humanizer-german; Grundlinie) |
 | «Herausforderungen»-Schema | «Trotz … steht X vor Herausforderungen», dann hoffnungsvoller Ausblick | Die konkrete Schwierigkeit benennen und was daraus folgt | G, K | S2 (en/de.wikipedia) |
 | Chatbot-Reste | «Natürlich!», «Gerne!», «Ich hoffe, das hilft», «Tolle Frage!» | Ersatzlos streichen | L | S2 (de.wikipedia) |
 
@@ -49,13 +50,13 @@ Vor der Abgabe jeden Text darauf durchsehen:
 
 | Muster | Beispiele | Stattdessen | Verstoss | Beleg |
 |---|---|---|---|---|
-| Bedeutungsüberhöhung | «spielt eine zentrale Rolle», «ist von grosser Bedeutung», «Wendepunkt», «Meilenstein» | Sagen, *was* die Sache bewirkt, mit Beispiel oder Zahl | K, A | S2 (de.wikipedia); S4 |
+| Bedeutungsüberhöhung | «spielt eine zentrale Rolle», «ist von grosser Bedeutung», «Wendepunkt» | Sagen, *was* die Sache bewirkt, mit Beispiel oder Zahl | K, A | S2 (de.wikipedia); S4 |
 | Bewertende Allerweltswörter | «zentral», «entscheidend», «wertvoll», «gezielt», «grundlegend», «Herausforderungen», «Fokus», «Einblicke», «insbesondere» | Streichen oder durch das Konkrete ersetzen, das gemeint ist | K, E | S3 (korrektur.de, deutsche Abstracts; nur Korrelation) |
 | Modische Abstrakta | «facettenreich», «vielschichtig», «essenziell», «nahtlos», «robust», «Synergie», «eine Vielzahl von» | Geläufiges, genaues Wort; oft «viele» oder gar nichts | E, K | S4 (humanizer-german) |
 | Werbesprache | «atemberaubend», «besticht durch», «im Herzen von», «Schluss mit …», «Erledigt.» | Den Nutzen nüchtern und genau beschreiben; nichts versprechen, was das Produkt nicht tut | A, K, T | S2 (de.wikipedia); S4 (Grundlinie) |
 | Verstärker und Füllwörter | «wirklich», «tatsächlich», «und zwar spürbar», «öfter, als man denkt», «ganz einfach» | Streichen. Wenn die Stärke wichtig ist: belegen (Zahl, Beispiel) | K | S4 (Grundlinie) |
 | Synonymkreisel | «Forscher», dann «Wissenschaftler», dann «Experte» für dieselbe Person | Beim gleichen Wort bleiben: Leser vermuten sonst verschiedene Dinge | E | S4 (humanizer-german) |
-| Anglizismen und wörtlich Übersetztes | «macht Sinn», «am Ende des Tages», «einen Unterschied machen», «triggern», «adressieren» (für «ansprechen») | Das deutsche Wort: «ergibt Sinn», «letztlich», «etwas bewirken», «auslösen», «angehen» | E, L | S4 (netresearch; humanizer-german); verwandt S1 (Irrgang u. a. 2024: Fremdwörter) |
+| Anglizismen und wörtlich Übersetztes | «macht Sinn», «am Ende des Tages», «einen Unterschied machen», «triggern», «adressieren» (für «ansprechen») | Das deutsche Wort: «ergibt Sinn», «letztlich», «etwas bewirken», «auslösen», «angehen» | E, L | S4 (netresearch; humanizer-german; Beispiele teils eigene); verwandt S1 (Irrgang u. a. 2024: Fremdwörter) |
 
 ### Satzbau
 
@@ -73,7 +74,7 @@ Vor der Abgabe jeden Text darauf durchsehen:
 
 | Muster | Beispiele | Stattdessen | Verstoss | Beleg |
 |---|---|---|---|---|
-| Listen-Look | Zwischentitel alle 80 Wörter, Aufzählungen mit fetten Anfängen, Emojis | Fliesstext mit klaren Absätzen; Liste nur für gleichartige Dinge oder Schritte (`textsorten.md`) | G (äussere statt innere Ordnung) | S2 (en/de.wikipedia); Leseforschung: kein gesicherter Effekt von Hervorhebungen (Christmann & Groeben 1999) |
+| Listen-Look | Zwischentitel über fast jedem Absatz, Aufzählungen mit fetten Anfängen, Emojis | Fliesstext mit klaren Absätzen; Liste nur für gleichartige Dinge oder Schritte (`textsorten.md`) | G (äussere statt innere Ordnung) | S2 (en/de.wikipedia); Leseforschung: kein gesicherter Effekt von Hervorhebungen (Christmann & Groeben 1999) |
 | Doppelpunkt-Zwischentitel | «Was er kann: Fragen beantworten», «Der Datenschutz: nicht nebenbei erledigen» | Titel als Aussage oder Frage der Leser: «Der Bot beantwortet Fragen aus Ihren Unterlagen» | G, A | S4 (Grundlinie) |
 | Gedankenstrich-Häufung | in jedem Absatz ein «–» | Punkt, Komma oder Klammer. Gedankenstrich nur, wo eine echte Pause oder ein Einschub gemeint ist | – | S2 (de.wikipedia, nur zusammen mit anderen Zeichen) |
 | Falsche Typografie | "gerade Anführungszeichen" in Schweizer Texten, Title Case in Titeln | «Guillemets» (CH), Satzschreibung in Titeln (`rechtschreibung.md`) | – | S2 (en.wikipedia) |
@@ -92,7 +93,8 @@ Vor der Abgabe jeden Text darauf durchsehen:
 
 - **Tricks gegen Detektoren** (unsichtbare Zeichen, ähnlich aussehende Buchstaben, absichtliche Fehler, künstlich
   gehobener Wortschatz). Sie verschlechtern den Text, ihre Wirkung hängt vom Detektor ab, und trainierte Detektoren
-  lernen sie (Dugan u. a. 2024, RAID; Emi & Spero 2024). Künstlich gehobener Wortschatz verletzt zudem die Einfachheit.
+  lernen sie: Pangram trainiert ausdrücklich gegen Umschreib-Werkzeuge (Masrour u. a. 2025, DAMAGE, nur Abstract), und
+  gegen Angriffe trainierte Detektoren erwiesen sich als robuster (Dugan u. a. 2024, RAID). Künstlich gehobener Wortschatz verletzt zudem die Einfachheit.
 - **Eine Satzlängen-Vorschrift für «Burstiness».** Dass KI-Texte gleichförmige Satzlängen haben, ist nur teilweise
   belegt (Reinhart u. a. 2025: Hauptmerkmal ist Dichte, nicht Gleichförmigkeit; Coh-Metrix für Deutsch: kürzere
   Sätze). Abwechslung im Satzbau ist eine Folge guten Schreibens für bestimmte Leser, kein Ziel an sich.

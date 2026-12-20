@@ -57,7 +57,7 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 ### Einfachheit: Ziel `++`
 
 - Ein Gedanke pro Satz. Die Hauptsache in den Hauptsatz.
-- Das Verb früh; wenig Text zwischen zusammengehörigen Verbteilen.
+- Wenig Text zwischen zusammengehörigen Verbteilen.
 - Verben statt Substantive auf -ung, -heit, -keit: «Wir prüfen» statt «Die Prüfung erfolgt».
 - Aktiv, wenn jemand handelt. Sag, wer es tut.
 - Wörter, die diese Leser kennen. Fachwörter nur, wenn die Leser sie kennen oder brauchen, dann beim ersten Mal erklären.
@@ -79,17 +79,17 @@ Fachleser brauchen weniger Erklärung, nicht weniger Klarheit. Erkläre niemande
 - Behalten: Wiederholung mit Zweck. In langen Texten darf das Wichtigste am Ende nochmals stehen; Unvertrautes
   darf ein zweites Beispiel bekommen.
 - Kein Telegrammstil: Artikel, Verben und Verbindungswörter bleiben stehen.
-- Verständlicher heisst nicht immer kürzer: In den Hamburger Studien wurden rund 40 % der verbesserten Texte
-  kürzer, die übrigen länger.
+- Verständlicher heisst nicht immer kürzer: Nach Schulz von Thun (1975) führte die Verbesserung in etwa 40 % der
+  Fälle zu einer Kürzung, sonst zu einem längeren Text.
 
 ### Anregende Zusätze: Ziel `+` bis `0`, nicht maximal
 
 - Anregung trägt den Inhalt: ein konkretes Beispiel aus dem Alltag der Leser, ein treffender Vergleich, die
   direkte Anrede, eine Frage, die die Leser wirklich haben und die der Text sofort beantwortet.
 - **Jeder Text über etwa 150 Wörter bekommt mindestens ein konkretes Beispiel**, das den Kern anschaulich macht:
-  eine typische Frage der Leser, eine Situation aus ihrem Alltag, ein Vergleich. Solche Beispiele darfst du
-  bilden, wenn sie erkennbar Beispiele sind und nichts Neues über die Sache behaupten («Eine Kundin fragt um
-  22 Uhr, ob ihr Paket unterwegs ist»).
+  eine typische Frage der Leser in ihren eigenen Worten, eine Situation aus ihrem Alltag, ein Vergleich mit
+  etwas, das sie kennen. Bilde das Beispiel aus der Welt **dieser** Leser und dieses Themas. Solche Beispiele
+  darfst du bilden, wenn sie erkennbar Beispiele sind und nichts Neues über die Sache behaupten.
 - Blog, Ratgeber und Web: Ziel `+`. E-Mail, Brief und Rechtstext: `0` genügt; dort regt die direkte, freundliche
   Anrede an.
 - Sparsam: lieber ein starkes Beispiel als drei Effekte.
@@ -99,11 +99,14 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
 
 ## 4. Prüfen vor der Abgabe
 
-1. **Treue:** Jede Tatsache, Zahl, Frist, Folge und jedes Versprechen findet sich im Material. Titel und
-   Werbezeilen versprechen nicht mehr, als das Material hergibt. Fehlt etwas Wichtiges, schreibe
-   `[offen: …]` an die Stelle, statt es zu erfinden.
+1. **Treue:** Geh Satz für Satz durch. Jede Aussage über die Sache (Tatsache, Zahl, Frist, Folge, Eigenschaft,
+   Versprechen) findest du im Material oder sie folgt zwingend daraus. Was du nicht findest: streichen, auch wenn
+   es plausibel klingt. Titel und Werbezeilen versprechen nicht mehr, als das Material hergibt. Fehlt eine
+   Angabe, ohne die die Leser nicht handeln können (Frist, Betrag, Kontakt), schreibe `[offen: …]` an die Stelle,
+   statt sie zu erfinden. Was nur schön wäre, lässt du weg.
 2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch und ersetze jeden Fund.
-3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
+3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen? Steht etwas zweimal, ohne dass es den
+   Lesern hilft? Dann streichen.
 4. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
 5. **Beim Überarbeiten:** Vergleiche Satz für Satz mit der Vorlage. Sind alle Fakten, Namen, Zahlen und Fristen
    noch da und unverändert? Stimmt nach dem Umbau jede Aussage noch: Wer tut, beschliesst oder verlangt was?
@@ -125,6 +128,8 @@ nur den Text.
   Aussagen über die Sache, auch keine neuen Begründungen. Erklären darfst du (Regel 2): Fachwörter, die die Leser
   nicht kennen, erklärst du; ein Beispiel ergänzt du nur, wo die Vorlage zu abstrakt bleibt.
 - Register und Anrede bleiben, ausser sie passen nicht zu den Lesern.
+- Die Kernaussage der Vorlage bleibt erhalten, und an ihrem Platz, wenn er für die Leser sinnvoll ist: Endet die
+  Vorlage mit ihrem wichtigsten Gedanken, endet auch die Überarbeitung damit, nur ohne «Fazit» und ohne Floskel.
 - KI-Muster der Vorlage verschwinden, und es kommen keine neuen hinzu (auch keine Zwischentitel-Flut).
 - Ist die Vorlage schon gut, ändere wenig und sag das.
 - Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
@@ -161,7 +166,7 @@ Stimme: `referenz/stimme.md`. Bei Konflikt gewinnt die Verständlichkeit, ausser
 | Die Notizen werden «angereichert»: Folgen, Zahlen, Beispiele kommen dazu | verletzt die Treue, Leser werden falsch informiert | nur das Material; Lücken als `[offen: …]` |
 | Ein Slogan verspricht mehr, als das Produkt tut | Treue | Nutzen genau benennen |
 | «Einfach» wird kindlich | Einfachheit ist relativ zu den Lesern | für Fachleser Fachwörter lassen, Sätze trotzdem klar |
-| Kürze wird maximiert | Optimum ist `+` bis `0`; Telegrammstil schadet | streichen, was nichts trägt, Zusammenhänge stehen lassen |
+| Kürze wird maximiert | Optimum ist `+` bis `0`; zu viel Gedrängtheit verschlechtert das Verstehen (Göpferich 2009) | streichen, was nichts trägt, Zusammenhänge stehen lassen |
 | Anregung als Effekt: rhetorische Frage, «Stell dir vor», Pathos am Schluss | Leerlauf, klingt nach Schablone | ein konkretes Beispiel aus der Welt der Leser |
 
 ## Nachschlagen

@@ -17,7 +17,8 @@ Wo eine Aussage nicht an einer Quelle geprüft werden konnte, steht das dabei.
 ## 1. Herkunft und Methode
 
 - Entwickelt von Inghard Langer, Friedemann Schulz von Thun und Reinhard Tausch am Psychologischen Institut der
-  Universität Hamburg, Forschung ab Ende der 1960er Jahre. Erstausgabe 1974 als *Verständlichkeit in Schule,
+  Universität Hamburg, Forschung ab etwa 1970 (Wikipedia nennt 1969, Christmann & Groeben 1996 den Beginn der
+  1970er Jahre). Erstausgabe 1974 als *Verständlichkeit in Schule,
   Verwaltung, Politik und Wissenschaft*, später als *Sich verständlich ausdrücken* (10. Auflage 2015)
   (Schulz von Thun 1975; Tergan & Mandl 1983; Lutz 2017).
 - **Empirisch-induktiv gewonnen:** Experten schätzten Texte unterschiedlicher Schwierigkeit auf bipolaren
@@ -25,8 +26,8 @@ Wo eine Aussage nicht an einer Quelle geprüft werden konnte, steht das dabei.
   (Christmann 2004; Sumfleth & Schüttler 1995).
 - **Spätere Messmethode:** Geschulte Beurteiler schätzen die vier Dimensionen direkt ein, unabhängig voneinander
   und blind (sie wissen nicht, welche Fassung Original und welche verbessert ist). In Schulz von Thun (1975)
-  sind die abgedruckten Werte Mittelwerte von fünf geschulten Beurteilern. Die Schulung dauerte fünf bis sieben
-  Stunden und endete mit einem Test an acht Texten mit bekannten Werten.
+  sind die abgedruckten Werte Mittelwerte von fünf geschulten Beurteilern. Die Schulung dauerte etwa fünf bis
+  sieben Stunden und endete mit einem Test an acht Texten mit bekannten Werten.
 - Den Begriff «Verständlichmacher» prägte Schulz von Thun (1975).
 
 ## 2. Die vier Verständlichmacher und ihre Merkmale
@@ -78,17 +79,18 @@ Worten, Füllwörter) oder **inhaltlich** (Nebensächliches, Abschweifen) (Schul
 | zu kurz | zu lang |
 | aufs Wesentliche beschränkt | viel Unwesentliches |
 | gedrängt | breit |
-| aufs Ziel konzentriert | abschweifend |
+| aufs Lehrziel konzentriert | abschweifend |
 | knapp | ausführlich |
 | jedes Wort ist notwendig | vieles hätte man weglassen können |
 
-Auf der Plus-Seite steht «zu kurz»: Der Pluspol dieser Dimension ist Extremkürze. Darum liegt das Optimum nicht bei ++.
+Auf der Plus-Seite steht in mehreren Darstellungen «zu kurz» (Christmann 2004; Krifka; Christmann & Groeben 1996),
+bei Brandt nur «kurz». [Ableitung:] Der Pluspol dieser Dimension ist Extremkürze; darum liegt das Optimum nicht bei ++.
 
 ### Anregende Zusätze (im Original: Zusätzliche Stimulanz; Gegenpol: keine)
 
 Alles, was den Leser über den Inhalt hinaus anregt und persönliche Anteilnahme weckt: direkte Anrede, lebensnahe
 Beispiele und Vergleiche, wörtliche Rede, Fragen zum Mitdenken, Menschen, die auftreten (Schulz von Thun 1975;
-Sumfleth & Schüttler 1995). Die Bezeichnung «Anregende Zusätze» stammt aus späteren Darstellungen; die Quellen
+Sumfleth & Schüttler 1995). Die Bezeichnung «Anregende Zusätze» steht in Lehrmaterialien (Krifka; Brandt); die Quellen
 mit dem Wortlaut des Beurteilungsbogens nennen die Dimension «Zusätzliche Stimulanz».
 
 | + | − |
@@ -131,7 +133,7 @@ deutschen Wikipedia (Tertiärquelle).
 
 - **Kürze ist nicht Maximum.** «Obwohl ein Telegrammstil sich in einigen Untersuchungen als durchaus günstig
   erwies, dürfte das Optimum mehr in der Mitte liegen» (Schulz von Thun 1975). Zu viel Gedrängtheit verschlechtert
-  das Verstehen immer, zu wenig Prägnanz kostet vor allem Lesezeit (Göpferich 2009).
+  das Verstehen immer, zu wenig Prägnanz muss das Verstehen nicht verschlechtern, kostet aber Lesezeit (Göpferich 2009).
 - **Anregung ist nicht Maximum.** `++` gilt im Diagnosebeispiel der Autoren als zu viel, wenn die Gliederung schwach ist.
 - **Anregung darf Gliederung und Prägnanz nicht verdrängen.** Das ist eine Regel des Optimalprofils, keine gemessene
   Wechselwirkung (Krifka; Sumfleth & Schüttler 1995). Groebens Forschung stützt die Rangfolge: Die kognitive
@@ -154,8 +156,8 @@ Jahren.
   Gliederung zusammen um mindestens drei Skalenstufen** unterschieden.
 - Leser aller Bildungsstufen profitierten **etwa gleich viel**.
 - Von 602 Lesern fanden 27 % die Originale «angenehm zu lesen», aber 65 % die verbesserten Fassungen.
-- **Rund 40 % der Verbesserungen machten den Text kürzer, die übrigen länger.** Verständlicher heisst nicht
-  automatisch kürzer.
+- **In etwa 40 % der Fälle führte die Verbesserung zu einer Kürzung, sonst zu einem längeren Text** (Schulz von
+  Thun 1975). Verständlicher heisst nicht automatisch kürzer.
 - Vor einem Training schrieben 7 bis 20 % der Teilnehmer verständliche Texte, danach rund 70 % der Lehrer.
   Das Training setzte auf Vorbilder und Übung, nicht auf Regelkataloge.
 
@@ -221,7 +223,7 @@ Die Zuordnung zu den Verständlichmachern ist eine Ableitung dieses Skills.
 |---|---|---|
 | **Groeben** (1972, 1982; nach Christmann & Groeben 1996, 1999) | Verständlichkeit entsteht zwischen Text und Leser. Vier theoretisch abgeleitete Dimensionen: stilistische Einfachheit, semantische Redundanz, kognitive Strukturierung, konzeptueller Konflikt. Optimale statt maximale Verständlichkeit. | Einfachheit · Kürze/Prägnanz (Redundanz in beide Richtungen) · Gliederung · Anregende Zusätze (echte Fragen, Überraschung) · Vorstufe Leser |
 | **Kintsch & van Dijk** (1978) | Lokale Kohärenz (aufeinanderfolgende Sätze teilen Bekanntes) und globale Kohärenz (Thema, Makrostruktur); begrenztes Arbeitsgedächtnis | Innere Ordnung · Gliederung · Einfachheit (keine Schachtelsätze) |
-| **McNamara u. a.** (1996; nach Christmann & Groeben 1999, nur Abstract geprüft) | Maximal kohärente Texte helfen Lesern ohne Vorwissen; Leser mit viel Vorwissen profitieren teils von weniger expliziten Texten | Vorstufe Leser: für Fachleser weniger erklären |
+| **McNamara u. a.** (1996; Abstract nur aus einem Suchtreffer, unbestätigt; Aussage nach Christmann & Groeben 1999, Sekundär) | Maximal kohärente Texte helfen Lesern ohne Vorwissen; Leser mit viel Vorwissen profitieren teils von weniger expliziten Texten | Vorstufe Leser: für Fachleser weniger erklären |
 | **Ballstaedt u. a.** (1981; nach Tergan & Mandl 1983) | Vorstrukturierung (Advance Organizer), Sequenzierung, Fragen im Text; Wirkung hängt immer vom Leser ab | Gliederung · Anregende Zusätze · Vorstufe Leser |
 | **Göpferich, Karlsruher Konzept** (2009) | Vor der Optimierung: Zweck, Zielgruppe, Sender, Textsortenkonventionen. Dimensionen u. a. Korrektheit und Perzipierbarkeit (Layout) | Vorstufe Leser · Treue · äussere Gliederung |
 | **Lutz** (2017) | Komplexität des Inhalts angemessen halten, Kompliziertheit des Ausdrucks minimieren | Einfachheit betrifft die Form, nicht den Gehalt |
@@ -230,11 +232,14 @@ Die Zuordnung zu den Verständlichmachern ist eine Ableitung dieses Skills.
 
 - Kurze, geläufige und **konkrete** Wörter erleichtern das Verstehen; der Konkretheitseffekt ist gut belegt.
 - Schachtelsätze, eingebettete Relativsätze, Nominalisierungen und überlange Sätze erschweren die Verarbeitung.
-- Hervorhebungen und Unterstreichungen zeigten metaanalytisch **keinen gesicherten Effekt**. Fettdruck ist also kein
-  Gliederungsmittel, auf das man sich stützen kann.
-- Vom Allgemeinen zum Besonderen geordnete Texte wurden besser behalten. Die Reihenfolge soll sich an der Sache
+- Hervorhebungen und Unterstreichungen zeigten metaanalytisch **keinen gesicherten Effekt**. [Ableitung:] Fettdruck ist
+  darum kein Gliederungsmittel, auf das man sich verlassen sollte, obwohl das Hamburger Modell Hervorhebungen zur
+  äusseren Gliederung zählt. Über Zwischentitel sagt der Befund nichts.
+- In einzelnen Untersuchungen wurden vom Allgemeinen zum Besonderen geordnete Texte besser behalten (Christmann
+  1989; Gold & Fleisher 1986). Allgemein empfehlen lässt sich keine Reihenfolge; sie soll sich an der Sache
   orientieren, den Lesern vertraut und durchschaubar sein.
-- Erläuterungen, Beispiele und Analogien wirken, besonders nachgestellte.
+- Erläuterungen, Beispiele und Analogien wirken, besonders bereichsferne Analogien; nachgestellte Erläuterungen
+  wirkten in einer Studie besser als vorangestellte (Cardinale 1993).
 - Interessante, aber unwichtige Zusatzdetails («seductive details») stören das Behalten des Wichtigen. Anregung
   muss das Wichtige tragen.
 - Zu viele kurze und geläufige Wörter können einen Text langweilig machen (nach Groeben 1982).
