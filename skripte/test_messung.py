@@ -116,5 +116,56 @@ class Hinweise(unittest.TestCase):
         self.assertIsNone(m["wstf1"])
 
 
+class Vergleich(unittest.TestCase):
+    VORLAGE = (
+        "# 2 Grundlagen\n\n"
+        "Nur 18 Prozent der Händler messen das (Muster et al., 2021, S. 42). "
+        "Anna Keller sagt: «Der Ruf zählt am meisten.» Zudem wirken bezahlte Beiträge.\n"
+    )
+
+    def test_identische_fassung_meldet_keine_abweichung(self):
+        v = messung.vergleichen(self.VORLAGE, self.VORLAGE)
+        for schluessel in ("quellen_fehlen", "quellen_neu", "zahlen_fehlen", "zahlen_neu", "zitate_veraendert"):
+            self.assertEqual(v[schluessel], [], schluessel)
+        self.assertEqual(v["saetze_unveraendert"], v["saetze_vorlage"])
+
+    def test_fehlende_quelle_und_zahl(self):
+        fassung = "# 2 Grundlagen\n\nWenige Händler messen das. Anna Keller sagt: «Der Ruf zählt am meisten.»\n"
+        v = messung.vergleichen(fassung, self.VORLAGE)
+        self.assertEqual(v["quellen_fehlen"], ["(Muster et al., 2021, S. 42)"])
+        self.assertIn("18", v["zahlen_fehlen"])
+
+    def test_jahr_in_quelle_zaehlt_nicht_als_zahl(self):
+        v = messung.vergleichen(self.VORLAGE, self.VORLAGE)
+        self.assertNotIn("2026", v["zahlen_fehlen"] + v["zahlen_neu"])
+
+    def test_veraendertes_zitat(self):
+        fassung = self.VORLAGE.replace("Der Ruf zählt am meisten.", "Der Ruf zählt.")
+        v = messung.vergleichen(fassung, self.VORLAGE)
+        self.assertEqual(v["zitate_veraendert"], ["Der Ruf zählt am meisten."])
+
+    def test_listennummern_sind_keine_zahlen(self):
+        fassung = self.VORLAGE + "\n1. Erster Punkt\n2. Zweiter Punkt\n"
+        v = messung.vergleichen(fassung, self.VORLAGE)
+        self.assertEqual(v["zahlen_neu"], [])
+
+    def test_fuelluebergang_und_titel(self):
+        fassung = self.VORLAGE.replace("# 2 Grundlagen", "# 2.1 Neue Grundlagen")
+        v = messung.vergleichen(fassung, self.VORLAGE)
+        self.assertEqual(v["fuelluebergaenge"], {"zudem": 1})
+        self.assertNotEqual(v["titel_vorlage"], v["titel_fassung"])
+
+    def test_bericht_trennt_fehlende_und_neue_titel(self):
+        fassung = self.VORLAGE + "\n## 2.1 Neu\n\nText.\n"
+        bericht = messung.vergleich_bericht(messung.vergleichen(fassung, self.VORLAGE))
+        self.assertIn("Neue Überschriften", bericht)
+        self.assertNotIn("fehlen oder sind verändert", bericht)
+
+    def test_bericht_nennt_uebernommene_saetze(self):
+        bericht = messung.vergleich_bericht(messung.vergleichen(self.VORLAGE, self.VORLAGE))
+        self.assertIn("wörtlich übernommen", bericht)
+        self.assertIn("Treue: keine Abweichung", bericht)
+
+
 if __name__ == "__main__":
     unittest.main()

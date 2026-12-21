@@ -83,12 +83,13 @@ Die Floskeln fallen weg, und jede Neuerung bekommt ein Stichwort. Drei KI-Beurte
 | Sie geben | Sie bekommen |
 |---|---|
 | Notizen und einen Auftrag | einen fertigen Text |
-| einen Text, der verständlicher werden soll | eine Überarbeitung, die alle Fakten, Fristen und Zahlen der Vorlage übernimmt |
+| einen Text, der verständlicher werden soll | eine Überarbeitung, die alle Fakten, Fristen und Zahlen der Vorlage übernimmt. Lange Dokumente bearbeitet er Abschnitt für Abschnitt und hält je Absatz fest, was er geprüft und geändert hat. |
 | einen Text mit der Frage «Wie verständlich ist das?» | je eine Stufe von `−−` bis `++` für die vier Verständlichmacher und die drei wirksamsten Verbesserungen |
 
-Der Skill kennt sieben Textsorten: Blogartikel, Web- und Produkttexte, E-Mails, Briefe, Mitteilungen, Anleitungen
-und Rechtstexte. Er schreibt nach Schweizer, deutscher oder österreichischer Rechtschreibung. Fehlt eine Angabe,
-ohne die die Leser nicht handeln können, etwa eine Frist, setzt er `[offen: …]` ein, statt sie zu erfinden.
+Der Skill kennt acht Textsorten: Blogartikel, Web- und Produkttexte, E-Mails, Briefe, Mitteilungen, Anleitungen,
+Rechtstexte sowie wissenschaftliche Arbeiten und Fachberichte. Er schreibt nach Schweizer, deutscher oder
+österreichischer Rechtschreibung. Fehlt eine Angabe, ohne die die Leser nicht handeln können, etwa eine Frist, setzt
+er `[offen: …]` ein, statt sie zu erfinden.
 
 ## So installieren Sie slopfrei
 
@@ -137,7 +138,13 @@ KI-Beurteiler stuften die Texte ein, ohne zu wissen, welche mit Skill entstanden
 
 Mit Skill hielten sich die Texte genauer an das Material, vor allem Blog- und Webtexte, die aus Notizen
 entstanden. Das Gesamturteil lag aber 0,3 bis 0,6 Punkte tiefer als ohne Skill. Vorab war festgelegt, dass es
-höher liegen muss; der Skill hat diese Prüfung deshalb nicht bestanden. Methode, alle Zahlen und Grenzen:
+höher liegen muss; Version 1.0 hat diese Prüfung deshalb nicht bestanden.
+
+Version 1.1 prüft jeden Absatz mit einer Prüfliste und bearbeitet lange Dokumente Abschnitt für Abschnitt. An
+einem Kapitel einer Abschlussarbeit, das bei der Entwicklung nicht verwendet wurde, zogen alle drei Beurteiler
+Version 1.1 der Version 1.0 vor: Gesamturteil 7,7 gegen 7,0 von 10, Treue 1,7 gegen 1,0 von 2. Bei kurzen Texten
+schneidet sie nicht schlechter ab als 1.0. Das Freigabekriterium erfüllt aber auch Version 1.1 nicht ganz: Mit
+dem kleineren Haiku wurden kurze Texte durch den Skill kaum besser. Methode, alle Zahlen und Grenzen:
 [Nachweis](docs/nachweis.md).
 
 ## Und KI-Detektoren?
@@ -165,5 +172,8 @@ Lizenz: [MIT](LICENSE).
 *slopfrei* is an Agent Skill that writes, revises and reviews German-language text based on the Hamburg
 comprehensibility model (Langer, Schulz von Thun & Tausch). It writes for a defined readership and adds nothing
 that is not in the source material. In two blind tests with a release criterion fixed beforehand, texts written
-with the skill stuck more closely to the source material, but AI raters gave them an overall score 0.3 to 0.6
-points lower (out of 10), so the skill did not pass. Details: [docs/nachweis.md](docs/nachweis.md).
+with version 1.0 stuck more closely to the source material, but AI raters gave them an overall score 0.3 to 0.6
+points lower (out of 10), so version 1.0 did not pass. Version 1.1 checks every paragraph against a checklist and
+works through long documents section by section; on a held-out thesis chapter all three blind raters preferred it
+to 1.0. On short texts it still meets only four of the five release conditions. Details:
+[docs/nachweis.md](docs/nachweis.md).

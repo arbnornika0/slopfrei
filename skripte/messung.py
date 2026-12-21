@@ -5,6 +5,12 @@ Aufruf:
     python3 skripte/messung.py text.md
     python3 skripte/messung.py --json text.md
     cat text.md | python3 skripte/messung.py
+    python3 skripte/messung.py text.md --vorlage vorlage.md
+
+Mit --vorlage vergleicht das Skript eine Überarbeitung mit ihrer Vorlage: Es meldet Zahlen,
+Quellenangaben in Klammern, «»-Zitate und Überschriften, die fehlen oder neu sind, die Sätze
+der Vorlage, die wörtlich stehen geblieben sind, und Formeln, die sich wiederholen. Jede Meldung
+ist eine Stelle zum Nachsehen, kein Fehlerbeweis.
 
 Die Zahlen sind Hinweise, kein Urteil. Das Hamburger Verständlichkeitsmodell beruht auf der
 Beurteilung durch Menschen, nicht auf Formeln. Lesbarkeitsformeln erfassen nur Oberflächen-
@@ -14,6 +20,7 @@ der Dimension «Kürze/Prägnanz». Gliederung/Ordnung und Anregende Zusätze mi
 Nur Python-Standardbibliothek. Die Silbenzählung ist eine Näherung.
 """
 
+import collections
 import json
 import re
 import statistics
@@ -217,16 +224,121 @@ def bericht(m):
     return "\n".join(zeilen)
 
 
+# --- Vergleich mit der Vorlage -------------------------------------------------------------
+
+QUELLE = re.compile(r"\((?:[^()]|\([^()]*\))*?\b(?:1[89]|20)\d\d[a-z]?\b(?:[^()]|\([^()]*\))*\)")
+ZAHL = re.compile(r"(?<![\w.])\d+(?:[’'.,]\d+)*(?:\s?%)?")
+ZITAT = re.compile(r"«([^»]{3,})»|\"([^\"]{3,})\"|„([^“]{3,})“")
+UEBERGANG = re.compile(
+    r"\b(zudem|zusätzlich|ausserdem|außerdem|darüber hinaus|insgesamt|letztlich|grundsätzlich)\b", re.I)
+
+
+def _ohne_quellen(text):
+    return QUELLE.sub(" ", text)
+
+
+def _fliesstext(text):
+    """Text ohne Tabellen und Titel; Listenzeichen und Nummern am Zeilenanfang entfernt."""
+    return "\n".join(LISTENPUNKT.sub("", z) for z in text.splitlines()
+                     if z.strip() and not z.lstrip().startswith("|") and not TITEL.match(z))
+
+
+def _titel(text):
+    return [MARKDOWN_ZEICHEN.sub("", z).strip() for z in text.splitlines() if TITEL.match(z)]
+
+
+def _norm(satz):
+    return re.sub(r"\s+", " ", MARKDOWN_ZEICHEN.sub("", satz)).strip()
+
+
+def _satzanfaenge(text):
+    """Die ersten drei Wörter jedes Satzes, kleingeschrieben."""
+    anfaenge = []
+    for satz in saetze(_fliesstext(text)):
+        w = WORT.findall(satz)
+        if len(w) >= 4:
+            anfaenge.append(" ".join(w[:3]).lower())
+    return collections.Counter(anfaenge)
+
+
+def vergleichen(fassung, vorlage):
+    """Abgleich Überarbeitung gegen Vorlage. Gibt ein Wörterbuch mit Funden zurück."""
+    def zaehlen(muster, text):
+        return collections.Counter(m.group(0).strip() for m in muster.finditer(text))
+
+    qv, qf = zaehlen(QUELLE, vorlage), zaehlen(QUELLE, fassung)
+    zv = collections.Counter(z.strip() for z in ZAHL.findall(_ohne_quellen(_fliesstext(vorlage))))
+    zf = collections.Counter(z.strip() for z in ZAHL.findall(_ohne_quellen(_fliesstext(fassung))))
+    zitate_v = {next(g for g in m.groups() if g) for m in ZITAT.finditer(vorlage)}
+    fassung_flach = re.sub(r"\s+", " ", fassung)
+    saetze_v = [_norm(x) for x in saetze(_fliesstext(vorlage)) if len(WORT.findall(x)) >= 6]
+    saetze_f = {_norm(x) for x in saetze(_fliesstext(fassung))}
+    gleich = [x for x in saetze_v if x in saetze_f]
+    anfaenge = _satzanfaenge(fassung)
+    return {
+        "quellen_fehlen": sorted((qv - qf).elements()),
+        "quellen_neu": sorted((qf - qv).elements()),
+        "zahlen_fehlen": sorted((zv - zf).elements()),
+        "zahlen_neu": sorted((zf - zv).elements()),
+        "zitate_veraendert": sorted(z for z in zitate_v if re.sub(r"\s+", " ", z) not in fassung_flach),
+        "titel_vorlage": _titel(vorlage),
+        "titel_fassung": _titel(fassung),
+        "saetze_vorlage": len(saetze_v),
+        "saetze_unveraendert": len(gleich),
+        "fuelluebergaenge": dict(collections.Counter(m.group(0).lower() for m in UEBERGANG.finditer(fassung))),
+        "wiederkehrende_anfaenge": {a: n for a, n in anfaenge.most_common(8) if n >= 3},
+    }
+
+
+def vergleich_bericht(v):
+    z = ["", "Abgleich mit der Vorlage (jede Meldung ist eine Stelle zum Nachsehen)"]
+    def zeile(titel, fehlt, neu):
+        if fehlt or neu:
+            z.append(f"  {titel}: fehlt {fehlt or '–'} | neu {neu or '–'}")
+    zeile("Quellenangaben", v["quellen_fehlen"], v["quellen_neu"])
+    zeile("Zahlen", v["zahlen_fehlen"], v["zahlen_neu"])
+    if v["zitate_veraendert"]:
+        z.append(f"  Zitate nicht mehr wörtlich vorhanden: {v['zitate_veraendert']}")
+    titel_fehlen = [t for t in v["titel_vorlage"] if t not in v["titel_fassung"]]
+    titel_neu = [t for t in v["titel_fassung"] if t not in v["titel_vorlage"]]
+    if titel_fehlen:
+        z.append(f"  Überschriften der Vorlage fehlen oder sind verändert: {titel_fehlen}")
+    if titel_neu:
+        z.append(f"  Neue Überschriften: {titel_neu}")
+    if len(z) == 2:
+        z.append("  Treue: keine Abweichung bei Quellen, Zahlen, Zitaten und Überschriften")
+    if v["saetze_vorlage"]:
+        anteil = 100 * v["saetze_unveraendert"] / v["saetze_vorlage"]
+        z.append(f"  Sätze der Vorlage wörtlich übernommen: {v['saetze_unveraendert']} von "
+                 f"{v['saetze_vorlage']} ({anteil:.0f} %). Jeder übernommene Satz braucht eine leere "
+                 "Zeile in der Fundliste.")
+    if v["fuelluebergaenge"]:
+        z.append(f"  Füllübergänge in der Fassung: {v['fuelluebergaenge']}")
+    if v["wiederkehrende_anfaenge"]:
+        z.append(f"  Wiederkehrende Satzanfänge (3 und mehr): {v['wiederkehrende_anfaenge']}")
+    return "\n".join(z)
+
+
 def main(argumente):
     als_json = "--json" in argumente
-    pfade = [a for a in argumente if a != "--json"]
-    if pfade:
-        with open(pfade[0], encoding="utf-8") as datei:
+    argumente = [a for a in argumente if a != "--json"]
+    vorlage = None
+    if "--vorlage" in argumente:
+        i = argumente.index("--vorlage")
+        with open(argumente[i + 1], encoding="utf-8") as datei:
+            vorlage = datei.read()
+        argumente = argumente[:i] + argumente[i + 2:]
+    if argumente:
+        with open(argumente[0], encoding="utf-8") as datei:
             text = datei.read()
     else:
         text = sys.stdin.read()
     m = messen(text)
-    print(json.dumps(m, ensure_ascii=False, indent=2) if als_json else bericht(m))
+    v = vergleichen(text, vorlage) if vorlage is not None else None
+    if als_json:
+        print(json.dumps({**m, "vergleich": v} if v else m, ensure_ascii=False, indent=2))
+    else:
+        print(bericht(m) + (vergleich_bericht(v) if v else ""))
 
 
 if __name__ == "__main__":

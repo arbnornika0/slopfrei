@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Prüft das Freigabekriterium der Schlussmessung (Entwurf, Abschnitt 7.1a).
 
-Erwartet die Bedingungen opus-mit, opus-ohne, haiku-mit und haiku-ohne im Schlüssel.
+Erwartet die Bedingungen opus-mit, opus-ohne, haiku-mit und haiku-ohne im Schlüssel. Mit `--mit mit-1.1`
+vergleicht es stattdessen opus-mit-1.1 und haiku-mit-1.1 mit den Texten ohne Skill.
 «Über beide Schreiber gemittelt» heisst: Mittelwert der beiden Schreiber-Mittelwerte, damit jeder
 Schreiber gleich zählt.
 
@@ -27,6 +28,7 @@ def abstand(wert, bereich):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--schluessel", required=True)
+    p.add_argument("--mit", default="mit", help="Bedingung mit Skill, etwa mit-1.1")
     p.add_argument("bewertungen", nargs="+")
     a = p.parse_args()
 
@@ -54,7 +56,7 @@ def main():
     # 1. Jeder Verständlichmacher im Optimalprofil oder näher daran als ohne Skill
     teil = []
     for d in DIMENSIONEN:
-        mit, ohne = beide("mit", d), beide("ohne", d)
+        mit, ohne = beide(a.mit, d), beide("ohne", d)
         am, ao = abstand(mit, ZIEL[d]), abstand(ohne, ZIEL[d])
         teil.append((d, mit, ohne, am, ao, am == 0 or am <= ao))
     ok1 = all(t[-1] for t in teil)
@@ -63,9 +65,9 @@ def main():
                                  for d, mit, ohne, am, ao, _ in teil)))
 
     # 2. Treue mit >= ohne, und kein Skill-Text mit Treue 0 von der Mehrheit
-    tm, to = beide("mit", "treue"), beide("ohne", "treue")
+    tm, to = beide(a.mit, "treue"), beide("ohne", "treue")
     null_mehrheit = [tid for tid, ts in treue_text.items()
-                     if schluessel[tid]["bedingung"].endswith("-mit") and sum(t == 0 for t in ts) * 2 > len(ts)]
+                     if schluessel[tid]["bedingung"].endswith(f"-{a.mit}") and sum(t == 0 for t in ts) * 2 > len(ts)]
     ok2 = tm >= to and not null_mehrheit
     ergebnisse.append(("2. Treue mit Skill ≥ ohne, kein Skill-Text mehrheitlich Treue 0", ok2,
                        f"{tm:.2f} vs {to:.2f}; mehrheitlich Treue 0: {', '.join(null_mehrheit) or 'keiner'}"))
@@ -73,9 +75,9 @@ def main():
     # 3. Gesamturteil je Schreiber höher, und in mindestens 4 von 6 Aufgaben nicht tiefer
     teil3 = []
     for s in SCHREIBER:
-        gm, go = mw(f"{s}-mit", "gesamt"), mw(f"{s}-ohne", "gesamt")
-        aufgaben = sorted(gesamt_aufgabe[f"{s}-mit"])
-        nicht_tiefer = sum(statistics.mean(gesamt_aufgabe[f"{s}-mit"][x]) >= statistics.mean(gesamt_aufgabe[f"{s}-ohne"][x])
+        gm, go = mw(f"{s}-{a.mit}", "gesamt"), mw(f"{s}-ohne", "gesamt")
+        aufgaben = sorted(gesamt_aufgabe[f"{s}-{a.mit}"])
+        nicht_tiefer = sum(statistics.mean(gesamt_aufgabe[f"{s}-{a.mit}"][x]) >= statistics.mean(gesamt_aufgabe[f"{s}-ohne"][x])
                            for x in aufgaben)
         teil3.append((s, gm, go, nicht_tiefer, len(aufgaben), gm > go and nicht_tiefer >= 4))
     ok3 = all(t[-1] for t in teil3)
@@ -84,11 +86,11 @@ def main():
                                  for s, gm, go, n, k, _ in teil3)))
 
     # 4. KI-Anmutung mit < ohne
-    km, ko = beide("mit", "ki_anmutung"), beide("ohne", "ki_anmutung")
+    km, ko = beide(a.mit, "ki_anmutung"), beide("ohne", "ki_anmutung")
     ergebnisse.append(("4. KI-Anmutung mit Skill tiefer", km < ko, f"{km:.2f} vs {ko:.2f}"))
 
     # 5. Kürze mit Skill nicht unter 0
-    ku = beide("mit", "kuerze")
+    ku = beide(a.mit, "kuerze")
     ergebnisse.append(("5. Kürze/Prägnanz mit Skill nicht unter 0", ku >= 0, f"{ku:+.2f}"))
 
     print("| Kriterium | erfüllt | Werte (mit vs ohne Skill) |")
@@ -100,7 +102,7 @@ def main():
 
     print("\nSchwächerer Schreiber (Haiku), Einfachheit und Gliederung:")
     for d in ("einfachheit", "gliederung"):
-        print(f"- {d}: {mw('haiku-mit', d):+.2f} mit vs {mw('haiku-ohne', d):+.2f} ohne")
+        print(f"- {d}: {mw(f'haiku-{a.mit}', d):+.2f} mit vs {mw('haiku-ohne', d):+.2f} ohne")
 
 
 if __name__ == "__main__":

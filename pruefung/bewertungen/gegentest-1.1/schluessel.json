@@ -1,0 +1,182 @@
+{
+ "T01": {
+  "bedingung": "opus-mit-1.0",
+  "aufgabe": "H7",
+  "pfad": "pruefung/texte/pruefsatz2-opus-mit/H7.md"
+ },
+ "T02": {
+  "bedingung": "opus-mit-1.1",
+  "aufgabe": "H10",
+  "pfad": "pruefung/texte/gegentest-opus-1.1/H10.md"
+ },
+ "T03": {
+  "bedingung": "haiku-mit-1.0",
+  "aufgabe": "H11",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-mit/H11.md"
+ },
+ "T04": {
+  "bedingung": "haiku-mit-1.0",
+  "aufgabe": "H12",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-mit/H12.md"
+ },
+ "T05": {
+  "bedingung": "haiku-mit-1.0",
+  "aufgabe": "H9",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-mit/H9.md"
+ },
+ "T06": {
+  "bedingung": "haiku-mit-1.0",
+  "aufgabe": "H8",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-mit/H8.md"
+ },
+ "T07": {
+  "bedingung": "haiku-ohne",
+  "aufgabe": "H11",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-ohne/H11.md"
+ },
+ "T08": {
+  "bedingung": "haiku-ohne",
+  "aufgabe": "H12",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-ohne/H12.md"
+ },
+ "T09": {
+  "bedingung": "opus-mit-1.1",
+  "aufgabe": "H8",
+  "pfad": "pruefung/texte/gegentest-opus-1.1/H8.md"
+ },
+ "T10": {
+  "bedingung": "haiku-mit-1.1",
+  "aufgabe": "H11",
+  "pfad": "pruefung/texte/gegentest-haiku-1.1/H11.md"
+ },
+ "T11": {
+  "bedingung": "opus-ohne",
+  "aufgabe": "H10",
+  "pfad": "pruefung/texte/pruefsatz2-opus-ohne/H10.md"
+ },
+ "T12": {
+  "bedingung": "opus-mit-1.1",
+  "aufgabe": "H9",
+  "pfad": "pruefung/texte/gegentest-opus-1.1/H9.md"
+ },
+ "T13": {
+  "bedingung": "haiku-mit-1.0",
+  "aufgabe": "H7",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-mit/H7.md"
+ },
+ "T14": {
+  "bedingung": "opus-mit-1.0",
+  "aufgabe": "H11",
+  "pfad": "pruefung/texte/pruefsatz2-opus-mit/H11.md"
+ },
+ "T15": {
+  "bedingung": "opus-mit-1.0",
+  "aufgabe": "H12",
+  "pfad": "pruefung/texte/pruefsatz2-opus-mit/H12.md"
+ },
+ "T16": {
+  "bedingung": "haiku-ohne",
+  "aufgabe": "H8",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-ohne/H8.md"
+ },
+ "T17": {
+  "bedingung": "opus-mit-1.0",
+  "aufgabe": "H8",
+  "pfad": "pruefung/texte/pruefsatz2-opus-mit/H8.md"
+ },
+ "T18": {
+  "bedingung": "haiku-mit-1.1",
+  "aufgabe": "H7",
+  "pfad": "pruefung/texte/gegentest-haiku-1.1/H7.md"
+ },
+ "T19": {
+  "bedingung": "opus-ohne",
+  "aufgabe": "H12",
+  "pfad": "pruefung/texte/pruefsatz2-opus-ohne/H12.md"
+ },
+ "T20": {
+  "bedingung": "opus-mit-1.0",
+  "aufgabe": "H9",
+  "pfad": "pruefung/texte/pruefsatz2-opus-mit/H9.md"
+ },
+ "T21": {
+  "bedingung": "haiku-ohne",
+  "aufgabe": "H10",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-ohne/H10.md"
+ },
+ "T22": {
+  "bedingung": "opus-ohne",
+  "aufgabe": "H9",
+  "pfad": "pruefung/texte/pruefsatz2-opus-ohne/H9.md"
+ },
+ "T23": {
+  "bedingung": "opus-mit-1.1",
+  "aufgabe": "H12",
+  "pfad": "pruefung/texte/gegentest-opus-1.1/H12.md"
+ },
+ "T24": {
+  "bedingung": "opus-mit-1.1",
+  "aufgabe": "H7",
+  "pfad": "pruefung/texte/gegentest-opus-1.1/H7.md"
+ },
+ "T25": {
+  "bedingung": "opus-ohne",
+  "aufgabe": "H8",
+  "pfad": "pruefung/texte/pruefsatz2-opus-ohne/H8.md"
+ },
+ "T26": {
+  "bedingung": "opus-ohne",
+  "aufgabe": "H7",
+  "pfad": "pruefung/texte/pruefsatz2-opus-ohne/H7.md"
+ },
+ "T27": {
+  "bedingung": "haiku-mit-1.1",
+  "aufgabe": "H10",
+  "pfad": "pruefung/texte/gegentest-haiku-1.1/H10.md"
+ },
+ "T28": {
+  "bedingung": "opus-mit-1.1",
+  "aufgabe": "H11",
+  "pfad": "pruefung/texte/gegentest-opus-1.1/H11.md"
+ },
+ "T29": {
+  "bedingung": "opus-mit-1.0",
+  "aufgabe": "H10",
+  "pfad": "pruefung/texte/pruefsatz2-opus-mit/H10.md"
+ },
+ "T30": {
+  "bedingung": "haiku-mit-1.1",
+  "aufgabe": "H12",
+  "pfad": "pruefung/texte/gegentest-haiku-1.1/H12.md"
+ },
+ "T31": {
+  "bedingung": "haiku-ohne",
+  "aufgabe": "H7",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-ohne/H7.md"
+ },
+ "T32": {
+  "bedingung": "haiku-mit-1.1",
+  "aufgabe": "H8",
+  "pfad": "pruefung/texte/gegentest-haiku-1.1/H8.md"
+ },
+ "T33": {
+  "bedingung": "haiku-ohne",
+  "aufgabe": "H9",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-ohne/H9.md"
+ },
+ "T34": {
+  "bedingung": "opus-ohne",
+  "aufgabe": "H11",
+  "pfad": "pruefung/texte/pruefsatz2-opus-ohne/H11.md"
+ },
+ "T35": {
+  "bedingung": "haiku-mit-1.1",
+  "aufgabe": "H9",
+  "pfad": "pruefung/texte/gegentest-haiku-1.1/H9.md"
+ },
+ "T36": {
+  "bedingung": "haiku-mit-1.0",
+  "aufgabe": "H10",
+  "pfad": "pruefung/texte/pruefsatz2-haiku-mit/H10.md"
+ }
+}

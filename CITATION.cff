@@ -4,8 +4,8 @@ title: "slopfrei: Ein Agent-Skill für deutsche Texte nach dem Hamburger Verstä
 type: software
 authors:
   - alias: arbnornika0
-version: 1.0.0
-date-released: 2026-12-20
+version: 1.1.0
+date-released: 2026-12-21
 license: MIT
 repository-code: "https://github.com/arbnornika0/slopfrei"
 abstract: >-

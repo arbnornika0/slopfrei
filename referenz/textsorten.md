@@ -17,6 +17,7 @@ und Ableitung aus dem Hamburger Modell, keine Forschungsbefunde.
 6. Interne Mitteilung und Newsletter
 7. Anleitung
 8. Rechtlich verbindliche Texte
+9. Wissenschaftliche Arbeit und Fachbericht
 
 ## 1. Äussere Gliederung
 
@@ -41,7 +42,9 @@ Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forsch
 - **Verlangt das Material Handlungen**, steht jede sichtbar. Bei mehreren Themen schliesst jedes Thema, zu dem
   das Material eine Handlung nennt, mit einer eigenen Zeile: `**Was Sie tun:** …` (bei Du: `**Was du tust:** …`).
   Ein einzelnes Thema: die Handlung als eigener Satz am Anfang oder Ende des Absatzes. Nennt das Material zu einem
-  Thema keine Handlung, ist es eine Information; du erfindest keine.
+  Thema keine Handlung, ist es eine Information; du erfindest keine. Eine Handlung ist etwas, das die Leser
+  tun, mit Zeitpunkt, Ort oder Ansprechperson, wenn das Material sie nennt. «Verständnis haben», «unterstützen»
+  oder «beachten» sind keine Handlungen und bekommen keine Zeile. In E-Mails gilt Abschnitt 4.
 - **Mehrere gleichrangige Themen** (vier Neuerungen, drei Rechte, zwei Varianten): je Thema ein Absatz, der mit
   einem fetten Stichwort oder einem kurzen Titel beginnt. Das gilt auch in Briefen und Mitteilungen.
 - Web- und Produkttexte: Ihre Abschnitte tragen auch unter 250 Wörtern je einen kurzen Titel, weil Besucher einer
@@ -104,6 +107,8 @@ Daraus leitet der Skill diese **Faustregeln** ab (eigene Ableitung, keine Forsch
   ans Ende, dort konkret: wer, was, bis wann.
 - **Kurze Absätze, keine Zwischentitel.** Drei und mehr gleichartige Punkte (Regeln, Termine, Unterlagen) als
   Liste; nie als Wiederholung des Textes.
+- **Handlungen ohne Etikett.** Keine Zeilen wie «Was Sie tun:» oder «Was ihr tut:». Jede Handlung steht als
+  eigener Satz in ihrem Absatz, konkret: wer, was, bis wann («Schickt mir eure Ferienwünsche bis 15. März.»).
 - **Schlechte Nachrichten:** zuerst der Sachverhalt, dann kurz der Grund, dann die Lösung oder der Vorschlag.
   Ein «leider» oder eine Entschuldigung genügt; keine Rechtfertigungsschleifen.
 - **Keine Leerformeln:** «Ich hoffe, es geht Ihnen gut», «Ich möchte Ihnen kurz erklären …», «Bei Fragen stehe
@@ -150,3 +155,58 @@ Verträge, AGB, Datenschutzhinweise, Verfügungen, Versicherungsbedingungen.
   Ihrer Person»).
 - Aufzählungen von Rechten, Fristen, Daten und Empfängern als Liste.
 - Weise den Nutzer auf Stellen hin, an denen eine juristische Prüfung nötig ist.
+
+## 9. Wissenschaftliche Arbeit und Fachbericht
+
+Bachelor- und Masterarbeit, Seminararbeit, Studie, Fachbericht. Die Leser sind Fachleute, die prüfen und bewerten.
+Die Gattung hat feste Teile; Verständlichkeit entsteht innerhalb dieser Teile, nicht gegen sie.
+
+- **Belege:** Jede Quellenangabe bleibt bei der Aussage, die sie belegt. Teilst du einen Satz, geht der Beleg mit
+  dem belegten Teil. Autor und Jahr («Meier et al. (2022)») bleiben zusammen. Seitenzahlen, wörtliche Zitate und
+  Zahlen bleiben genau.
+- **Sicherheit der Aussage:** Einschränkungen bleiben genau so stark und so sichtbar («vermutlich», «laut»,
+  «deutet darauf hin», «nicht belegt», «Es handelt sich um einen einzelnen Test»): nicht abschwächen, nicht in
+  einen Nebensatz verstecken. Wer etwas sagt (Studie, Interviewpartner, Anbieter), bleibt genannt.
+- **Keine neuen Gründe:** Verbindest du Sätze, setzt du «denn», «weil», «deshalb» oder «also» nur, wo die Vorlage
+  den Zusammenhang selbst nennt.
+- **Feste Teile:** Vorhandene Kapitel, Überschriften und ihre Nummern bleiben: nicht umbenennen, nicht neu
+  nummerieren, nicht streichen.
+- **Äussere Gliederung auf akademische Art:** Ist ein Abschnitt über etwa 600 Wörter lang und hat er getrennte
+  Teile, unterteilst du ihn in Unterkapitel von etwa 150 bis 400 Wörtern, nummeriert wie die Arbeit (4.2 → 4.2.1,
+  4.2.2 …). Jedes Unterkapitel hat mindestens zwei Absätze; ein einzelner Absatz bekommt keinen eigenen Titel.
+  Titel sind kurz. In Ergebnis- und Diskussionskapiteln nennt der Titel den Befund («Die Hälfte pendelt mit dem
+  Zug»), in Grundlagen- und Methodenkapiteln das Thema («Messung der Pendeldistanz»). Gilt ein Befund nur laut
+  einer Quelle oder mit Einschränkung, nennt der Titel das Thema, weil im Titel die Einschränkung verloren ginge.
+  Ein Satz, der für alle Unterkapitel gilt, steht vor dem ersten; einer, der nur einen Teil betrifft, bleibt in
+  dessen Unterkapitel. Der Bezug bleibt dabei gleich: Was die Vorlage über eine Gruppe sagt, schreibst du nicht
+  allen zu. Neue Unterkapitel meldest du nach dem Text, weil sie das Inhaltsverzeichnis ändern. Gleichrangige Teile innerhalb eines Absatzes (Gruppen,
+  Methoden, Phasen) stehen als Liste; ein Punkt beginnt mit dem Namen des Teils und kann mehrere Sätze haben.
+  Fette Stichwörter am Absatzanfang (Abschnitt 1) und unnummerierte Zwischentitel setzt du hier nicht.
+- **Vorschläge statt Eingriffe:** Was nur der Verfasser entscheiden kann, nennst du nach dem Text, mit Stelle und
+  Wortlaut: ein inhaltlicher Widerspruch, eine Zahl, die nicht aufgeht, eine Aussage, die stärker ist als ihre
+  Belege. Einleitung
+  mit Forschungsfragen, Methodik, Zwischenfazit, Fazit und Abstract bleiben. Dass ein Zwischenfazit, ein Fazit
+  oder ein Management Summary zusammenfasst, verlangt die Gattung: Die Streichprobe streicht dort Leerlauf, nicht
+  die Zusammenfassung.
+- **Orientierung:** Jedes Kapitel und jeder Abschnitt beginnt mit seiner Aussage: dem Ergebnis, der These oder
+  der Frage, in ein bis zwei Sätzen aus dem Material dieses Abschnitts. Eine leere Ankündigung («Dieses Kapitel
+  zeigt, wie die Befragten pendeln …») ersetzt du durch diese Aussage («Laut der Umfrage pendelt die Hälfte der
+  Befragten mit dem Zug»); die Angabe, worauf sich der Abschnitt stützt, bleibt. Die Aussage steht einmal; nur das
+  Zwischenfazit wiederholt sie. Ein Satz am Kapitelanfang, der die Teile nennt, darf bleiben. Verweise auf
+  Tabellen, Abbildungen und Kapitel bleiben, sie führen die Leser.
+- **Keine Zuspitzung:** Eine Aussage, die du an den Abschnittsanfang stellst oder neu formulierst, ist nicht
+  stärker als die Einzelbefunde. Sind diese «experimentell» oder «angekündigt», ist das Ganze nicht «schon
+  Praxis». Ist schon die Vorlage stärker als ihre Belege, änderst du die Aussage nicht, sondern nennst die Stelle
+  nach dem Text.
+- **Tabellen und Abbildungen:** Inhalt, Beschriftung und Nummer bleiben unverändert.
+- **Register:** unpersönlich wie die Vorlage. Kein «ich», «wir» oder «Sie» einführen. Passiv ist erlaubt, wenn
+  der Verfasser handelt («Für die Messung wurden 20 Fragen gestellt»); sonst die handelnde Person nennen.
+- **Fachbegriffe und Definitionen:** Begriffe der Arbeit genau übernehmen, keine Synonyme. Definitionen und
+  Erklärungen der Vorlage bleiben, auch wenn die Leser die Begriffe kennen: Mit ihnen zeigt die Arbeit, wie sie
+  ihre Begriffe versteht, und Prüfer suchen sie. Kürzen darfst du nur eine doppelte Definition. Langformen,
+  Übersetzungen und Hintergrund, die die Vorlage nicht nennt, ergänzt du nicht; fehlt eine Erklärung, nennst du
+  das nach dem Text.
+- **Anregende Zusätze:** `0` genügt; keine Beispiele ergänzen, die nicht im Material stehen. Abwechslung im
+  Satzbau (SKILL.md, Schritt 3) gilt trotzdem.
+- **Listen:** Aufzählungen gleichartiger Punkte (Kriterien, Fragen, Empfehlungen) als Liste, sofern die Vorlage
+  sie im Fliesstext versteckt. Ein Punkt der Liste kann mehrere Sätze haben.

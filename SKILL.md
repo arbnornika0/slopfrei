@@ -1,6 +1,6 @@
 ---
 name: slopfrei
-description: Verwenden, wenn ein deutscher Text geschrieben, überarbeitet, gekürzt, vereinfacht oder auf Verständlichkeit geprüft werden soll, etwa ein Blogartikel, Web- oder Produkttext, eine E-Mail, ein Brief, Newsletter, eine Anleitung oder ein Hinweis; auch wenn ein Text nach KI, Floskeln, Werbung oder Amtsdeutsch klingt. Use when writing, revising or reviewing German-language prose for clarity and readability.
+description: Verwenden, wenn ein deutscher Text geschrieben, überarbeitet, gekürzt, vereinfacht oder auf Verständlichkeit geprüft werden soll, etwa ein Blogartikel, Web- oder Produkttext, eine E-Mail, ein Brief, Newsletter, eine Anleitung, ein Hinweis, ein Bericht oder eine wissenschaftliche Arbeit, auch ein langes Dokument; auch wenn ein Text nach KI, Floskeln, Werbung oder Amtsdeutsch klingt. Use when writing, revising or reviewing German-language prose for clarity and readability.
 ---
 
 # slopfrei
@@ -27,7 +27,8 @@ Zwei Regeln gelten immer:
 | ein vorhandener Text soll besser, kürzer oder verständlicher werden | **Überarbeiten** | überarbeiteter Text |
 | «Wie verständlich ist das?», Feedback, Prüfung | **Beurteilen** | Verständlichkeitsfenster und Diagnose |
 
-Schreiben und Überarbeiten folgen den Schritten 1 bis 5. Beurteilen hat einen eigenen Abschnitt.
+Schreiben und Überarbeiten folgen den Schritten 1 bis 5; Texte ab etwa 1'000 Wörtern zusätzlich dem Abschnitt
+«Lange Texte». Beurteilen hat einen eigenen Abschnitt.
 
 ## 1. Leser und Zweck klären
 
@@ -36,7 +37,8 @@ Beantworte für dich, bevor du schreibst:
 - **Wer liest?** Rolle, Vorwissen zum Thema, Sprachkenntnis, Lesesituation.
 - **Wozu?** Was sollen die Leser danach wissen, entscheiden oder tun?
 - **Textsorte und Absender:** Wer spricht (Person, Firma, Behörde)? Sie oder Du?
-- **Variante:** Schweiz (Standard), Deutschland oder Österreich (`referenz/rechtschreibung.md`).
+- **Variante:** Schweiz, Deutschland oder Österreich (`referenz/rechtschreibung.md`). Beim Überarbeiten gilt die
+  Variante der Vorlage (ß spricht für Deutschland oder Österreich), sonst die des Nutzers; ohne Hinweis Schweiz.
 
 Fehlt eine Angabe, entnimm sie dem Auftrag oder nimm das Plausibelste an und nenne die Annahme nach dem Text.
 Frage nur nach, wenn du im Gespräch mit dem Nutzer bist **und** die Antwort den Text grundlegend ändern würde
@@ -98,7 +100,12 @@ benutzt, empfindet die Erklärung als Belehrung.
 - Der Anfang sagt, worum es geht und was die Leser davon haben oder tun müssen.
 - Ein Absatz, ein Gedanke. Der erste Satz eines Absatzes sagt, worum es darin geht.
 - Zusammenhänge benennen, wo es sie gibt: «weil», «deshalb», «aber», «zum Beispiel». Keine Füllübergänge
-  («Darüber hinaus», «Zudem»).
+  («Darüber hinaus», «Zudem»). Benenne nur Zusammenhänge, die das Material aussagt: Einen Grund, eine Folge oder
+  einen Gegensatz, den es nicht nennt, erfindest du nicht. Dann verbindest du neutral («auch», «dabei», «daneben»)
+  oder baust zwei Sätze zu einem.
+- Sätze stehen nicht beziehungslos nebeneinander; das ist im Modell der Pol `−−`. Folgen drei oder mehr kurze
+  Sätze ohne Verbindung aufeinander, prüfe, wie sie zusammenhängen (Grund, Gegensatz, Folge, Beispiel, Zeit), und
+  sag es: mit einem Verbindungswort oder indem du zwei Sätze zu einem verbindest.
 - **Äussere Gliederung zeigt die innere:** Absätze, Zwischentitel, Listen und Stichwörter machen die Teile auf
   einen Blick sichtbar. Wer die Seite überfliegt, erkennt die Teile und findet jede Handlung, die er ausführen muss.
   Wie viel davon je Länge und Textsorte: `referenz/textsorten.md`, Abschnitt 1.
@@ -134,8 +141,16 @@ benutzt, empfindet die Erklärung als Belehrung.
 - E-Mail, Brief, Anleitung und Rechtstext: `0` genügt, ein Beispiel ist keine Pflicht. Dort regt die direkte,
   freundliche Anrede an; eine schlechte Nachricht bekommt einen Satz Bedauern, keine Kälte.
 - Beim Überarbeiten ergänzt du ein Beispiel nur, wo die Vorlage zu abstrakt bleibt; bei rechtlich verbindlichen
-  Texten nie.
+  Texten nie. Es ist dann ein Vergleich oder eine Situation der Leser, nie die Schilderung eines Vorfalls, einer
+  Ursache oder einer Folge («Ein Kunde stolpert über das Kabel»): Solche Schilderungen lesen sich als Tatsache.
 - Sparsam: lieber ein starkes Beispiel als drei Effekte.
+- **Abwechslung gilt für jede Textsorte.** Im Modell ist ein anregender Text «abwechslungsreich», ein Text am Pol
+  `−−` «gleichbleibend» und «farblos». Gleichtakt liest sich nach Maschine, auch wenn jeder Satz für sich klar ist:
+  - Kurze und längere Sätze wechseln. Kurz für das Wichtige, länger für Zusammenhänge. Ein längerer Satz bleibt
+    einfach, wenn er einen Hauptsatz und höchstens einen Nebensatz hat und die Verbteile nah beieinander stehen.
+  - Satzanfänge wechseln: nicht jeder Satz beginnt mit dem Subjekt, nicht jeder Absatz mit demselben Bau.
+  - Absätze folgen keiner Schablone (etwa immer Behauptung, zwei Kurzsätze, Beleg, Folgerung).
+  - Eine Formel wie «Für X heisst das», «Wichtig ist auch» oder «Das zeigt» steht höchstens einmal je Abschnitt.
 - Erst die Ordnung, dann die Anregung. Wackelt der Aufbau, macht Anregung es schlimmer.
 
 Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
@@ -152,7 +167,9 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
    sie («Vereinbaren Sie eine Erstberatung»); nennt das Material eine Stelle, genügt die Stelle.
 2. **KI-Muster:** Gehe die Schnellprüfung in `referenz/ki-muster.md` durch. Ersetze jeden Fund der Punkte 1 bis 4
    (Einstieg, Teaser, «Fazit», Pathos); bei den übrigen Punkten jedes gehäufte Vorkommen.
-3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen?
+3. **Vorlesen im Kopf:** Wo stolperst du? Würde ein Mensch das so sagen? Lies den Text dafür am Stück: Klingt er
+   gleichförmig (gleich lange Sätze, gleiche Satzanfänge, wiederkehrende Formeln), verbinde und variiere
+   (Abwechslung, Schritt 3). `skripte/messung.py` zeigt die Streuung der Satzlänge als Hinweis.
 4. **Streichprobe:** Geh Satz für Satz durch und streich jeden probeweise. Fehlt den Lesern danach keine
    Information, kein Zusammenhang und keine Handlung, bleibt er gestrichen. Zähle dazu jeden Namen, jedes Datum,
    jeden Betrag und jeden Ratschlag: Mehr als einmal nur im Titel oder Betreff und im Text. Ein Satz, der am Ende
@@ -167,6 +184,9 @@ Hintergrund, Optimalprofil und Belege: `referenz/hamburger-modell.md`.
 7. **Variante und Typografie** nach `referenz/rechtschreibung.md`.
 8. **Beim Überarbeiten:** Vergleiche Satz für Satz mit der Vorlage. Sind alle Fakten, Namen, Zahlen und Fristen
    noch da und unverändert? Stimmt nach dem Umbau jede Aussage noch: Wer tut, beschliesst oder verlangt was?
+   Kannst du Python ausführen, lass `python3 skripte/messung.py fassung.md --vorlage vorlage.md` laufen und geh
+   jeder Meldung nach: fehlende Zahlen, Quellen und Zitate, Füllübergänge, wiederkehrende Satzanfänge und
+   Sätze, die wörtlich stehen geblieben sind.
 
 ## 5. Abgabe
 
@@ -176,6 +196,8 @@ Zuerst der Text, ohne Vorbemerkung. Danach, nach einer Zeile `---`, höchstens d
   eine juristische Prüfung. Bei Platzmangel in dieser Rangfolge.
 - offene Fragen `[offen: …]`
 - das Verständlichkeitsfenster: `Einfachheit ++ · Gliederung + · Kürze/Prägnanz 0 · Anregende Zusätze +`
+
+Bei langen Texten folgt im Gespräch statt der drei Zeilen das Protokoll aus «Lange Texte».
 
 Will der Nutzer nur den Text, oder geht der Text in eine Datei, ein Formular oder einen automatischen Ablauf:
 nur den Text. Die Hinweise entfallen dann; ein `[offen: …]` nach Schritt 4, Punkt 1 bleibt im Text stehen.
@@ -199,12 +221,86 @@ nur den Text. Die Hinweise entfallen dann; ein `[offen: …]` nach Schritt 4, Pu
 - Eine Überarbeitung ordnet um, nicht nur Wörter: Versteckt die Vorlage Handlungen oder Themen im Fliesstext,
   machst du sie sichtbar (textsorten.md, Abschnitt 1). Floskeln der Vorlage (Schnellprüfung in ki-muster.md)
   streichst du alle.
-- Ist die Vorlage schon gut (keine Funde in der Schnellprüfung, Teile und Handlungen sichtbar, passende Form),
-  ändere wenig und sag das.
+- **Jeder Absatz wird geprüft, und jeder Fund wird behoben.** Du gehst die Prüfliste (unten) Absatz für Absatz
+  durch und hältst die Funde fest, bevor du formulierst. Eine Stelle bleibt unverändert, wenn sie keine Regel
+  verletzt: Das zeigt die Fundliste, nicht dein Eindruck. Du änderst nichts ohne Fund, aber du lässt keinen Fund
+  stehen, weil der Rest gut ist.
 - Rechtlich verbindliche Texte (Vertrag, AGB, Datenschutz, Verfügung): Die rechtliche Aussage darf sich nicht
   ändern. Fachbegriffe mit Rechtsbedeutung bleiben und werden erklärt, ausser die Leser sind selbst Juristen. Die
   Erklärung macht den Begriff nicht enger: Sie nennt Beispiele («zum Beispiel»), keine abschliessende Liste. Öffnende Wörter wie «insbesondere» oder «unter anderem» bleiben. Weise auf
   Stellen hin, die eine juristische Prüfung brauchen.
+
+### Prüfliste für jeden Absatz
+
+Beim Überarbeiten prüfst du jeden Absatz gegen diese Liste und schreibst die Funde auf, bevor du formulierst:
+`Absatz 3: K1 «Dieses Kapitel zeigt …» → streichen · G2 «… Zudem …» → Grund nennen`. Ein Absatz ohne Fund
+bekommt `—` und die Stelle, die einer Änderung am nächsten kam, mit dem Grund, warum sie bleibt:
+`Absatz 5: — (Kandidat «Als Pendler gilt, wer …» bleibt: Definition der Arbeit)`. Bei kurzen Texten
+führst du die Liste für dich, bei langen gehört sie ins Protokoll.
+
+| Code | Prüfen |
+|---|---|
+| E1 | Ein Gedanke pro Satz, Hauptsache im Hauptsatz, Verbteile nah beieinander; «das», «dies», «dort», «hier» zeigen eindeutig auf ein Wort davor |
+| E2 | Verben statt -ung/-heit/-keit, Aktiv mit Handelnden, kein Amtsstil; Passiv nur, wenn klar ist, wer handelt |
+| E3 | Wörter dieser Leser; Fachwort beim ersten Auftreten erklärt; dieselbe Sache, dasselbe Wort |
+| E4 | Kein leeres Wertwort («relevant», «wichtig», «Potenzial», «zentral», «spannend»): sagen, worin es besteht, gleich stark wie die Vorlage |
+| G1 | Ein Absatz, ein Gedanke; der erste Satz sagt, worum es geht |
+| G2 | Zusammenhänge genannt; keine Reihe kurzer Sätze ohne Verbindung |
+| G3 | Äussere Form: Gleichartiges als Liste, Handlungen sichtbar, Zwischentitel nach Textsorte |
+| K1 | Streichprobe: Satz über den Text, Ankündigung («zeigt ein Beispiel», «Wichtig ist auch:»), Selbstverständliches, Schlusszusammenfassung (wissenschaftliche Arbeit: textsorten.md, Abschnitt 9) |
+| K3 | Kein Gedanke zweimal im Abschnitt, auch nicht in anderen Worten oder in einem anderen Absatz (Aussagenliste) |
+| K2 | Nicht gedrängt: kein Telegrammstil, Verbindungswörter bleiben |
+| A1 | Abwechslung: Satzlänge, Satzanfänge, keine Absatzschablone, keine wiederkehrende Formel |
+| A2 | Einmal für den ganzen Text, nicht je Absatz: Anregung nach Textsorte (Beispiel, Anrede, echte Frage der Leser). Ein Absatz ohne Beispiel ist kein Fund |
+| M | Schnellprüfung in `referenz/ki-muster.md`, Punkte 1 bis 12 |
+| T | Treue: alle Fakten, Zahlen, Namen und Belege da, jeder Beleg bei seiner Aussage; Einschränkungen gleich stark; keine neue Aussage, kein neuer Grund («denn», «weil», «deshalb»), keine ergänzte Langform oder Übersetzung; auch Titel, Beispiele und Ratschläge behaupten nichts, was das Material nicht sagt |
+
+### Ausreden, die nicht gelten
+
+| Gedanke | Wirklichkeit |
+|---|---|
+| «Die Vorlage ist schon gut.» | Das zeigt nur die Fundliste, Absatz für Absatz. |
+| «Der Text ist lang, ich prüfe Stichproben.» | Jeder Abschnitt wird geprüft (Lange Texte). |
+| «Ich ersetze die Füllwörter mit einem Skript.» | Ersetzen ohne Lesen ist keine Überarbeitung. Sprachliche Änderungen machst du von Hand, Satz für Satz. |
+| «Wenig ändern schützt die Treue.» | Die Treue sichert der Abgleich Satz für Satz (Schritt 4, Punkt 8), nicht das Unterlassen. |
+| «Kurze Sätze sind immer einfacher.» | Ketten gleich kurzer Sätze ohne Verbindung verletzen Gliederung und Abwechslung. |
+
+## Lange Texte
+
+Ab etwa 1'000 Wörtern bearbeitest du einen Text Abschnitt für Abschnitt, beim Schreiben wie beim Überarbeiten.
+Kein Abschnitt wird ausgelassen oder nur überflogen.
+
+1. **Einmal für den ganzen Text:** Leser, Zweck, Textsorte, Variante und Kern (Schritte 1 und 2). Lies die Vorlage
+   dafür einmal ganz.
+2. **Abschnitte bilden:** an den Überschriften; ein Abschnitt über etwa 600 Wörter wird an Absatzgrenzen in Teile
+   von 300 bis 600 Wörtern geteilt, und jeder Teil durchläuft Punkt 3 für sich.
+3. **Jeder Abschnitt, der Reihe nach:**
+   1. *Fenster vorher:* Stufe den Abschnitt auf den vier Skalen ein (`−−` bis `++`, Anker in
+      `referenz/hamburger-modell.md`, Abschnitt 6), mit je einem kurzen Beleg.
+   2. *Aussagenliste:* je Absatz seine Aussage in einem Satz. Daran siehst du, was doppelt steht (K3), wo ein
+      Absatz zwei Aussagen trägt (G1) und ob die Reihenfolge stimmt.
+   3. *Fundliste:* jeder Absatz gegen die Prüfliste.
+   4. *Überarbeiten:* jeden Fund beheben und den Abschnitt ins Zielfenster bringen (Schritt 3, angepasst an die
+      Textsorte).
+   5. *Fenster nachher und Treue:* neu einstufen; Satz für Satz mit der Vorlage vergleichen (Schritt 4, Punkt 8).
+4. **Gesamtdurchgang:** Lies die neue Fassung am Stück. Prüfe die Übergänge zwischen den Abschnitten,
+   wiederkehrende Formeln im ganzen Text, einheitliche Begriffe, den Rhythmus, den Anfang und den Schluss. Den
+   Abgleich mit der Vorlage (Schritt 4, Punkt 8) machst du für den ganzen Text, und du behebst jede Meldung oder
+   begründest sie im Protokoll.
+5. **Abgabe:** der Text (bei einer Datei: in die Datei). Im Gespräch danach das Protokoll, je Abschnitt eine Zeile:
+   `2.3 Messmethoden · vorher E + G + K 0 A − · nachher E ++ G ++ K + A 0 · 9 Funde behoben`. Die Fundlisten
+   legst du als eigene Datei neben den Text oder gibst sie auf Nachfrage.
+
+Hast du ein Werkzeug für Subagenten, bekommt jeder Abschnitt einen eigenen: mit dem Pfad zu diesem Skill, dem
+Ergebnis aus Punkt 1, dem Abschnitt und seinen Nachbarabschnitten zur Orientierung. Wer 4'000 Wörter auf einmal
+prüft, übersieht Funde; ein Abschnitt von 300 bis 600 Wörtern lässt sich Satz für Satz prüfen. Den Gesamtdurchgang
+machst du selbst. Ohne Subagenten bearbeitest du die Abschnitte nacheinander und schreibst die Fundliste eines
+Abschnitts, bevor du den nächsten liest.
+
+Ein Skript darf zählen, teilen und prüfen. Umformulieren oder Wörter ersetzen darf es nicht.
+
+Passt der Text nicht in eine Antwort, gibst du die Abschnitte der Reihe nach ab und nennst am Ende jeder Antwort
+den nächsten Abschnitt. Der Gesamtdurchgang folgt nach dem letzten.
 
 ## Beurteilen
 
@@ -238,6 +334,7 @@ Stimme: `referenz/stimme.md`. Bei Konflikt gewinnt die Verständlichkeit, ausser
 | Die Notizen werden «angereichert»: Folgen, Zahlen, Kundenfälle kommen dazu, als wären sie Tatsachen | verletzt die Treue, Leser werden falsch informiert | nur das Material; Beispiele erkennbar als Beispiele; Lücken als `[offen: …]` |
 | Ein Slogan verspricht mehr, als das Produkt tut | Treue | Nutzen genau benennen |
 | «Einfach» wird kindlich | Einfachheit ist relativ zu den Lesern | für Fachleser Fachwörter lassen, Sätze trotzdem klar |
+| Jeder Satz kurz, jeder Absatz gleich gebaut | gleichbleibend und beziehungslos: Pol `−−` bei Anregenden Zusätzen und Gliederung | Satzlängen und Satzanfänge wechseln, Zusammenhänge mit Verbindungswörtern sagen |
 | Kürze wird maximiert | Optimum ist `+` bis `0`; zu viel Gedrängtheit verschlechtert das Verstehen (Göpferich 2009) | streichen, was nichts trägt, Zusammenhänge stehen lassen |
 | Anregung als Effekt: rhetorische Frage, «Stell dir vor», Pathos am Schluss | Leerlauf, klingt nach Schablone | ein konkretes Beispiel aus der Welt der Leser; eine Frage nur, wenn die Leser sie wirklich haben und der nächste Satz sie beantwortet |
 

@@ -40,3 +40,4 @@ jobs:
         run: |
           python pruefung/freigabe.py --schluessel pruefung/bewertungen/pruefsatz/schluessel.json pruefung/bewertungen/pruefsatz/bewertung-ps-*.json
           python pruefung/freigabe.py --schluessel pruefung/bewertungen/pruefsatz2/schluessel.json pruefung/bewertungen/pruefsatz2/bewertung-ps2-*.json
+          python pruefung/freigabe.py --schluessel pruefung/bewertungen/gegentest-1.1/schluessel.json --mit mit-1.1 pruefung/bewertungen/gegentest-1.1/bewertung-gt-*.json
